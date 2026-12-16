@@ -1,6 +1,34 @@
+const LANGUAGE_KEYWORDS = [
+    'language', 'english', 'afrikaans', 'zulu', 'xhosa', 'sepedi', 'sesotho',
+    'setswana', 'siswati', 'tshivenda', 'xitsonga', 'ndebele', 'french',
+    'german', 'portuguese', 'arabic', 'mandarin', 'latin', 'italian', 'spanish'
+];
+
+const GENERIC_LANGUAGE_REQS = new Set([
+    'additional language', 'first additional language', 'second language',
+    'other language', 'home language', 'language', 'african language', 'african languages'
+]);
+
+function isLanguageSubject(name) {
+    const s = (name || '').toLowerCase();
+    return LANGUAGE_KEYWORDS.some(kw => s.includes(kw));
+}
+
 export function checkSubjectMatch(reqSubjectName, userMarks, helperData) {
     if (!reqSubjectName) return null;
     let reqLower = reqSubjectName.toLowerCase().trim();
+
+    if (GENERIC_LANGUAGE_REQS.has(reqLower)) {
+        let bestLang = null;
+        for (let mark of userMarks) {
+            if (isLanguageSubject(mark.subject)) {
+                if (!bestLang || mark.percentage > bestLang.percentage) {
+                    bestLang = mark;
+                }
+            }
+        }
+        return bestLang;
+    }
 
     let matchedMainSubject = null;
 
@@ -103,7 +131,7 @@ export const isGarbage = (str) => {
         'working experience', 'programme', 'hr division', 'bachelor', 'application',
         'write an essay', 'official letter', 'questionnaire', 'nqf level', 'combination of',
         'proof of employment', 'duration', 'selection test', 'late applications',
-        'additional subjects', 'recommendations', 'language of study', 'a national senior certificate'
+        'recommendations', 'language of study', 'a national senior certificate'
     ];
     return garbagePhrases.some(phrase => s.includes(phrase));
 };
