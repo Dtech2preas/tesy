@@ -23,9 +23,11 @@ A client-side web application (also packaged as an offline Android WebView app) 
 ├── app/                     # Android WebView wrapper project (Gradle / Kotlin)
 │   └── build.gradle         # Includes `copyWebAssets` task to bundle web files into the APK
 ├── scripts/                 # Maintenance, page-generation, and per-university scrapers (excluded from APK)
+│   ├── generate_uni_pages.py
+│   ├── legacy/              # Archived one-off maintenance scripts
 │   └── scrapers/
 │       ├── common/          # Shared parsing helpers, schema_validator.py, and run_uni_test.mjs
-│       └── <uni_id>/        # Dedicated scraper.py, validator.py, helpers, and tests per university
+│       └── <uni_id>/        # Dedicated scraper.py, helpers.py, and validator.py per university
 ├── docs/                    # Architecture notes and data structure references
 └── .github/workflows/       # CI for Android release APK/AAB builds and version bumping
 ```
@@ -39,8 +41,15 @@ A client-side web application (also packaged as an offline Android WebView app) 
 
 - **Regenerate university HTML pages:**
   ```bash
-  python3 scripts/generate_uni_pages.py
+  npm run generate:pages
   ```
+- **Run eligibility tests & schema validation:**
+  ```bash
+  npm test
+  npm run validate
+  ```
+- **Manual fallback for missing/incomplete university data:**
+  See [docs/PROSPECTUS_EXTRACTION_PROMPT.md](docs/PROSPECTUS_EXTRACTION_PROMPT.md) for the Gemini PDF extraction prompt & JSON schema.
 - **Build Android release APK:**
   ```bash
   ./gradlew assembleRelease

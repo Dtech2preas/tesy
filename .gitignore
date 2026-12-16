@@ -15,3 +15,5 @@ node_modules/
 server.log
 app/src/main/assets/
 test_failures.txt
+__pycache__/
+*.pyc

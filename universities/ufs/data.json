@@ -12,11 +12,13 @@
                     "percentage": "50"
                 },
                 {
-                    "subject": "Afrikaans Home Language",
+                    "subject": "Afrikaans Home Language 4 Afrikaans HL specialisation requires English FAL at Level",
                     "level": "4",
                     "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Afrikaans Home Language 4 (50%) Afrikaans HL specialisation requires English FAL at Level 4 (50%)."
         },
         {
             "course_name": "Specialisation in Sesotho Home Language",
@@ -30,11 +32,13 @@
                     "percentage": "50"
                 },
                 {
-                    "subject": "Sesotho Home Language",
+                    "subject": "Sesotho Home Language 4 Sesotho HL specialisation requires English FAL at Level",
                     "level": "4",
                     "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Sesotho Home Language 4 (50%) Sesotho HL specialisation requires English FAL at Level 4 (50%)."
         },
         {
             "course_name": "Specialisation in isiZulu Home Language",
@@ -48,11 +52,13 @@
                     "percentage": "50"
                 },
                 {
-                    "subject": "isiZulu Home Language",
+                    "subject": "isiZulu Home Language 4 isiZulu HL specialisation requires English FAL at Level",
                     "level": "4",
                     "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), isiZulu Home Language 4 (50%) isiZulu HL specialisation requires English FAL at Level 4 (50%)."
         },
         {
             "course_name": "Specialisation in English Home Language",
@@ -61,11 +67,13 @@
             "aps": "30",
             "required_subjects": [
                 {
-                    "subject": "English Home Language",
+                    "subject": "English Home Language 4 English Home Language specialisation requires Afrikaans on Level",
                     "level": "4",
                     "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language 4 (50%) English Home Language specialisation requires Afrikaans on Level 4 (50%)."
         },
         {
             "course_name": "Mathematics, Natural Sciences and Technology, and English Home Language",
@@ -73,10 +81,6 @@
             "duration": "4",
             "aps": "30",
             "required_subjects": [
-                {
-                    "subject": "English 4 (50%) Home Language",
-                    "level": ""
-                },
                 {
                     "subject": "Mathematics",
                     "level": "4",
@@ -87,7 +91,9 @@
                     "level": "4",
                     "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%) Home Language, Mathematics 4 (50%), First Additional Language 4 (50%)"
         },
         {
             "course_name": "Life Skills, Social Sciences, and English Home Language",
@@ -96,15 +102,13 @@
             "aps": "30",
             "required_subjects": [
                 {
-                    "subject": "English 4 (50%) Home Language",
-                    "level": ""
-                },
-                {
                     "subject": "First Additional Language",
                     "level": "4",
                     "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%) Home Language, First Additional Language 4 (50%)"
         },
         {
             "course_name": "Mathematics, Natural Sciences and Technology, and Sesotho Home Language",
@@ -127,7 +131,9 @@
                     "level": "4",
                     "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 4 (50%), Sesotho Home Language 4 (50%)"
         },
         {
             "course_name": "Life Skills and Social Sciences, and isiZulu Home Language",
@@ -145,7 +151,9 @@
                     "level": "4",
                     "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), isiZulu Home Language 4 (50%)"
         },
         {
             "course_name": "Life Skills, Social Sciences, and Sesotho Home Language",
@@ -163,7 +171,9 @@
                     "level": "4",
                     "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Sesotho Home Language 4 (50%)"
         },
         {
             "course_name": "Mathematics, Natural Sciences and Technology, and isiZulu Home Language",
@@ -186,7 +196,9 @@
                     "level": "4",
                     "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 4 (50%), isiZulu Home Language 4 (50%)"
         },
         {
             "course_name": "Mathematics, Natural Sciences, Technology, and Afrikaans Home Language",
@@ -209,7 +221,9 @@
                     "level": "4",
                     "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 4 (50%), Afrikaans Home Language 4 (50%)"
         },
         {
             "course_name": "Life Skills, Social Sciences, and Afrikaans Home Language",
@@ -227,7 +241,9 @@
                     "level": "4",
                     "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Afrikaans Home Language 4 (50%)"
         },
         {
             "course_name": "Accounting and Business Studies",
@@ -255,7 +271,9 @@
                     "level": "4",
                     "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 4 (50%), Accounting 4 (50%), Business Studies 4 (50%)"
         },
         {
             "course_name": "EMS and Accounting",
@@ -278,12 +296,21 @@
                     "level": "4",
                     "percentage": "50"
                 },
-                {
-                    "subject": "Economics 4 (50%) OR Business Studies",
-                    "level": "4",
-                    "percentage": "50"
-                }
-            ]
+                [
+                    {
+                        "subject": "Economics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Business Studies",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 4 (50%), Accounting 4 (50%), Economics 4 (50%) OR Business Studies 4 (50%)"
         },
         {
             "course_name": "Technology and Engineering Graphics and Design",
@@ -297,15 +324,13 @@
                     "percentage": "50"
                 },
                 {
-                    "subject": "Engineering Graphics",
-                    "level": ""
-                },
-                {
-                    "subject": "Design",
+                    "subject": "Engineering Graphics and Design",
                     "level": "4",
                     "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Engineering Graphics and Design 4 (50%)"
         },
         {
             "course_name": "Life Sciences and Mathematics",
@@ -328,7 +353,9 @@
                     "level": "5",
                     "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 5 (60%), Life Sciences 5 (60%)"
         },
         {
             "course_name": "Technology and Life Sciences",
@@ -346,7 +373,9 @@
                     "level": "5",
                     "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Life Sciences 5 (60%)"
         },
         {
             "course_name": "Sesotho HL and English FAL",
@@ -364,7 +393,9 @@
                     "level": "4",
                     "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Sesotho Home Language 4 (50%)"
         },
         {
             "course_name": "isiZulu HL and English FAL",
@@ -382,7 +413,9 @@
                     "level": "4",
                     "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), isiZulu Home Language 4 (50%)"
         },
         {
             "course_name": "Mathematics and Physical Sciences",
@@ -405,7 +438,9 @@
                     "level": "5",
                     "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 5 (60%), Physical Sciences 5 (60%)"
         },
         {
             "course_name": "Sesotho HL and History",
@@ -423,7 +458,9 @@
                     "level": "4",
                     "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Sesotho Home Language 4 (50%)"
         },
         {
             "course_name": "isiZulu HL and History",
@@ -441,7 +478,9 @@
                     "level": "4",
                     "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), isiZulu Home Language 4 (50%)"
         },
         {
             "course_name": "English and History",
@@ -454,7 +493,9 @@
                     "level": "4",
                     "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%)"
         },
         {
             "course_name": "Afrikaans HL and English",
@@ -472,7 +513,9 @@
                     "level": "4",
                     "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Afrikaans Home Language 4 (50%)"
         },
         {
             "course_name": "Geography and Life Sciences",
@@ -500,7 +543,9 @@
                     "level": "5",
                     "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 3 (40%), Geography 5 (60%), Life Sciences 5 (60%)"
         }
     ],
     "FACULTY OF HEALTH SCIENCES": [
@@ -530,7 +575,9 @@
                     "level": "5",
                     "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English: 5 (60%), Mathematics: 5 (60%), Life Sciences: 5 (60%), Physical Sciences: 5 (60%) Closing date for applications to study any programme in the School of Clinical Medicine is 31 May 2026. If you are a senior applicant (or studies at a tertiary institution, or a graduate), there are important additional requirements that you must meet. It is important to contact the faculty for more information at [email protected]. For additional requirements, consult the selection rules available on the website: www.ufs.ac.za/healthselection."
         },
         {
             "course_name": "Bachelor of Medicine and Bachelor of Surgery (MB ChB)",
@@ -558,7 +605,9 @@
                     "level": "5",
                     "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English: 5 (60%), Mathematics: 5 (60%), Life Sciences: 5 (60%), Physical Sciences: 5 (60%) Closing date for applications to study any programme in the School of Clinical Medicine is 31 May 2026. If you are a senior applicant (or studies at a tertiary institution, or a graduate), there are important additional requirements that you must meet. It is important to contact the faculty for more information at [email protected]. For additional requirements, consult the selection rules available on the website: www.ufs.ac.za/healthselection."
         },
         {
             "course_name": "Bachelor of Nursing",
@@ -571,11 +620,18 @@
                     "level": "4",
                     "percentage": "50"
                 },
-                {
-                    "subject": "Mathematics: 3 (40%) OR Mathematical Literacy",
-                    "level": "6",
-                    "percentage": "70"
-                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "6",
+                        "percentage": "70"
+                    }
+                ],
                 {
                     "subject": "Life Sciences",
                     "level": "5",
@@ -586,7 +642,9 @@
                     "level": "4",
                     "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English: 4 (50%), Mathematics: 3 (40%) OR Mathematical Literacy: 6 (70%), Life Sciences: 5 (60%), Physical Sciences: 4 (50%) Closing date for applications is 31 July 2026. If you are a senior applicant (already studying at a tertiary institution, or a graduate), there are important additional requirements that you must meet. It is important to contact the faculty for more information at [email protected]. For additional requirements, consult the selection policy available on the website: www.ufs.ac.za/healthselection. Either Mathematics or Mathematical Literacy is required. Either Life Sciences or Physical Sciences is required."
         },
         {
             "course_name": "Bachelor of Optometry (BOptom)",
@@ -614,7 +672,9 @@
                     "level": "5",
                     "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English: 5 (60%), Mathematics: 4 (50%), Life Sciences: 5 (60%), Physical Sciences: 5 (60%) Life Sciences and/or Physical Sciences are required. Closing date for applications to study the following programmes in the School of Health and Rehabilitation Sciences is 31 MAY 2026. If you are a senior applicant (already studying at a tertiary institution, or a graduate), there are important additional requirements that you must meet. It is important to contact the faculty for more information at [email protected]. For additional requirements, consult the selection policy available on the website: www.ufs.ac.za/healthselection."
         },
         {
             "course_name": "Bachelor of Science in Physiotherapy BSc (Physiotherapy)",
@@ -642,7 +702,9 @@
                     "level": "4",
                     "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English: 5 (60%), Mathematics: 4 (50%), Life Sciences: 5 (60%), Physical Sciences: 4 (50%) Life Sciences and/or Physical Sciences are required. Closing date for applications to study the following programmes in the School of Health and Rehabilitation Sciences is 31 MAY 2026. If you are a senior applicant (already studying at a tertiary institution, or a graduate), there are important additional requirements that you must meet. It is important to contact the faculty for more information at [email protected]. For additional requirements, consult the selection policy available on the website: www.ufs.ac.za/healthselection."
         },
         {
             "course_name": "Bachelor of Science in Dietetics* BSc (Dietetics)",
@@ -670,7 +732,9 @@
                     "level": "4",
                     "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English: 5 (60%), Mathematics: 4 (50%), Life Sciences: 5 (60%), Physical Sciences: 4 (50%) Life Sciences and/or Physical Sciences are required. Closing date for applications to study the following programmes in the School of Health and Rehabilitation Sciences is 31 MAY 2026. If you are a senior applicant (already studying at a tertiary institution, or a graduate), there are important additional requirements that you must meet. It is important to contact the faculty for more information at [email protected]. For additional requirements, consult the selection policy available on the website: www.ufs.ac.za/healthselection."
         },
         {
             "course_name": "Bachelor of Occupational Therapy (BOccTher)",
@@ -698,7 +762,9 @@
                     "level": "4",
                     "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English: 5 (60%), Mathematics: 4 (50%), Life Sciences: 5 (60%), Physical Sciences: 4 (50%) Life Sciences and/or Physical Sciences are required. Closing date for applications to study the following programmes in the School of Health and Rehabilitation Sciences is 31 MAY 2026. If you are a senior applicant (already studying at a tertiary institution, or a graduate), there are important additional requirements that you must meet. It is important to contact the faculty for more information at [email protected]. For additional requirements, consult the selection policy available on the website: www.ufs.ac.za/healthselection."
         },
         {
             "course_name": "Bachelor of Biokinetics * (BBiok)",
@@ -726,7 +792,9 @@
                     "level": "4",
                     "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English: 5 (60%), Mathematics: 4 (50%), Life Sciences: 4 (50%), Physical Sciences: 4 (50%) Academic Plan Code BC844000. Life Sciences and/or Physical Sciences are required. Closing date for applications to study the following programmes in the School of Health and Rehabilitation Sciences is 31 MAY 2026. If you are a senior applicant (already studying at a tertiary institution, or a graduate), there are important additional requirements that you must meet. It is important to contact the faculty for more information at [email protected]. For additional requirements, consult the selection policy available on the website: www.ufs.ac.za/healthselection."
         },
         {
             "course_name": "Bachelor of Sport Coaching (B SportCoach)",
@@ -744,7 +812,9 @@
                     "level": "4",
                     "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English: 4 (50%), Mathematics: 4 (50%) Life Sciences and/or Physical Sciences are required. Closing date for applications to study the following programmes in the School of Health and Rehabilitation Sciences is 31 MAY 2026. If you are a senior applicant (already studying at a tertiary institution, or a graduate), there are important additional requirements that you must meet. It is important to contact the faculty for more information at [email protected]. For additional requirements, consult the selection policy available on the website: www.ufs.ac.za/healthselection."
         }
     ],
     "FACULTY OF LAW": [
@@ -759,15 +829,24 @@
                     "level": "6",
                     "percentage": "70"
                 },
-                {
-                    "subject": "Either Mathematics: 4 (50%) OR Mathematical Literacy",
-                    "level": "6",
-                    "percentage": "70"
-                }
-            ]
+                [
+                    {
+                        "subject": "Either Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "6",
+                        "percentage": "70"
+                    }
+                ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "Minimum APS: 33. English: 6 (70%). Either Mathematics: 4 (50%) OR Mathematical Literacy: 6 (70%). Academic Plan Code: BC340000. Admission requirements are guidelines. Meeting minimum requirements does not guarantee admission; selection is based on space availability, academic results, and other admission criteria. The programme is presented only on the Bloemfontein Campus."
         }
     ],
-    "FACULTY OF NATURAL & AGRICULTURAL SCIENCES": [
+    "FACULTY OF NATURAL AND AGRICULTURAL SCIENCES": [
         {
             "course_name": "Behavioural Genetics",
             "course_code": "",
@@ -794,7 +873,9 @@
                     "level": "5",
                     "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 5 (60%), Life Sciences 5 (60%), Physical Sciences 5 (60%)"
         },
         {
             "course_name": "Biochemistry and Botany",
@@ -822,7 +903,9 @@
                     "level": "5",
                     "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 5 (60%), Life Sciences 5 (60%), Physical Sciences 5 (60%)"
         },
         {
             "course_name": "Biochemistry and Entomology",
@@ -850,7 +933,9 @@
                     "level": "5",
                     "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 5 (60%), Life Sciences 5 (60%), Physical Sciences 5 (60%)"
         },
         {
             "course_name": "Biochemistry and Genetics",
@@ -878,7 +963,9 @@
                     "level": "5",
                     "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 5 (60%), Life Sciences 5 (60%), Physical Sciences 5 (60%)"
         },
         {
             "course_name": "Biochemistry and Microbiology",
@@ -906,7 +993,9 @@
                     "level": "5",
                     "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 5 (60%), Life Sciences 5 (60%), Physical Sciences 5 (60%)"
         },
         {
             "course_name": "Biochemistry and Physiology",
@@ -934,7 +1023,9 @@
                     "level": "5",
                     "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 5 (60%), Life Sciences 5 (60%), Physical Sciences 5 (60%)"
         },
         {
             "course_name": "Biochemistry and Statistics",
@@ -962,7 +1053,9 @@
                     "level": "5",
                     "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 5 (60%), Life Sciences 5 (60%), Physical Sciences 5 (60%)"
         },
         {
             "course_name": "Biochemistry and Zoology",
@@ -990,7 +1083,9 @@
                     "level": "5",
                     "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 5 (60%), Life Sciences 5 (60%), Physical Sciences 5 (60%)"
         },
         {
             "course_name": "Biodiversity and Conservation Ecology",
@@ -1018,7 +1113,9 @@
                     "level": "5",
                     "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 5 (60%), Life Sciences 5 (60%), Physical Sciences 5 (60%)"
         },
         {
             "course_name": "Botany and Entomology",
@@ -1046,7 +1143,9 @@
                     "level": "5",
                     "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 5 (60%), Life Sciences 5 (60%), Physical Sciences 5 (60%)"
         },
         {
             "course_name": "Botany and Genetics",
@@ -1074,7 +1173,9 @@
                     "level": "5",
                     "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 5 (60%), Life Sciences 5 (60%), Physical Sciences 5 (60%)"
         },
         {
             "course_name": "Botany and Microbiology",
@@ -1102,7 +1203,9 @@
                     "level": "5",
                     "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 5 (60%), Life Sciences 5 (60%), Physical Sciences 5 (60%)"
         },
         {
             "course_name": "Botany and Plant Breeding",
@@ -1130,7 +1233,9 @@
                     "level": "5",
                     "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 5 (60%), Life Sciences 5 (60%), Physical Sciences 5 (60%)"
         },
         {
             "course_name": "Entomology and Zoology",
@@ -1158,7 +1263,9 @@
                     "level": "5",
                     "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 5 (60%), Life Sciences 5 (60%), Physical Sciences 5 (60%)"
         },
         {
             "course_name": "Botany and Zoology",
@@ -1186,7 +1293,9 @@
                     "level": "5",
                     "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 5 (60%), Life Sciences 5 (60%), Physical Sciences 5 (60%)"
         },
         {
             "course_name": "Entomology and Genetics",
@@ -1214,7 +1323,9 @@
                     "level": "5",
                     "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 5 (60%), Life Sciences 5 (60%), Physical Sciences 5 (60%)"
         },
         {
             "course_name": "Entomology and Microbiology",
@@ -1242,7 +1353,9 @@
                     "level": "5",
                     "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 5 (60%), Life Sciences 5 (60%), Physical Sciences 5 (60%)"
         },
         {
             "course_name": "Genetics and Microbiology",
@@ -1270,7 +1383,9 @@
                     "level": "5",
                     "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 5 (60%), Life Sciences 5 (60%), Physical Sciences 5 (60%)"
         },
         {
             "course_name": "Genetics and Physiology",
@@ -1298,7 +1413,9 @@
                     "level": "5",
                     "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 5 (60%), Life Sciences 5 (60%), Physical Sciences 5 (60%)"
         },
         {
             "course_name": "Genetics and Zoology",
@@ -1326,7 +1443,9 @@
                     "level": "5",
                     "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 5 (60%), Life Sciences 5 (60%), Physical Sciences 5 (60%)"
         },
         {
             "course_name": "Microbiology and Statistics",
@@ -1354,7 +1473,9 @@
                     "level": "5",
                     "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 5 (60%), Life Sciences 5 (60%), Physical Sciences 5 (60%)"
         },
         {
             "course_name": "Microbiology and Zoology",
@@ -1382,7 +1503,9 @@
                     "level": "5",
                     "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 5 (60%), Life Sciences 5 (60%), Physical Sciences 5 (60%)"
         },
         {
             "course_name": "Plant Health Ecology",
@@ -1410,7 +1533,9 @@
                     "level": "5",
                     "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 5 (60%), Life Sciences 5 (60%), Physical Sciences 5 (60%)"
         },
         {
             "course_name": "Plant Health Management",
@@ -1438,14 +1563,34 @@
                     "level": "5",
                     "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 5 (60%), Life Sciences 5 (60%), Physical Sciences 5 (60%)"
         },
         {
             "course_name": "Forensic Science*",
             "course_code": "",
             "duration": "",
             "aps": "34",
-            "required_subjects": []
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "6",
+                    "percentage": "70"
+                },
+                {
+                    "subject": "Life Sciences",
+                    "level": "6",
+                    "percentage": "70"
+                }
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "Admission to Forensic Sciences is subject to selection. A minimum AP of 34 is required, with a cumulative AP score of at least 17 for Mathematics, Life Sciences, and Physical Sciences. English 4 (50%), Mathematics 6 (70%), Life Sciences 6 (70%), Physical Sciences 5 (60%) Admission to Forensic Sciences is subject to selection. Closing date for applications is 30 September 2026."
         },
         {
             "course_name": "Mathematics and Applied Mathematics",
@@ -1468,7 +1613,9 @@
                     "level": "5",
                     "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 6 (70%), Physical Sciences 5 (60%)"
         },
         {
             "course_name": "Mathematics and Chemistry",
@@ -1491,7 +1638,9 @@
                     "level": "5",
                     "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 6 (70%), Physical Sciences 5 (60%)"
         },
         {
             "course_name": "Mathematics and Mathematical Statistics",
@@ -1514,7 +1663,9 @@
                     "level": "5",
                     "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 6 (70%), Physical Sciences 5 (60%)"
         },
         {
             "course_name": "Mathematics and Physics",
@@ -1537,14 +1688,31 @@
                     "level": "5",
                     "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 6 (70%), Physical Sciences 5 (60%)"
         },
         {
             "course_name": "Actuarial Science",
             "course_code": "",
             "duration": "",
             "aps": "34",
-            "required_subjects": []
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "6",
+                    "percentage": "70"
+                }
+            ],
+            "nonAcademicRequirements": [
+                "The selection process is based on academic performance"
+            ],
+            "rawRequirements": "Admission to the BSc Actuarial Science is subject to selection. The selection process is based on academic performance. If you are unsuccessful in your application for Actuarial Science, you may be offered a place in Econometrics if you apply for Econometrics as well. A space will be made available to you in the third year of Actuarial Science if you excel in your Econometrics in the first two years. English 4 (50%), Mathematics 6 (70%)"
         },
         {
             "course_name": "Climate Sciences",
@@ -1567,7 +1735,9 @@
                     "level": "5",
                     "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 6 (70%), Physical Sciences 5 (60%)"
         },
         {
             "course_name": "Econometrics",
@@ -1585,7 +1755,9 @@
                     "level": "6",
                     "percentage": "70"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 6 (70%)"
         },
         {
             "course_name": "Mathematical Statistics and Psychometrics",
@@ -1603,7 +1775,9 @@
                     "level": "6",
                     "percentage": "70"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 6 (70%)"
         },
         {
             "course_name": "Statistics and Economics",
@@ -1621,7 +1795,9 @@
                     "level": "5",
                     "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 5 (60%)"
         },
         {
             "course_name": "Statistics and Psychology",
@@ -1639,35 +1815,124 @@
                     "level": "5",
                     "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 5 (60%)"
         },
         {
             "course_name": "Chemistry and Biochemistry",
             "course_code": "",
             "duration": "",
             "aps": "32",
-            "required_subjects": []
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Life Sciences",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "5",
+                    "percentage": "60"
+                }
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "If you want to register for Chemistry as a major, remember that we only admit a limited number of students based on academic excellence in the second year. English 4 (50%), Mathematics 5 (60%), Life Sciences 5 (60%), Physical Sciences 5 (60%)"
         },
         {
             "course_name": "Chemistry and Botany",
             "course_code": "",
             "duration": "",
             "aps": "32",
-            "required_subjects": []
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Life Sciences",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "5",
+                    "percentage": "60"
+                }
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "If you want to register for Chemistry as a major, remember that we only admit a limited number of students based on academic excellence in the second year. English 4 (50%), Mathematics 5 (60%), Life Sciences 5 (60%), Physical Sciences 5 (60%)"
         },
         {
             "course_name": "Chemistry and Microbiology",
             "course_code": "",
             "duration": "",
             "aps": "32",
-            "required_subjects": []
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Life Sciences",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "5",
+                    "percentage": "60"
+                }
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "If you want to register for Chemistry as a major, remember that we only admit a limited number of students based on academic excellence in the second year. English 4 (50%), Mathematics 5 (60%), Life Sciences 5 (60%), Physical Sciences 5 (60%)"
         },
         {
             "course_name": "Chemistry and Physics",
             "course_code": "",
             "duration": "",
             "aps": "32",
-            "required_subjects": []
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "5",
+                    "percentage": "60"
+                }
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "If you want to register for Chemistry as a major, remember that we only admit a limited number of students based on academic excellence in the second year. English 4 (50%), Mathematics 5 (60%), Physical Sciences 5 (60%)"
         },
         {
             "course_name": "Physics and Agrometeorology",
@@ -1690,7 +1955,9 @@
                     "level": "5",
                     "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 5 (60%), Physical Sciences 5 (60%)"
         },
         {
             "course_name": "Physics and Astrophysics",
@@ -1713,7 +1980,9 @@
                     "level": "5",
                     "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 6 (70%), Physical Sciences 5 (60%)"
         },
         {
             "course_name": "Physics and Engineering Subjects",
@@ -1736,7 +2005,9 @@
                     "level": "5",
                     "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 6 (70%), Physical Sciences 5 (60%)"
         },
         {
             "course_name": "Agricultural and Biosystems Engineering",
@@ -1744,10 +2015,6 @@
             "duration": "",
             "aps": "30",
             "required_subjects": [
-                {
-                    "subject": "SUBJECT TO SELECTION",
-                    "level": ""
-                },
                 {
                     "subject": "English",
                     "level": "4",
@@ -1763,7 +2030,9 @@
                     "level": "5",
                     "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "SUBJECT TO SELECTION. English 4 (50%), Mathematics 6 (70%), Physical Sciences 5 (60%)"
         },
         {
             "course_name": "Geography and Environmental Science",
@@ -1786,7 +2055,9 @@
                     "level": "5",
                     "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 5 (60%), Life Sciences 5 (60%)"
         },
         {
             "course_name": "Geography Specialisation",
@@ -1814,7 +2085,9 @@
                     "level": "5",
                     "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 5 (60%), Life Sciences 5 (60%), Physical Sciences 5 (60%)"
         },
         {
             "course_name": "Environmental Soil Science",
@@ -1842,7 +2115,9 @@
                     "level": "5",
                     "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 5 (60%), Life Sciences 5 (60%), Physical Sciences 5 (60%)"
         },
         {
             "course_name": "Geology and Chemistry",
@@ -1859,13 +2134,10 @@
                     "subject": "Mathematics",
                     "level": "5",
                     "percentage": "60"
-                },
-                {
-                    "subject": "Physical Sciences",
-                    "level": "5",
-                    "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 5 (60%), Physical Sciences 5 (60%) Final admission is subject to the availability of space, academic results, and other admission requirements where applicable."
         },
         {
             "course_name": "Environmental Geology",
@@ -1882,13 +2154,10 @@
                     "subject": "Mathematics",
                     "level": "5",
                     "percentage": "60"
-                },
-                {
-                    "subject": "Physical Sciences",
-                    "level": "5",
-                    "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 5 (60%), Physical Sciences 5 (60%) Final admission is subject to the availability of space, academic results, and other admission requirements where applicable."
         },
         {
             "course_name": "Geochemistry",
@@ -1905,13 +2174,10 @@
                     "subject": "Mathematics",
                     "level": "5",
                     "percentage": "60"
-                },
-                {
-                    "subject": "Physical Sciences",
-                    "level": "5",
-                    "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 5 (60%), Physical Sciences 5 (60%) Final admission is subject to the availability of space, academic results, and other admission requirements where applicable."
         },
         {
             "course_name": "Geology",
@@ -1928,13 +2194,10 @@
                     "subject": "Mathematics",
                     "level": "5",
                     "percentage": "60"
-                },
-                {
-                    "subject": "Physical Sciences",
-                    "level": "5",
-                    "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 5 (60%), Physical Sciences 5 (60%) Final admission is subject to the availability of space, academic results, and other admission requirements where applicable."
         },
         {
             "course_name": "Geology and Physics",
@@ -1951,151 +2214,76 @@
                     "subject": "Mathematics",
                     "level": "5",
                     "percentage": "60"
-                },
-                {
-                    "subject": "Physical Sciences",
-                    "level": "5",
-                    "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 5 (60%), Physical Sciences 5 (60%) Final admission is subject to the availability of space, academic results, and other admission requirements where applicable."
         },
         {
             "course_name": "Computer Science and Chemistry",
             "course_code": "",
             "duration": "",
             "aps": "32",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": "50"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "5",
-                    "percentage": "60"
-                },
-                {
-                    "subject": "Physical Sciences",
-                    "level": "5",
-                    "percentage": "60"
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [
+                "English 4 (50%), Mathematics 5 (60%), Physical Sciences 5 (60%) All BSc (IT) programmes are subject to a selection process"
+            ],
+            "rawRequirements": "English 4 (50%), Mathematics 5 (60%), Physical Sciences 5 (60%) All BSc (IT) programmes are subject to a selection process."
         },
         {
             "course_name": "Computer Science and Mathematical Statistics",
             "course_code": "",
             "duration": "",
             "aps": "32",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": "50"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "6",
-                    "percentage": "70"
-                },
-                {
-                    "subject": "Physical Sciences",
-                    "level": "5",
-                    "percentage": "60"
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [
+                "English 4 (50%), Mathematics 6 (70%), Physical Sciences 5 (60%) All BSc (IT) programmes are subject to a selection process"
+            ],
+            "rawRequirements": "English 4 (50%), Mathematics 6 (70%), Physical Sciences 5 (60%) All BSc (IT) programmes are subject to a selection process."
         },
         {
             "course_name": "Computer Science and Mathematics",
             "course_code": "",
             "duration": "",
             "aps": "32",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": "50"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "6",
-                    "percentage": "70"
-                },
-                {
-                    "subject": "Physical Sciences",
-                    "level": "5",
-                    "percentage": "60"
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [
+                "English 4 (50%), Mathematics 6 (70%), Physical Sciences 5 (60%) All BSc (IT) programmes are subject to a selection process"
+            ],
+            "rawRequirements": "English 4 (50%), Mathematics 6 (70%), Physical Sciences 5 (60%) All BSc (IT) programmes are subject to a selection process."
         },
         {
             "course_name": "Computer Science and Physics",
             "course_code": "",
             "duration": "",
             "aps": "32",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": "50"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "5",
-                    "percentage": "60"
-                },
-                {
-                    "subject": "Physical Sciences",
-                    "level": "5",
-                    "percentage": "60"
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [
+                "English 4 (50%), Mathematics 5 (60%), Physical Sciences 5 (60%) All BSc (IT) programmes are subject to a selection process"
+            ],
+            "rawRequirements": "English 4 (50%), Mathematics 5 (60%), Physical Sciences 5 (60%) All BSc (IT) programmes are subject to a selection process."
         },
         {
             "course_name": "Data Science",
             "course_code": "",
             "duration": "",
             "aps": "32",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": "50"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "6",
-                    "percentage": "70"
-                },
-                {
-                    "subject": "Physical Sciences",
-                    "level": "5",
-                    "percentage": "60"
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [
+                "English 4 (50%), Mathematics 6 (70%), Physical Sciences 5 (60%) All BSc (IT) programmes are subject to a selection process"
+            ],
+            "rawRequirements": "English 4 (50%), Mathematics 6 (70%), Physical Sciences 5 (60%) All BSc (IT) programmes are subject to a selection process."
         },
         {
             "course_name": "Computer Science and Business Management",
             "course_code": "",
             "duration": "",
             "aps": "32",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": "50"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "5",
-                    "percentage": "60"
-                },
-                {
-                    "subject": "Physical Sciences",
-                    "level": "4",
-                    "percentage": "50"
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [
+                "English 4 (50%), Mathematics 5 (60%), Physical Sciences 4 (50%) All BSc (IT) programmes are subject to a selection process"
+            ],
+            "rawRequirements": "English 4 (50%), Mathematics 5 (60%), Physical Sciences 4 (50%) All BSc (IT) programmes are subject to a selection process."
         },
         {
             "course_name": "Computer Information Systems (CompInfoSys)",
@@ -2113,7 +2301,9 @@
                     "level": "4",
                     "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 4 (50%)"
         },
         {
             "course_name": "Agricultural Economics",
@@ -2131,7 +2321,9 @@
                     "level": "5",
                     "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 5 (60%)"
         },
         {
             "course_name": "Bachelor of Sustainable Food Systems",
@@ -2148,12 +2340,10 @@
                     "subject": "Mathematics",
                     "level": "2",
                     "percentage": "30"
-                },
-                {
-                    "subject": "Mathematical Literacy at Level 5 (60%) will also be accepted",
-                    "level": ""
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 2 (30%). Mathematical Literacy at Level 5 (60%) will also be accepted. Mathematical Literacy at Level 5 (60%) will also be accepted."
         },
         {
             "course_name": "Agricultural Management*",
@@ -2165,13 +2355,10 @@
                     "subject": "English",
                     "level": "4",
                     "percentage": "50"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "3",
-                    "percentage": "40"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 3 (40%) Mathematical Literacy on Level 7 (80%) will also be accepted IF the AP is 31 or above (excluding BAgric majoring in Agricultural Economics)."
         },
         {
             "course_name": "Agricultural Extension*",
@@ -2183,13 +2370,10 @@
                     "subject": "English",
                     "level": "4",
                     "percentage": "50"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "3",
-                    "percentage": "40"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 3 (40%) Mathematical Literacy on Level 7 (80%) will also be accepted IF the AP is 31 or above (excluding BAgric majoring in Agricultural Economics)."
         },
         {
             "course_name": "Animal Production Management*",
@@ -2201,13 +2385,10 @@
                     "subject": "English",
                     "level": "4",
                     "percentage": "50"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "3",
-                    "percentage": "40"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 3 (40%) Mathematical Literacy on Level 7 (80%) will also be accepted IF the AP is 31 or above (excluding BAgric majoring in Agricultural Economics)."
         },
         {
             "course_name": "Crop Production *",
@@ -2219,13 +2400,10 @@
                     "subject": "English",
                     "level": "4",
                     "percentage": "50"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "3",
-                    "percentage": "40"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 3 (40%) Mathematical Literacy on Level 7 (80%) will also be accepted IF the AP is 31 or above (excluding BAgric majoring in Agricultural Economics)."
         },
         {
             "course_name": "Mixed Farming Management*",
@@ -2237,13 +2415,10 @@
                     "subject": "English",
                     "level": "4",
                     "percentage": "50"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "3",
-                    "percentage": "40"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 3 (40%) Mathematical Literacy on Level 7 (80%) will also be accepted IF the AP is 31 or above (excluding BAgric majoring in Agricultural Economics)."
         },
         {
             "course_name": "Irrigation Management",
@@ -2255,13 +2430,10 @@
                     "subject": "English",
                     "level": "4",
                     "percentage": "50"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "3",
-                    "percentage": "40"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 3 (40%) Mathematical Literacy on Level 7 (80%) will also be accepted IF the AP is 31 or above (excluding BAgric majoring in Agricultural Economics)."
         },
         {
             "course_name": "Animal Science",
@@ -2280,16 +2452,13 @@
                     "percentage": "60"
                 },
                 {
-                    "subject": "Physical Science (Compulsory)",
-                    "level": "5",
-                    "percentage": "60"
-                },
-                {
-                    "subject": "Life Sciences or Agricultural Sciences",
+                    "subject": "Physical Science",
                     "level": "5",
                     "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 5 (60%), Physical Science (Compulsory) 5 (60%), Life Sciences or Agricultural Sciences 5 (60%) Physical Sciences and Mathematics are COMPULSORY if you want to take Chemistry modules. The options are between Life Sciences and Agricultural Sciences."
         },
         {
             "course_name": "Agrometeorology",
@@ -2308,16 +2477,13 @@
                     "percentage": "60"
                 },
                 {
-                    "subject": "Physical Science (Compulsory)",
-                    "level": "5",
-                    "percentage": "60"
-                },
-                {
-                    "subject": "Life Sciences or Agricultural Sciences",
+                    "subject": "Physical Science",
                     "level": "5",
                     "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 5 (60%), Physical Science (Compulsory) 5 (60%), Life Sciences or Agricultural Sciences 5 (60%) Physical Sciences and Mathematics are COMPULSORY if you want to take Chemistry modules. The options are between Life Sciences and Agricultural Sciences."
         },
         {
             "course_name": "Agronomy",
@@ -2336,16 +2502,13 @@
                     "percentage": "60"
                 },
                 {
-                    "subject": "Physical Science (Compulsory)",
-                    "level": "5",
-                    "percentage": "60"
-                },
-                {
-                    "subject": "Life Sciences or Agricultural Sciences",
+                    "subject": "Physical Science",
                     "level": "5",
                     "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 5 (60%), Physical Science (Compulsory) 5 (60%), Life Sciences or Agricultural Sciences 5 (60%) Physical Sciences and Mathematics are COMPULSORY if you want to take Chemistry modules. The options are between Life Sciences and Agricultural Sciences."
         },
         {
             "course_name": "Plant Breeding",
@@ -2364,16 +2527,13 @@
                     "percentage": "60"
                 },
                 {
-                    "subject": "Physical Science (Compulsory)",
-                    "level": "5",
-                    "percentage": "60"
-                },
-                {
-                    "subject": "Life Sciences or Agricultural Sciences",
+                    "subject": "Physical Science",
                     "level": "5",
                     "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 5 (60%), Physical Science (Compulsory) 5 (60%), Life Sciences or Agricultural Sciences 5 (60%) Physical Sciences and Mathematics are COMPULSORY if you want to take Chemistry modules. The options are between Life Sciences and Agricultural Sciences."
         },
         {
             "course_name": "Plant Pathology",
@@ -2392,16 +2552,13 @@
                     "percentage": "60"
                 },
                 {
-                    "subject": "Physical Science (Compulsory)",
-                    "level": "5",
-                    "percentage": "60"
-                },
-                {
-                    "subject": "Life Sciences or Agricultural Sciences",
+                    "subject": "Physical Science",
                     "level": "5",
                     "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 5 (60%), Physical Science (Compulsory) 5 (60%), Life Sciences or Agricultural Sciences 5 (60%) Physical Sciences and Mathematics are COMPULSORY if you want to take Chemistry modules. The options are between Life Sciences and Agricultural Sciences."
         },
         {
             "course_name": "Soil Science",
@@ -2420,23 +2577,30 @@
                     "percentage": "60"
                 },
                 {
-                    "subject": "Physical Science (Compulsory)",
-                    "level": "5",
-                    "percentage": "60"
-                },
-                {
-                    "subject": "Life Sciences or Agricultural Sciences",
+                    "subject": "Physical Science",
                     "level": "5",
                     "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 5 (60%), Physical Science (Compulsory) 5 (60%), Life Sciences or Agricultural Sciences 5 (60%) Physical Sciences and Mathematics are COMPULSORY if you want to take Chemistry modules. The options are between Life Sciences and Agricultural Sciences."
         },
         {
             "course_name": "Architecture (BArch)",
             "course_code": "",
             "duration": "",
             "aps": "30",
-            "required_subjects": []
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "nonAcademicRequirements": [
+                "You must pass a selection process"
+            ],
+            "rawRequirements": "Selection is required. You must pass a selection process. Visit www.ufs.ac.za/arch-selection, print the selection form, and submit completed form to [email protected] before/on 31 July 2026. English 4 (50%), Mathematics 4 (50%) Closing date for application and the submission of your selection form is 31 July 2026."
         },
         {
             "course_name": "Construction Economics and Management (full-time)",
@@ -2445,10 +2609,6 @@
             "aps": "30",
             "required_subjects": [
                 {
-                    "subject": "SUBJECT TO SELECTION",
-                    "level": ""
-                },
-                {
                     "subject": "English",
                     "level": "4",
                     "percentage": "50"
@@ -2457,13 +2617,10 @@
                     "subject": "Mathematics",
                     "level": "5",
                     "percentage": "60"
-                },
-                {
-                    "subject": "Economics or Business Studies or Accounting or Physical Science",
-                    "level": "4",
-                    "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "SUBJECT TO SELECTION. English 4 (50%), Mathematics 5 (60%), Economics or Business Studies or Accounting or Physical Science 4 (50%) The full-time option to study a BSc (Construction Economics and Management) programme is usually applicable to prospective students who are currently in Grade 12, or other qualifying candidates who wish to study on a full-time basis. Closing date for applications is 30 September 2026."
         },
         {
             "course_name": "Construction Management (Compact Learning)",
@@ -2472,10 +2629,6 @@
             "aps": "30",
             "required_subjects": [
                 {
-                    "subject": "SUBJECT TO SELECTION",
-                    "level": ""
-                },
-                {
                     "subject": "English",
                     "level": "4",
                     "percentage": "50"
@@ -2484,13 +2637,10 @@
                     "subject": "Mathematics",
                     "level": "5",
                     "percentage": "60"
-                },
-                {
-                    "subject": "Economics or Business Studies or Accounting or Physical Science",
-                    "level": "4",
-                    "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "SUBJECT TO SELECTION. English 4 (50%), Mathematics 5 (60%), Economics or Business Studies or Accounting or Physical Science 4 (50%) Applicants must be at least 22 years of age. Applicants must submit/supply proof of full-time employment in the construction industry. Closing date for applications for the programmes offered in the Department of Construction Management and Quantity Surveying is 30 September 2026."
         },
         {
             "course_name": "Quantity Surveying (Compact Learning)",
@@ -2499,10 +2649,6 @@
             "aps": "30",
             "required_subjects": [
                 {
-                    "subject": "SUBJECT TO SELECTION",
-                    "level": ""
-                },
-                {
                     "subject": "English",
                     "level": "4",
                     "percentage": "50"
@@ -2511,13 +2657,10 @@
                     "subject": "Mathematics",
                     "level": "5",
                     "percentage": "60"
-                },
-                {
-                    "subject": "Economics or Business Studies or Accounting or Physical Science",
-                    "level": "4",
-                    "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "SUBJECT TO SELECTION. English 4 (50%), Mathematics 5 (60%), Economics or Business Studies or Accounting or Physical Science 4 (50%) Applicants must be at least 22 years of age. Applicants must submit/supply proof of full-time employment in the construction industry. Closing date for applications for the programmes offered in the Department of Construction Management and Quantity Surveying is 30 September 2026."
         },
         {
             "course_name": "Botany and Life Sciences",
@@ -2545,7 +2688,9 @@
                     "level": "5",
                     "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 5 (60%), Life Sciences 5 (60%), Physical Sciences 5 (60%)"
         },
         {
             "course_name": "Life Sciences",
@@ -2573,7 +2718,9 @@
                     "level": "5",
                     "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 5 (60%), Life Sciences 5 (60%), Physical Sciences 5 (60%)"
         },
         {
             "course_name": "Zoology and Life Sciences",
@@ -2601,7 +2748,9 @@
                     "level": "5",
                     "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 5 (60%), Life Sciences 5 (60%), Physical Sciences 5 (60%)"
         },
         {
             "course_name": "Geography and Environmental Geography",
@@ -2624,7 +2773,9 @@
                     "level": "5",
                     "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 5 (60%), Life Sciences 5 (60%)"
         },
         {
             "course_name": "Geography",
@@ -2652,7 +2803,9 @@
                     "level": "5",
                     "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 5 (60%), Life Sciences 5 (60%), Physical Sciences 5 (60%)"
         },
         {
             "course_name": "Computer Science and Management",
@@ -2675,7 +2828,9 @@
                     "level": "4",
                     "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 5 (60%), Physical Sciences 4 (50%)"
         }
     ],
     "FACULTY OF THE HUMANITIES": [
@@ -2684,26 +2839,29 @@
             "course_code": "",
             "duration": "",
             "aps": "35",
-            "required_subjects": []
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English - 5 (60%) - Subject to selection. Closing date for applications is 31 July 2026. We prioritise direct school leavers' admission to the programme to increase this group's access to higher education. As such, applicants who are already in the higher education system, holding a degree or a qualification, may have a lower chance of being selected. First-choice social work applications are given preference."
         },
         {
             "course_name": "Bachelor of Community Development (BCommDev)",
             "course_code": "",
             "duration": "",
             "aps": "30",
-            "required_subjects": [
-                {
-                    "subject": "English - 5 (60%) - Subject to selection",
-                    "level": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [
+                "Admission is subject to a selection process"
+            ],
+            "rawRequirements": "English - 5 (60%) - Subject to selection. An AP of 30 OR a Diploma in Vocational Skills with a minimum pass rate of Level 4 in English is required. Admission is subject to a selection process."
         },
         {
             "course_name": "BSocSci",
             "course_code": "",
             "duration": "",
             "aps": "30",
-            "required_subjects": []
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%) - The Bachelor of Social Sciences degree (BSocSci) makes provision for majoring in any two of the following subject fields: Psychology, Sociology, Anthropology, Criminology, Political Science, Industrial Psychology The programme is listed under 'THE FOLLOWING PROGRAMMES ARE PRESENTED ON THE QWAQWA CAMPUS:' section, but the table's 'CAMPUS' column states 'BC' (Bloemfontein Campus). This may be a data inconsistency or typo in the table row."
         },
         {
             "course_name": "Higher Certificate in Music Performance",
@@ -2715,68 +2873,77 @@
                     "subject": "English",
                     "level": "4",
                     "percentage": "50"
-                },
-                {
-                    "subject": "Subject to selection",
-                    "level": ""
-                },
-                {
-                    "subject": "A compulsory audition",
-                    "level": ""
-                },
-                {
-                    "subject": "musical aptitude test before 30 September 2026 on the chosen instrument or in singing",
-                    "level": ""
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [
+                "A compulsory audition and musical aptitude test before 30 September 2026 on the chosen instrument or in singing",
+                "za/humanities/departments-and-divisions/odeion-school-of-music-home/prospective-students/auditions-for-admission"
+            ],
+            "rawRequirements": "English 4 (50%). Subject to selection. A compulsory audition and musical aptitude test before 30 September 2026 on the chosen instrument or in singing. For more Information: www.ufs.ac.za/humanities/departments-and-divisions/odeion-school-of-music-home/prospective-students/auditions-for-admission"
         },
         {
             "course_name": "Diploma in Music",
             "course_code": "",
             "duration": "",
             "aps": "25",
-            "required_subjects": []
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "nonAcademicRequirements": [
+                "Unisa, ABRSM, or Trinity College Grade 5 in principal instrument or voice or equivalent skills; Unisa or ABRSM Grade 3 in Music Theory is advised; a compulsory audition and theory proficiency test before 30 September 2026",
+                "za/humanities/departments-and-divisions/odeion-school-of-music-home/prospective-students/auditions-for-admission"
+            ],
+            "rawRequirements": "English 4 (50%). Subject to selection. Unisa, ABRSM, or Trinity College Grade 5 in principal instrument or voice or equivalent skills; Unisa or ABRSM Grade 3 in Music Theory is advised; a compulsory audition and theory proficiency test before 30 September 2026. For more information: www.ufs.ac.za/humanities/departments-and-divisions/odeion-school-of-music-home/prospective-students/auditions-for-admission"
         },
         {
             "course_name": "Advanced Diploma in Music",
             "course_code": "",
             "duration": "",
             "aps": "",
-            "required_subjects": [
-                {
-                    "subject": "Completed a Diploma in Music or relevant NQF6",
-                    "level": ""
-                },
-                {
-                    "subject": "A compulsory audition before 30 September",
-                    "level": "2026",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [
+                "A compulsory audition before 30 September 2026",
+                "za/humanities/departments-and-divisions/odeion-school-of-music-home/prospective-students/auditions-for-admission"
+            ],
+            "rawRequirements": "Completed a Diploma in Music or relevant NQF6. A compulsory audition before 30 September 2026. For more information: www.ufs.ac.za/humanities/departments-and-divisions/odeion-school-of-music-home/prospective-students/auditions-for-admission"
         },
         {
             "course_name": "Advanced Diploma in Opera Studies",
             "course_code": "",
             "duration": "",
             "aps": "",
-            "required_subjects": [
-                {
-                    "subject": "Completed a Diploma in Music or relevant NQF6",
-                    "level": ""
-                },
-                {
-                    "subject": "A compulsory audition before 30 September",
-                    "level": "2026",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [
+                "A compulsory audition before 30 September 2026",
+                "za/humanities/departments-and-divisions/odeion-school-of-music-home/prospective-students/auditions-for-admission"
+            ],
+            "rawRequirements": "Completed a Diploma in Music or relevant NQF6. A compulsory audition before 30 September 2026. For more information: www.ufs.ac.za/humanities/departments-and-divisions/odeion-school-of-music-home/prospective-students/auditions-for-admission"
         },
         {
             "course_name": "BA (Language Practice)",
             "course_code": "",
             "duration": "",
             "aps": "30",
-            "required_subjects": []
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Language admission requirements",
+                    "level": "5",
+                    "percentage": "60"
+                }
+            ],
+            "nonAcademicRequirements": [
+                "The closing date for the application and the portfolio of creative work and selection form is 30 September 2026"
+            ],
+            "rawRequirements": "English 5 (60%). Subject to selection. Language admission requirements: An achievement level of no less than Level 5 (60%) for any home language (HL) taken in Grade 12. An achievement level of no less than 65% for any first additional language (FAL) taken in Grade 12. A second additional language (SAL) does not count for admission purposes. The closing date for the application and the portfolio of creative work and selection form is 30 September 2026."
         },
         {
             "course_name": "BA (Governance and Political Transformation)",
@@ -2789,21 +2956,49 @@
                     "level": "4",
                     "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%)."
         },
         {
             "course_name": "BA (Integrated Organisational Communication)",
             "course_code": "",
             "duration": "",
             "aps": "30",
-            "required_subjects": []
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Language admission requirements",
+                    "level": "6",
+                    "percentage": "60"
+                }
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 5 (60%). Language admission requirements: An achievement level of no less than Level 6 (60%) for English home language (HL) OR an achievement level of no less than 65% for English first additional language (FAL) or English second additional language (SAL)."
         },
         {
             "course_name": "BA (Journalism)",
             "course_code": "",
             "duration": "",
             "aps": "30",
-            "required_subjects": []
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Language admission requirements",
+                    "level": "6",
+                    "percentage": "60"
+                }
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 5 (60%). Language admission requirements: An achievement level of no less than Level 6 (60%) for English home language (HL) OR an achievement level of no less than 65% for English first additional language (FAL) or English second additional language (SAL)."
         },
         {
             "course_name": "BA (Fine Arts)",
@@ -2815,32 +3010,23 @@
                     "subject": "English",
                     "level": "4",
                     "percentage": "50"
-                },
-                {
-                    "subject": "Subject to selection",
-                    "level": ""
-                },
-                {
-                    "subject": "The closing date for the application",
-                    "level": ""
-                },
-                {
-                    "subject": "the portfolio of creative work",
-                    "level": ""
-                },
-                {
-                    "subject": "selection form is 30 September",
-                    "level": "2026",
-                    "percentage": ""
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [
+                "The closing date for the application and the portfolio of creative work and selection form is 30 September 2026"
+            ],
+            "rawRequirements": "English 4 (50%). Subject to selection. The closing date for the application and the portfolio of creative work and selection form is 30 September 2026."
         },
         {
             "course_name": "BA (Drama and Theatre Arts)",
             "course_code": "",
             "duration": "",
             "aps": "30",
-            "required_subjects": []
+            "required_subjects": [],
+            "nonAcademicRequirements": [
+                "Drama experience at school level is recommended and a compulsory audition and interview will be conducted for selection"
+            ],
+            "rawRequirements": "English 5 (60%) HL. Subject to selection. An achievement level of 60% for English home language (HL). An achievement level of no less than 65% for English first additional language (FAL) or second additional language (SAL). Drama experience at school level is recommended and a compulsory audition and interview will be conducted for selection. Closing date for application is 30 September 2026."
         },
         {
             "course_name": "BA General",
@@ -2852,12 +3038,10 @@
                     "subject": "English",
                     "level": "4",
                     "percentage": "50"
-                },
-                {
-                    "subject": "See the majors offered below",
-                    "level": ""
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%). See the majors offered below."
         },
         {
             "course_name": "BA specialising in Languages",
@@ -2870,21 +3054,45 @@
                     "level": "4",
                     "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%)."
         },
         {
             "course_name": "Bachelor of Music",
             "course_code": "",
             "duration": "",
             "aps": "30",
-            "required_subjects": []
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "nonAcademicRequirements": [
+                "Music Theory Unisa or ABRSM Grade 5 or equivalent; Music Performance Unisa, ABRSM, or Trinity College Grade 7 or equivalent; Compulsory audition and theory proficiency test before 30 September 2026",
+                "za/humanities/departments-and-divisions/odeion-school-of-music-home/prospective-students/auditions-for-admission"
+            ],
+            "rawRequirements": "English 4 (50%). Subject to selection. Music Theory Unisa or ABRSM Grade 5 or equivalent; Music Performance Unisa, ABRSM, or Trinity College Grade 7 or equivalent; Compulsory audition and theory proficiency test before 30 September 2026. Contact the Odeion School of Music for an appointment on +27 51 401 2810 or [email protected]. For more information: www.ufs.ac.za/humanities/departments-and-divisions/odeion-school-of-music-home/prospective-students/auditions-for-admission"
         },
         {
             "course_name": "BA (Music)",
             "course_code": "",
             "duration": "",
             "aps": "30",
-            "required_subjects": []
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "nonAcademicRequirements": [
+                "Music Theory Unisa or ABRSM Grade 5 or equivalent; Music Performance Unisa, ABRSM, or Trinity College Grade 7 or equivalent; Compulsory audition and theory proficiency test before 30 September 2026",
+                "za/humanities/departments-and-divisions/odeion-school-of-music-home/prospective-students/auditions-for-admission"
+            ],
+            "rawRequirements": "English 4 (50%). Subject to selection. Music Theory Unisa or ABRSM Grade 5 or equivalent; Music Performance Unisa, ABRSM, or Trinity College Grade 7 or equivalent; Compulsory audition and theory proficiency test before 30 September 2026. Contact the Odeion School of Music for an appointment on +27 51 401 2810 or [email protected]. For more information: www.ufs.ac.za/humanities/departments-and-divisions/odeion-school-of-music-home/prospective-students/auditions-for-admission"
         },
         {
             "course_name": "Bachelor of Community Development",
@@ -2896,31 +3104,34 @@
                     "subject": "English",
                     "level": "5",
                     "percentage": "60"
-                },
-                {
-                    "subject": "Subject to selection",
-                    "level": ""
-                },
-                {
-                    "subject": "An AP of 30 OR a Diploma in Vocational Skills with a minimum pass rate of Level 4 in English is required",
-                    "level": ""
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [
+                "Admission is subject to a selection process"
+            ],
+            "rawRequirements": "English 5 (60%). Subject to selection. An AP of 30 OR a Diploma in Vocational Skills with a minimum pass rate of Level 4 in English is required. Admission is subject to a selection process."
         }
     ],
-    "FACULTY OF THEOLOGY & RELIGION": [
+    "Faculty of Theology and Religion": [
         {
             "course_name": "Bachelor of Divinity* (BDiv)",
             "course_code": "",
             "duration": "",
             "aps": "28",
             "required_subjects": [
-                "English 4 (50%). Subject to selection. Unisa, ABRSM, or Trinity College Grade 5 in principal instrument or voice or equivalent skills; Unisa or ABRSM Grade 3 in Music Theory is advised; a compulsory audition and theory proficiency test before 30 September 2026."
+                {
+                    "subject": "Minimum Admission Requirements",
+                    "level": "4",
+                    "percentage": "50"
+                }
             ],
-            "rawRequirements": "English 4 (50%). Subject to selection. Unisa, ABRSM, or Trinity College Grade 5 in principal instrument or voice or equivalent skills; Unisa or ABRSM Grade 3 in Music Theory is advised; a compulsory audition and theory proficiency test before 30 September 2026."
+            "nonAcademicRequirements": [
+                "The Faculty of Theology and Religion Admission Committee makes final admission decisions"
+            ],
+            "rawRequirements": "Minimum Admission Requirements: English 4 (50%). All first-time entering mainstream students must write the UFS test of academic literacy. Although the Academic and Quantitative Literacy tests (NBT) are written, only the results of the Academic Literacy test are used during the registration process. If the stipulated requirements of the UFS test of academic literacy have not been met or the results of the tests cannot be submitted, students will be required to register and successfully complete the applicable development module. Academic Plan Code: BC940301. All applicants are considered for selection based on information submitted on a selection form; completing this form is mandatory for consideration. The Faculty of Theology and Religion Admission Committee makes final admission decisions. The Bachelor of Divinity is a qualification in Theology that focuses on professional ministry."
         }
     ],
-    "FACULTY OF ECONOMIC & MANAGEMENT SCIENCES": [
+    "FACULTY OF ECONOMIC AND MANAGEMENT SCIENCES": [
         {
             "course_name": "BCom",
             "course_code": "",
@@ -2931,13 +3142,10 @@
                     "subject": "English",
                     "level": "4",
                     "percentage": "50"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "4",
-                    "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 4 (50%) Bloemfontein Campus"
         },
         {
             "course_name": "BCom with specialisation in Economics",
@@ -2949,13 +3157,10 @@
                     "subject": "English",
                     "level": "4",
                     "percentage": "50"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "4",
-                    "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 4 (50%) Bloemfontein Campus"
         },
         {
             "course_name": "BCom with specialisation in Finance",
@@ -2967,13 +3172,10 @@
                     "subject": "English",
                     "level": "4",
                     "percentage": "50"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "4",
-                    "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 4 (50%) Bloemfontein Campus"
         },
         {
             "course_name": "BCom with specialisation in Business Analytics",
@@ -2985,13 +3187,10 @@
                     "subject": "English",
                     "level": "4",
                     "percentage": "50"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "5",
-                    "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 5 (60%) Bloemfontein Campus"
         },
         {
             "course_name": "BCom with specialisation in Marketing",
@@ -3003,13 +3202,10 @@
                     "subject": "English",
                     "level": "4",
                     "percentage": "50"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "3",
-                    "percentage": "40"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 3 (40%) Bloemfontein Campus"
         },
         {
             "course_name": "BCom with specialisation in Business Management",
@@ -3021,13 +3217,10 @@
                     "subject": "English",
                     "level": "4",
                     "percentage": "50"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "3",
-                    "percentage": "40"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 3 (40%) Bloemfontein Campus"
         },
         {
             "course_name": "BCom with specialisation in Human Resource Management",
@@ -3039,13 +3232,10 @@
                     "subject": "English",
                     "level": "4",
                     "percentage": "50"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "3",
-                    "percentage": "40"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 3 (40%) Bloemfontein Campus"
         },
         {
             "course_name": "BCom (Law)",
@@ -3057,13 +3247,10 @@
                     "subject": "English",
                     "level": "4",
                     "percentage": "50"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "4",
-                    "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 4 (50%) Bloemfontein Campus"
         },
         {
             "course_name": "BAcc",
@@ -3075,13 +3262,10 @@
                     "subject": "English",
                     "level": "4",
                     "percentage": "50"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "5",
-                    "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 5 (60%) The BAcc is accredited by the SA Institute of Chartered Accountants (SAICA) for aspiring Chartered Accountants (SA). This, together with the PGDip (CA) or BAcc Honours, constitutes the 'CA programme' offered by the UFS. SAICA has awarded the CA programme offered by the UFS a 'Level 1' rating (the best available rating). The performance of UFS Accountancy graduates in the SAICA professional examinations and the demand for these graduates by employers, bear testimony to the quality of the CA programme."
         },
         {
             "course_name": "BCom (Accounting)",
@@ -3093,13 +3277,10 @@
                     "subject": "English",
                     "level": "4",
                     "percentage": "50"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "4",
-                    "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 4 (50%) The BCom (Accounting) degree is aimed at the general accountancy professions (including AGA(SA), SAIPA, ACCA, and CIMA). Students who complete the BCom (Accounting) degree and still wish to pursue the chartered accountancy route will first have to complete the PGDip (GA) or BComHons (Acc) whereafter they will be eligible to register for the PGDip (CA) or BAcc Honours."
         },
         {
             "course_name": "BAdmin",
@@ -3111,13 +3292,10 @@
                     "subject": "English",
                     "level": "4",
                     "percentage": "50"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "3",
-                    "percentage": "30"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 3 (30%) Bloemfontein Campus"
         },
         {
             "course_name": "BCom with specialisation in Management",
@@ -3129,13 +3307,10 @@
                     "subject": "English",
                     "level": "4",
                     "percentage": "50"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "4",
-                    "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 4 (50%) Qwaqwa Campus"
         },
         {
             "course_name": "Bachelor of Administration",
@@ -3147,13 +3322,10 @@
                     "subject": "English",
                     "level": "4",
                     "percentage": "50"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "2",
-                    "percentage": "30"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English 4 (50%), Mathematics 2 (30%) Qwaqwa Campus"
         }
     ]
 }

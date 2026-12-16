@@ -32,11 +32,13 @@ def validate_uj_data():
             if "required_subjects" not in course:
                 errors.append(f"Missing required_subjects for {name}")
             else:
-                for subj in course["required_subjects"]:
-                    if "subject" not in subj:
-                        errors.append(f"Subject missing 'subject' name in {name}")
-                    if "level" not in subj and "percentage" not in subj:
-                        warnings.append(f"Subject '{subj.get('subject')}' missing both level and percentage in {name}")
+                for item in course["required_subjects"]:
+                    subjs = item if isinstance(item, list) else [item]
+                    for subj in subjs:
+                        if "subject" not in subj:
+                            errors.append(f"Subject missing 'subject' name in {name}")
+                        if "level" not in subj and "percentage" not in subj:
+                            warnings.append(f"Subject '{subj.get('subject')}' missing both level and percentage in {name}")
 
             if "nonAcademicRequirements" not in course:
                 errors.append(f"Missing nonAcademicRequirements for {name}")

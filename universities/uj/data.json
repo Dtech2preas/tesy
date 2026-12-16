@@ -11,16 +11,18 @@
                     "level": "5",
                     "percentage": "60"
                 },
-                {
-                    "subject": "Mathematics",
-                    "level": "4",
-                    "percentage": "50"
-                },
-                {
-                    "subject": "Mathematical Literacy",
-                    "level": "5",
-                    "percentage": "60"
-                }
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
             ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English: 5 (60%+), Mathematics: 4 (50%+) OR Mathematical Literacy: 5 (60%+) Minimum APS of 32 with Mathematics OR 33 with Mathematical Literacy."
@@ -459,6 +461,11 @@
                     "subject": "English",
                     "level": "5",
                     "percentage": "60"
+                },
+                {
+                    "subject": "for English",
+                    "level": "5",
+                    "percentage": "60"
                 }
             ],
             "nonAcademicRequirements": [
@@ -512,6 +519,11 @@
                     "subject": "English",
                     "level": "5",
                     "percentage": "60"
+                },
+                {
+                    "subject": "for English",
+                    "level": "5",
+                    "percentage": "60"
                 }
             ],
             "nonAcademicRequirements": [
@@ -543,6 +555,11 @@
             "required_subjects": [
                 {
                     "subject": "English",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "for English",
                     "level": "5",
                     "percentage": "60"
                 }
@@ -607,6 +624,11 @@
                     "subject": "English",
                     "level": "5",
                     "percentage": "60"
+                },
+                {
+                    "subject": "for English",
+                    "level": "5",
+                    "percentage": "60"
                 }
             ],
             "nonAcademicRequirements": [
@@ -658,16 +680,18 @@
                     "level": "4",
                     "percentage": "50"
                 },
-                {
-                    "subject": "Mathematics",
-                    "level": "3",
-                    "percentage": "40"
-                },
-                {
-                    "subject": "Mathematical Literacy",
-                    "level": "4",
-                    "percentage": "50"
-                }
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
             ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Minimum APS 31 with Mathematics OR 32 with Mathematical Literacy. English 5 (60%+), Additional Language 4 (50%+), Mathematics 3 (40%+) OR Mathematical Literacy 4 (50%+). Qualification Code: B4L03Q. Career: Advocate, Attorney, State Advocate, Legal Advisor, Magistrate, Public Prosecutor. APS can be 31 (with Mathematics) or 32 (with Mathematical Literacy). *Additional Language requirement waived in the case of international students with a non-South African secondary school-leaver's certificate which does not include a second language."
@@ -688,16 +712,18 @@
                     "level": "4",
                     "percentage": "50"
                 },
-                {
-                    "subject": "Mathematics",
-                    "level": "3",
-                    "percentage": "40"
-                },
-                {
-                    "subject": "Mathematical Literacy",
-                    "level": "4",
-                    "percentage": "50"
-                }
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
             ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Minimum APS 31 with Mathematics OR 32 with Mathematical Literacy. English 5 (60%+), Additional Language 4 (50%+), Mathematics 3 (40%+) OR Mathematical Literacy 4 (50%+). Qualification Code: B4A01Q. Career: Legal Advisor, Career in Public Administration. APS can be 31 (with Mathematics) or 32 (with Mathematical Literacy). *Additional Language requirement waived in the case of international students with a non-South African secondary school-leaver's certificate which does not include a second language."
@@ -1522,16 +1548,18 @@
                     "level": "4",
                     "percentage": "50"
                 },
-                {
-                    "subject": "Mathematics",
-                    "level": "4",
-                    "percentage": "50"
-                },
-                {
-                    "subject": "OR Technical Mathematics",
-                    "level": "4",
-                    "percentage": "50"
-                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
                 {
                     "subject": "Physical Science",
                     "level": "4",
@@ -1554,16 +1582,18 @@
                     "level": "4",
                     "percentage": "50"
                 },
-                {
-                    "subject": "Mathematics",
-                    "level": "5",
-                    "percentage": "60"
-                },
-                {
-                    "subject": "OR Technical Mathematics",
-                    "level": "5",
-                    "percentage": "60"
-                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
                 {
                     "subject": "Physical Science",
                     "level": "5",
@@ -1584,16 +1614,18 @@
                     "level": "5",
                     "percentage": "60"
                 },
-                {
-                    "subject": "Mathematics",
-                    "level": "5",
-                    "percentage": "60"
-                },
-                {
-                    "subject": "OR Technical Mathematics",
-                    "level": "5",
-                    "percentage": "60"
-                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
                 {
                     "subject": "Physical Science",
                     "level": "5",
@@ -1614,16 +1646,18 @@
                     "level": "4",
                     "percentage": "50"
                 },
-                {
-                    "subject": "Mathematics",
-                    "level": "5",
-                    "percentage": "60"
-                },
-                {
-                    "subject": "OR Technical Mathematics",
-                    "level": "5",
-                    "percentage": "60"
-                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
                 {
                     "subject": "Physical Science",
                     "level": "5",
@@ -1651,21 +1685,23 @@
                     "level": "4",
                     "percentage": "50"
                 },
-                {
-                    "subject": "Mathematics",
-                    "level": "3",
-                    "percentage": "40"
-                },
-                {
-                    "subject": "OR Technical Mathematics",
-                    "level": "3",
-                    "percentage": "40"
-                },
-                {
-                    "subject": "Mathematical Literacy",
-                    "level": "5",
-                    "percentage": "60"
-                }
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
             ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English 4 (50%+). Mathematics / Technical Mathematics 3 (40%+) OR Mathematical Literacy 5 (60%+). Programme duration is 3 years. Minimum APS 20 with Mathematics OR 22 with Mathematical Literacy."
@@ -1681,16 +1717,18 @@
                     "level": "4",
                     "percentage": "50"
                 },
-                {
-                    "subject": "Mathematics",
-                    "level": "4",
-                    "percentage": "50"
-                },
-                {
-                    "subject": "OR Technical Mathematics",
-                    "level": "4",
-                    "percentage": "50"
-                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
                 {
                     "subject": "Physical Science",
                     "level": "4",
@@ -1718,26 +1756,30 @@
                     "level": "4",
                     "percentage": "50"
                 },
-                {
-                    "subject": "Mathematics",
-                    "level": "5",
-                    "percentage": "60"
-                },
-                {
-                    "subject": "OR Technical Mathematics",
-                    "level": "5",
-                    "percentage": "60"
-                },
-                {
-                    "subject": "Physical Science",
-                    "level": "5",
-                    "percentage": "60"
-                },
-                {
-                    "subject": "Technical Science",
-                    "level": "5",
-                    "percentage": "60"
-                }
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Physical Science",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Technical Science",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
             ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English 4 (50%+), Mathematics / Technical Mathematics 5 (60%+), Physical Science 5 (60%+) OR Technical Science 5 (60%+). Programme duration is 3 years."
@@ -1753,16 +1795,18 @@
                     "level": "4",
                     "percentage": "50"
                 },
-                {
-                    "subject": "Mathematics",
-                    "level": "5",
-                    "percentage": "60"
-                },
-                {
-                    "subject": "OR Technical Mathematics",
-                    "level": "5",
-                    "percentage": "60"
-                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
                 {
                     "subject": "Physical Science",
                     "level": "5",
@@ -1783,16 +1827,18 @@
                     "level": "5",
                     "percentage": "60"
                 },
-                {
-                    "subject": "Mathematics",
-                    "level": "5",
-                    "percentage": "60"
-                },
-                {
-                    "subject": "OR Technical Mathematics",
-                    "level": "5",
-                    "percentage": "60"
-                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
                 {
                     "subject": "Physical Science",
                     "level": "5",
@@ -1813,16 +1859,18 @@
                     "level": "4",
                     "percentage": "50"
                 },
-                {
-                    "subject": "Mathematics",
-                    "level": "5",
-                    "percentage": "60"
-                },
-                {
-                    "subject": "OR Technical Mathematics",
-                    "level": "5",
-                    "percentage": "60"
-                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
                 {
                     "subject": "Physical Science",
                     "level": "5",
@@ -1850,16 +1898,18 @@
                     "level": "4",
                     "percentage": "50"
                 },
-                {
-                    "subject": "Mathematics",
-                    "level": "5",
-                    "percentage": "60"
-                },
-                {
-                    "subject": "OR Technical Mathematics",
-                    "level": "5",
-                    "percentage": "60"
-                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
                 {
                     "subject": "Physical Science",
                     "level": "5",
@@ -1887,21 +1937,23 @@
                     "level": "4",
                     "percentage": "50"
                 },
-                {
-                    "subject": "Mathematics",
-                    "level": "3",
-                    "percentage": "40"
-                },
-                {
-                    "subject": "OR Technical Mathematics",
-                    "level": "3",
-                    "percentage": "40"
-                },
-                {
-                    "subject": "Mathematical Literacy",
-                    "level": "5",
-                    "percentage": "60"
-                }
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
             ],
             "nonAcademicRequirements": [
                 "Duration usually 4 years for extended diploma, but not explicitly stated"
@@ -1919,16 +1971,18 @@
                     "level": "5",
                     "percentage": "60"
                 },
-                {
-                    "subject": "Mathematics",
-                    "level": "5",
-                    "percentage": "60"
-                },
-                {
-                    "subject": "OR Technical Mathematics",
-                    "level": "5",
-                    "percentage": "60"
-                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
                 {
                     "subject": "Physical Science",
                     "level": "5",
@@ -1949,16 +2003,18 @@
                     "level": "4",
                     "percentage": "50"
                 },
-                {
-                    "subject": "Mathematics",
-                    "level": "5",
-                    "percentage": "60"
-                },
-                {
-                    "subject": "OR Technical Mathematics",
-                    "level": "5",
-                    "percentage": "60"
-                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
                 {
                     "subject": "Geography",
                     "level": "5",
@@ -1979,21 +2035,23 @@
                     "level": "4",
                     "percentage": "50"
                 },
-                {
-                    "subject": "Mathematics",
-                    "level": "3",
-                    "percentage": "40"
-                },
-                {
-                    "subject": "OR Technical Mathematics",
-                    "level": "3",
-                    "percentage": "40"
-                },
-                {
-                    "subject": "Mathematical Literacy",
-                    "level": "5",
-                    "percentage": "60"
-                }
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
             ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English 4 (50%+). Mathematics / Technical Mathematics 3 (40%+) OR Mathematical Literacy 5 (60%+). Programme duration is 3 years. Minimum APS 19 with Mathematics OR 21 with Mathematical Literacy."
@@ -2009,16 +2067,18 @@
                     "level": "4",
                     "percentage": "50"
                 },
-                {
-                    "subject": "Mathematics",
-                    "level": "5",
-                    "percentage": "60"
-                },
-                {
-                    "subject": "OR Technical Mathematics",
-                    "level": "5",
-                    "percentage": "60"
-                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
                 {
                     "subject": "Physical Science",
                     "level": "5",
@@ -2039,16 +2099,18 @@
                     "level": "4",
                     "percentage": "50"
                 },
-                {
-                    "subject": "Mathematics",
-                    "level": "5",
-                    "percentage": "60"
-                },
-                {
-                    "subject": "OR Technical Mathematics",
-                    "level": "5",
-                    "percentage": "60"
-                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
                 {
                     "subject": "Physical Science",
                     "level": "5",
@@ -2069,26 +2131,30 @@
                     "level": "4",
                     "percentage": "50"
                 },
-                {
-                    "subject": "Mathematics",
-                    "level": "5",
-                    "percentage": "60"
-                },
-                {
-                    "subject": "OR Technical Mathematics",
-                    "level": "5",
-                    "percentage": "60"
-                },
-                {
-                    "subject": "Physical Science",
-                    "level": "5",
-                    "percentage": "60"
-                },
-                {
-                    "subject": "Technical Science",
-                    "level": "5",
-                    "percentage": "60"
-                }
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Physical Science",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Technical Science",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
             ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English 4 (50%+), Mathematics / Technical Mathematics 5 (60%+), Physical Science 5 (60%+) OR Technical Science 5 (60%+). Programme duration is 3 years."
@@ -2104,16 +2170,18 @@
                     "level": "4",
                     "percentage": "50"
                 },
-                {
-                    "subject": "Mathematics",
-                    "level": "5",
-                    "percentage": "60"
-                },
-                {
-                    "subject": "OR Technical Mathematics",
-                    "level": "5",
-                    "percentage": "60"
-                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
                 {
                     "subject": "Geography",
                     "level": "5",
@@ -2134,16 +2202,18 @@
                     "level": "4",
                     "percentage": "50"
                 },
-                {
-                    "subject": "Mathematics",
-                    "level": "5",
-                    "percentage": "60"
-                },
-                {
-                    "subject": "OR Technical Mathematics",
-                    "level": "5",
-                    "percentage": "60"
-                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
                 {
                     "subject": "Physical Science",
                     "level": "5",
@@ -2164,16 +2234,18 @@
                     "level": "4",
                     "percentage": "50"
                 },
-                {
-                    "subject": "Mathematics",
-                    "level": "5",
-                    "percentage": "60"
-                },
-                {
-                    "subject": "OR Technical Mathematics",
-                    "level": "5",
-                    "percentage": "60"
-                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
                 {
                     "subject": "Physical Science",
                     "level": "5",
@@ -2196,21 +2268,23 @@
                     "level": "4",
                     "percentage": "50"
                 },
-                {
-                    "subject": "Mathematics",
-                    "level": "3",
-                    "percentage": "40"
-                },
-                {
-                    "subject": "OR Technical Mathematics",
-                    "level": "3",
-                    "percentage": "40"
-                },
-                {
-                    "subject": "Mathematical Literacy",
-                    "level": "5",
-                    "percentage": "60"
-                }
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
             ],
             "nonAcademicRequirements": [
                 "Duration usually 4 years for extended diploma, but not explicitly stated"
@@ -2228,16 +2302,18 @@
                     "level": "4",
                     "percentage": "50"
                 },
-                {
-                    "subject": "Mathematics",
-                    "level": "4",
-                    "percentage": "50"
-                },
-                {
-                    "subject": "OR Technical Mathematics",
-                    "level": "4",
-                    "percentage": "50"
-                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
                 {
                     "subject": "Physical Science",
                     "level": "4",
@@ -2514,21 +2590,30 @@
             "duration": "4",
             "aps": "28",
             "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "5",
-                    "percentage": "60"
-                },
-                {
-                    "subject": "Additional Language",
-                    "level": "6",
-                    "percentage": "70"
-                },
-                {
-                    "subject": "Mathematics / Technical Maths",
-                    "level": "6",
-                    "percentage": "70"
-                }
+                [
+                    {
+                        "subject": "English",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Additional Language",
+                        "level": "6",
+                        "percentage": "70"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "6",
+                        "percentage": "70"
+                    },
+                    {
+                        "subject": "Technical Maths",
+                        "level": "6",
+                        "percentage": "70"
+                    }
+                ]
             ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English: Home language 5 (60%+) OR Additional Language 6 (70%+). Mathematics / Technical Maths: 6 (70%+). Mathematical Literacy: Not applicable. Physical Science: Not applicable. Life Science: Not applicable. Geography: Not applicable. Career: Educator focusing on high school teaching."
@@ -2539,21 +2624,30 @@
             "duration": "4",
             "aps": "28",
             "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "5",
-                    "percentage": "60"
-                },
-                {
-                    "subject": "Additional Language",
-                    "level": "6",
-                    "percentage": "70"
-                },
-                {
-                    "subject": "Mathematics / Technical Maths",
-                    "level": "6",
-                    "percentage": "70"
-                },
+                [
+                    {
+                        "subject": "English",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Additional Language",
+                        "level": "6",
+                        "percentage": "70"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "6",
+                        "percentage": "70"
+                    },
+                    {
+                        "subject": "Technical Maths",
+                        "level": "6",
+                        "percentage": "70"
+                    }
+                ],
                 {
                     "subject": "Physical Science",
                     "level": "4",
@@ -2569,26 +2663,35 @@
             "duration": "4",
             "aps": "28",
             "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "5",
-                    "percentage": "60"
-                },
-                {
-                    "subject": "Additional Language",
-                    "level": "6",
-                    "percentage": "70"
-                },
-                {
-                    "subject": "Mathematics / Technical Maths",
-                    "level": "4",
-                    "percentage": "50"
-                },
-                {
-                    "subject": "Mathematical Literacy",
-                    "level": "6",
-                    "percentage": "70"
-                },
+                [
+                    {
+                        "subject": "English",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Additional Language",
+                        "level": "6",
+                        "percentage": "70"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Maths",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "6",
+                        "percentage": "70"
+                    }
+                ],
                 {
                     "subject": "Physical Science",
                     "level": "3",
@@ -2609,26 +2712,35 @@
             "duration": "4",
             "aps": "28",
             "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "5",
-                    "percentage": "60"
-                },
-                {
-                    "subject": "Additional Language",
-                    "level": "6",
-                    "percentage": "70"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "4",
-                    "percentage": "50"
-                },
-                {
-                    "subject": "Mathematical Literacy / Technical Mathematics",
-                    "level": "5",
-                    "percentage": "60"
-                }
+                [
+                    {
+                        "subject": "English",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Additional Language",
+                        "level": "6",
+                        "percentage": "70"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
             ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English: Home language 5 (60%+) OR Additional Language 6 (70%+). Mathematics: 4 (50%+) OR Mathematical Literacy / Technical Mathematics: 5 (60%+). Career: Educator focusing on high school teaching."
@@ -2639,16 +2751,18 @@
             "duration": "4",
             "aps": "28",
             "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "5",
-                    "percentage": "60"
-                },
-                {
-                    "subject": "Additional Language",
-                    "level": "6",
-                    "percentage": "70"
-                }
+                [
+                    {
+                        "subject": "English",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Additional Language",
+                        "level": "6",
+                        "percentage": "70"
+                    }
+                ]
             ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English: Home language 5 (60%+) OR Additional Language 6 (70%+). Career: Educator focusing on high school teaching."
@@ -2659,26 +2773,35 @@
             "duration": "4",
             "aps": "28",
             "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "5",
-                    "percentage": "60"
-                },
-                {
-                    "subject": "Additional Language",
-                    "level": "6",
-                    "percentage": "70"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "3",
-                    "percentage": "40"
-                },
-                {
-                    "subject": "Mathematical Literacy / Technical Mathematics",
-                    "level": "5",
-                    "percentage": "60"
-                }
+                [
+                    {
+                        "subject": "English",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Additional Language",
+                        "level": "6",
+                        "percentage": "70"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
             ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English: Home language 5 (60%+) OR Additional Language 6 (70%+). Mathematics: 3 (40%+) OR Mathematical Literacy / Technical Mathematics: 5 (60%+). Career: Educator focusing on primary school teaching."
@@ -2689,16 +2812,18 @@
             "duration": "4",
             "aps": "28",
             "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "5",
-                    "percentage": "60"
-                },
-                {
-                    "subject": "Additional Language",
-                    "level": "6",
-                    "percentage": "70"
-                },
+                [
+                    {
+                        "subject": "English",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Additional Language",
+                        "level": "6",
+                        "percentage": "70"
+                    }
+                ],
                 {
                     "subject": "Mathematics",
                     "level": "4",
@@ -2714,16 +2839,18 @@
             "duration": "4",
             "aps": "28",
             "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "5",
-                    "percentage": "60"
-                },
-                {
-                    "subject": "Additional Language",
-                    "level": "6",
-                    "percentage": "70"
-                },
+                [
+                    {
+                        "subject": "English",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Additional Language",
+                        "level": "6",
+                        "percentage": "70"
+                    }
+                ],
                 {
                     "subject": "IsiZulu",
                     "level": "6",
@@ -2739,16 +2866,18 @@
             "duration": "4",
             "aps": "28",
             "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "5",
-                    "percentage": "60"
-                },
-                {
-                    "subject": "Additional Language",
-                    "level": "6",
-                    "percentage": "70"
-                }
+                [
+                    {
+                        "subject": "English",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Additional Language",
+                        "level": "6",
+                        "percentage": "70"
+                    }
+                ]
             ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English: Home language 5 (60%+) OR Additional Language 6 (70%+). IsiZulu: Not applicable. Sepedi: Not applicable. Afrikaans: Not applicable. Career: Educator focusing on high school teaching."
@@ -2759,26 +2888,30 @@
             "duration": "4",
             "aps": "28",
             "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "5",
-                    "percentage": "60"
-                },
-                {
-                    "subject": "Additional Language",
-                    "level": "6",
-                    "percentage": "70"
-                },
-                {
-                    "subject": "Afrikaans",
-                    "level": "4",
-                    "percentage": "50"
-                },
-                {
-                    "subject": "Additional Language",
-                    "level": "5",
-                    "percentage": "60"
-                }
+                [
+                    {
+                        "subject": "English",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Additional Language",
+                        "level": "6",
+                        "percentage": "70"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Afrikaans",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
             ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English: Home language 5 (60%+) OR Additional Language 6 (70%+). Afrikaans: Home language 4 (50%+) OR Additional Language 5 (60%+). IsiZulu: Not applicable. Sepedi: Not applicable. Career: Educator focusing on high school teaching."
@@ -2789,26 +2922,35 @@
             "duration": "4",
             "aps": "28",
             "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "5",
-                    "percentage": "60"
-                },
-                {
-                    "subject": "Additional Language",
-                    "level": "6",
-                    "percentage": "70"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "3",
-                    "percentage": "40"
-                },
-                {
-                    "subject": "Mathematical Literacy / Technical Mathematics",
-                    "level": "5",
-                    "percentage": "60"
-                }
+                [
+                    {
+                        "subject": "English",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Additional Language",
+                        "level": "6",
+                        "percentage": "70"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
             ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English: Home language 5 (60%+) OR Additional Language 6 (70%+). Mathematics: 3 (40%+) OR Mathematical Literacy / Technical Mathematics: 5 (60%+). Career: Educator focusing on primary school teaching."
@@ -2819,16 +2961,18 @@
             "duration": "4",
             "aps": "28",
             "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "5",
-                    "percentage": "60"
-                },
-                {
-                    "subject": "Additional Language",
-                    "level": "6",
-                    "percentage": "70"
-                },
+                [
+                    {
+                        "subject": "English",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Additional Language",
+                        "level": "6",
+                        "percentage": "70"
+                    }
+                ],
                 {
                     "subject": "Mathematics",
                     "level": "4",
@@ -2844,21 +2988,30 @@
             "duration": "4",
             "aps": "28",
             "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "5",
-                    "percentage": "60"
-                },
-                {
-                    "subject": "Additional Language",
-                    "level": "6",
-                    "percentage": "70"
-                },
-                {
-                    "subject": "Mathematics / Technical Maths",
-                    "level": "4",
-                    "percentage": "50"
-                },
+                [
+                    {
+                        "subject": "English",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Additional Language",
+                        "level": "6",
+                        "percentage": "70"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Maths",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
                 {
                     "subject": "Geography",
                     "level": "3",
@@ -2874,26 +3027,30 @@
             "duration": "4",
             "aps": "28",
             "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "5",
-                    "percentage": "60"
-                },
-                {
-                    "subject": "Additional Language",
-                    "level": "6",
-                    "percentage": "70"
-                },
-                {
-                    "subject": "Sepedi",
-                    "level": "4",
-                    "percentage": "50"
-                },
-                {
-                    "subject": "Additional Language",
-                    "level": "5",
-                    "percentage": "60"
-                }
+                [
+                    {
+                        "subject": "English",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Additional Language",
+                        "level": "6",
+                        "percentage": "70"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Sepedi",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
             ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English: Home language 5 (60%+) OR Additional Language 6 (70%+). Sepedi: Home language 4 (50%+) OR Additional Language 5 (60%+). IsiZulu: Not applicable. Afrikaans: Not applicable. Career: Educator focusing on high school teaching."

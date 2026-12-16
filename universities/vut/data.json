@@ -1,841 +1,797 @@
 {
-  "Faculty of Applied and Computer Sciences": [
-    {
-      "course_name": "Dip: Analytical Chemistry",
-      "course_code": "",
-      "duration": "3",
-      "aps": "23",
-      "required_subjects": [
+    "Faculty of Applied and Computer Sciences": [
         {
-          "subject": "English",
-          "level": "4",
-          "percentage": "50-59%"
+            "course_name": "Dip: Analytical Chemistry",
+            "course_code": "",
+            "duration": "3",
+            "aps": "23",
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Engineering Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Physical Science",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Engineering Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "NSC endorsement: Eligibility for Diploma or Bachelor's degree. Compulsory subjects achievement level: English 4 (50-59%), Mathematics or Technical Mathematics or Engineering Mathematics (TVET N4) 4 (50-59%), Physical Science or Engineering Sciences (TVET N4) 4 (50-59%), Any other 3 subjects 9. TOTAL 23 (excl. LO)"
         },
         {
-          "subject": "Mathematics or Technical Mathematics or Engineering Mathematics",
-          "level": "4",
-          "percentage": "50-59%"
+            "course_name": "Dip: Biotechnology",
+            "course_code": "",
+            "duration": "3",
+            "aps": "21",
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Engineering Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Physical Science",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Engineering Science",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Life Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "NSC endorsement: Eligibility for Diploma or Bachelor's degree. Compulsory subjects achievement level: English 4 (50-59%), Mathematics or Engineering Mathematics 60% (50-59%), Physical Science or Engineering Science 60% (50-59%), Life Sciences 4 (50-59%). TOTAL 21 (excl. LO)"
         },
         {
-          "subject": "Physical Science or Engineering Sciences",
-          "level": "4",
-          "percentage": "50-59%"
+            "course_name": "Dip: Non-Destructive Testing",
+            "course_code": "",
+            "duration": "",
+            "aps": "19",
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "3",
+                    "percentage": "40"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Physical Science",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Science",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "NSC endorsement: Eligibility for Diploma. Compulsory subjects achievement level: English 3 (40-49%), Mathematics or Technical Mathematics 3 (40-49%), Physical Science or Technical Science 4 (50-59%). APS 19 (excl. LO)"
         },
         {
-          "subject": "Additional Subject",
-          "level": "3"
+            "course_name": "Bachelor of Health Sciences: Medical Laboratory Science",
+            "course_code": "",
+            "duration": "4",
+            "aps": "27",
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Physical Science",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Science",
+                    "level": "5",
+                    "percentage": "60"
+                }
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "NSC endorsement: Eligibility for Bachelor degree. Compulsory subjects or equivalent (Standard or Higher grade system). NSC Min. points. English 4 (50-59%), Mathematics 4 (50-59%), Physical Science 4 (50-59%), Life Science 5 (60-69%). TOTAL 27 (excl. LO). Applicants may be required to have industrial knowledge (i.e. job shadowing) and may undergo placement testing. Applicants may be required to have industrial knowledge (i.e. job shadowing) and may undergo placement testing."
+        },
+        {
+            "course_name": "Dip: Agricultural Management",
+            "course_code": "",
+            "duration": "3",
+            "aps": "21",
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematics Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Agriculture",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Life Science 3",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "NSC endorsement: Eligibility for Diploma or Bachelor's degree. Compulsory subjects achievement level: English 4 (50-59%), Mathematics or Technical Mathematics 3 (40-49%), Mathematics Literacy 4 (50-59%), Agriculture/Life Science 3/3 (40-49%). TOTAL 21 (Mathematics or Tech Maths excl. LO), 22 (Mathematics Literacy excl. LO). Recommended: Business studies, Economics, Computer Studies, Geography. Minimum APS is 21 for Mathematics or Technical Mathematics, or 22 for Mathematics Literacy. Recommended subjects: Business studies, Economics, Computer Studies, Geography."
+        },
+        {
+            "course_name": "Dip: Environmental Science",
+            "course_code": "",
+            "duration": "3",
+            "aps": "21",
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Physical Science",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "NSC endorsement: Eligibility for Diploma. Compulsory subjects achievement level: English 4 (50-59%), Mathematics 4 (50-59%), Physical Science 4 (50-59%). TOTAL 21 (excl. LO)"
+        },
+        {
+            "course_name": "Dip: Information Technology",
+            "course_code": "",
+            "duration": "3",
+            "aps": "26",
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "6",
+                        "percentage": "70"
+                    }
+                ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "NSC endorsement: Eligibility for Diploma. Compulsory subjects: English 4 (50-59%), Mathematics or Technical Mathematics 4 (50-59%), Mathematical Literacy 6 (70-79%). Other 4 Subjects (Excluding LO). APS 26 (Mathematics or Technical Mathematics, excl. LO) or 28 (Mathematics Literacy, excl. LO). A maximum of 6 subjects are taken into consideration when calculating the total APS score, excluding Life Orientation. Minimum APS is 26 for Mathematics or Technical Mathematics, or 28 for Mathematics Literacy. A maximum of 6 subjects are taken into consideration when calculating the total APS score, excluding Life Orientation."
+        },
+        {
+            "course_name": "Extended Information Technology Programme",
+            "course_code": "",
+            "duration": "",
+            "aps": "24",
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "6",
+                        "percentage": "70"
+                    }
+                ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "NSC endorsement: Eligibility for Diploma. Compulsory subjects: English 4 (50-59%), Mathematics or Technical Mathematics 4 (50-59%), Mathematical Literacy 6 (70-79%). Other 4 Subjects (Excluding LO). APS 24 (Mathematics or Technical Mathematics, excl. LO) or 26 (Mathematics Literacy, excl. LO). A maximum of 6 subjects are taken into consideration when calculating the total APS score, excluding Life Orientation. Minimum APS is 24 for Mathematics or Technical Mathematics, or 26 for Mathematics Literacy. A maximum of 6 subjects are taken into consideration when calculating the total APS score, excluding Life Orientation."
         }
-      ]
-    },
-    {
-      "course_name": "Dip: Biotechnology",
-      "course_code": "",
-      "duration": "3",
-      "aps": "21",
-      "required_subjects": [
+    ],
+    "Faculty of Management Sciences": [
         {
-          "subject": "English",
-          "level": "4",
-          "percentage": "50-59%"
+            "course_name": "Financial Info. Systems",
+            "course_code": "",
+            "duration": "",
+            "aps": "20",
+            "required_subjects": [
+                {
+                    "subject": "Accounting",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "Accounting: 4, English: 4, Mathematics or Technical Mathematics: 3, Mathematical Literacy: 5. Minimum APS Required: 20 (Maths/Technical Maths) or 22 (Maths Lit) excluding Life Orientation. APS for Maths/Technical Maths is 20, or 22 for Maths Literacy. Excludes Life Orientation. This APS applies to Financial Info. Systems and Cost & Management Accounting."
         },
         {
-          "subject": "Mathematics or Engineering Mathematics",
-          "percentage": "50-59%"
+            "course_name": "Cost & Man. Accounting",
+            "course_code": "",
+            "duration": "",
+            "aps": "20",
+            "required_subjects": [
+                {
+                    "subject": "Accounting",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "Accounting: 4, English: 4, Mathematics or Technical Mathematics: 3, Mathematical Literacy: 5. Minimum APS Required: 20 (Maths/Technical Maths) or 22 (Maths Lit) excluding Life Orientation. APS for Maths/Technical Maths is 20, or 22 for Maths Literacy. Excludes Life Orientation. This APS applies to Financial Info. Systems and Cost & Management Accounting."
         },
         {
-          "subject": "Physical Science or Engineering Science",
-          "percentage": "50-59%"
+            "course_name": "Internal Auditing",
+            "course_code": "",
+            "duration": "",
+            "aps": "20",
+            "required_subjects": [
+                {
+                    "subject": "Accounting",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "Accounting: 4, English: 4, Mathematics or Technical Mathematics: 3, Mathematical Literacy: 5. Minimum APS Required: 20 (Maths/Technical Maths) or 23 (Maths Lit) excluding Life Orientation. APS for Maths/Technical Maths is 20, or 23 for Maths Literacy. Excludes Life Orientation. This APS applies to Internal Auditing."
         },
         {
-          "subject": "Life Sciences",
-          "level": "4",
-          "percentage": "50-59%"
+            "course_name": "Human Resources Management",
+            "course_code": "",
+            "duration": "",
+            "aps": "20",
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Maths",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "One other subject",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English: 4, Mathematics or Technical Maths: 3, Mathematical Literacy: 4, One other subject: 4. Minimum APS Required: 20 (Maths/Technical Maths) or 21 (Mathematic Lit) excluding Life Orientation. APS for Maths/Technical Maths is 20, or 21 for Maths Literacy. Excludes Life Orientation."
+        },
+        {
+            "course_name": "Logistics and Supply Chain Management",
+            "course_code": "",
+            "duration": "",
+            "aps": "20",
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Maths",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "One other subject",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English: 4, Mathematics or Technical Maths: 3, Mathematical Literacy: 4, One other subject: 4. Minimum APS Required: 20 (Maths/Technical Maths) or 21 (Mathematic Lit) excluding Life Orientation. APS for Maths/Technical Maths is 20, or 21 for Maths Literacy. Excludes Life Orientation."
+        },
+        {
+            "course_name": "Marketing",
+            "course_code": "",
+            "duration": "",
+            "aps": "20",
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "One other subject",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English: 4, Mathematics or Technical Mathematics: 3, Mathematical Literacy: 4, One other subject: 4. Minimum APS Required: 20 (Maths/Technical Maths) or 21 (Matths Lit) excluding Life Orientation. APS for Maths/Technical Maths is 20, or 21 for Maths Literacy. Excludes Life Orientation. This APS applies to Marketing, Retail Business Management, and Sport Management."
+        },
+        {
+            "course_name": "Retail Business Management",
+            "course_code": "",
+            "duration": "",
+            "aps": "20",
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "One other subject",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English: 4, Mathematics or Technical Mathematics: 3, Mathematical Literacy: 4, One other subject: 4. Minimum APS Required: 20 (Maths/Technical Maths) or 21 (Matths Lit) excluding Life Orientation. APS for Maths/Technical Maths is 20, or 21 for Maths Literacy. Excludes Life Orientation. This APS applies to Marketing, Retail Business Management, and Sport Management."
+        },
+        {
+            "course_name": "Sport Management",
+            "course_code": "",
+            "duration": "",
+            "aps": "20",
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "One other subject",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English: 4, Mathematics or Technical Mathematics: 3, Mathematical Literacy: 4, One other subject: 4. Minimum APS Required: 20 (Maths/Technical Maths) or 21 (Matths Lit) excluding Life Orientation. APS for Maths/Technical Maths is 20, or 21 for Maths Literacy. Excludes Life Orientation. This APS applies to Marketing, Retail Business Management, and Sport Management."
         }
-      ]
-    },
-    {
-      "course_name": "Dip: Non-Destructive Testing",
-      "course_code": "",
-      "duration": "",
-      "aps": "19",
-      "required_subjects": [
+    ],
+    "Faculty of Human Sciences": [
         {
-          "subject": "English",
-          "level": "3",
-          "percentage": "40-49%"
+            "course_name": "Diploma: Fashion, Photography, Graphic Design & Fine Art",
+            "course_code": "",
+            "duration": "",
+            "aps": "21",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "2",
+                        "percentage": "30"
+                    },
+                    {
+                        "subject": "Technical Maths",
+                        "level": "2",
+                        "percentage": "30"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ]
+            ],
+            "nonAcademicRequirements": [
+                "Additional Admission Requirement: An additional compulsory selection criteria: Practical interview and portfolio submission",
+                "Additional compulsory selection criteria include a practical interview and portfolio submission"
+            ],
+            "rawRequirements": "NSCA endorsement. Compulsory subjects: English 4, Mathematics or Technical Maths 2 (30%), Mathematical Literacy 3 (40%). Total: 21 (Mathematics or Technical Mathematics, excl. LO), 22 (Mathematical Literacy, excl. LO). Matric certificate must indicate admission to Diploma. Additional Admission Requirement: An additional compulsory selection criteria: Practical interview and portfolio submission. APS is 21 for Mathematics or Technical Mathematics (excluding LO), or 22 for Mathematical Literacy (excluding LO). Additional compulsory selection criteria include a practical interview and portfolio submission."
         },
         {
-          "subject": "Mathematics or Technical Mathematics",
-          "level": "3",
-          "percentage": "40-49%"
+            "course_name": "Diploma: Food Service Management",
+            "course_code": "",
+            "duration": "",
+            "aps": "20",
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "NSCA endorsement. Compulsory subjects: English 4, Other 1 subject (Hospitality, Hotel, Tourism, Catering, Accounting, Business Studies & Consumer Studies) 4, Mathematics/Technical Maths or 3, Mathematical Literacy 4. Minimum APS required: 20 (Mathematics or Technical Mathematics, excluding LO) or 21 (Mathematical Literacy, excl. LO). Matric certificate must indicate admission to Diploma. Take note: Chef uniforms are compulsory and specifications to be obtained at the department. Age exemption: Applicants of mature age (23 with grade 12) who do not meet the entry requirements must submit proof of permanent employment in industry, working in an area related to the field of the intended study. Minimum APS is 20 for Mathematics or Technical Mathematics (excluding LO) or 21 for Mathematical Literacy (excluding LO). Chef uniforms are compulsory and specifications to be obtained at the department. Age exemption available for applicants of mature age (23 with grade 12) who do not meet entry requirements, provided proof of permanent employment in industry related to the field of study is submitted."
         },
         {
-          "subject": "Physical Science or Technical Science",
-          "level": "4",
-          "percentage": "50-59%"
+            "course_name": "Diploma: Tourism Management",
+            "course_code": "",
+            "duration": "",
+            "aps": "20",
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "NSCA endorsement. Compulsory subjects: English 4, Mathematics/Technical Maths or 3, Mathematical Literacy 4, 1 Compulsory subject (Tourism, Geography, Business Studies & History) 4. Total: 20 (Mathematics or Technical Mathematics, excl. LO) or 21 (Mathematical Literacy, excl. LO). Matric certificate must indicate admission to Diploma. Total APS is 20 for Mathematics or Technical Mathematics (excluding LO) or 21 for Mathematical Literacy (excluding LO). One compulsory subject must be chosen from Tourism, Geography, Business Studies & History."
+        },
+        {
+            "course_name": "Diploma: Public Relations Management",
+            "course_code": "",
+            "duration": "",
+            "aps": "20",
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "NSCA endorsement. Compulsory subjects: English 4, Mathematics/Technical Maths or 3, Mathematical Literacy 4, Other Language 4. Total: 20 (Mathematics or Technical Mathematics, excl. LO) or 21 (Mathematical Literacy, excl. LO). Matric certificate must indicate admission to Diploma. Total APS is 20 for Mathematics or Technical Mathematics (excluding LO) or 21 for Mathematical Literacy (excluding LO)."
+        },
+        {
+            "course_name": "Diploma: Ecotourism Management",
+            "course_code": "",
+            "duration": "",
+            "aps": "20",
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "NSC endorsement. Compulsory subjects: English 4, Biology / Life Science 4, Mathematics / Technical Maths or 3, Mathematical Literacy 4. Total: 20 (Mathematics or Technical Mathematics, excl. LO) or 21 (Mathematical Literacy, excl. LO). Matric certificate must indicate admission to Diploma. Total APS is 20 for Mathematics or Technical Mathematics (excluding LO) or 21 for Mathematical Literacy (excluding LO)."
+        },
+        {
+            "course_name": "Diploma: Legal Assistance",
+            "course_code": "",
+            "duration": "",
+            "aps": "23",
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "NSC endorsement. Compulsory subjects: English 5, Other Language 3, Mathematics/Technical Maths or Mathematical Literacy 4. Total: 23 (Mathematics or Technical Mathematics, excl. LO) or 24 (Mathematical Literacy, excl. LO). Matric certificate must indicate admission to Diploma. Total APS is 23 for Mathematics or Technical Mathematics (excluding LO) or 24 for Mathematical Literacy (excluding LO)."
+        },
+        {
+            "course_name": "Diploma: Labour Law",
+            "course_code": "",
+            "duration": "",
+            "aps": "21",
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "NSCA endorsement. Compulsory subjects: English 5, Other Language 3, Mathematics/Technical Maths or 3, Mathematical Literacy 4. Total: 21 (Mathematics or Technical Mathematics, excl. LO) or 22 (Mathematical Literacy, excl. LO). Matric certificate must indicate admission to Diploma. Total APS is 21 for Mathematics or Technical Mathematics (excluding LO) or 22 for Mathematical Literacy (excluding LO)."
+        },
+        {
+            "course_name": "Diploma: Safety Management",
+            "course_code": "",
+            "duration": "",
+            "aps": "21",
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "Eligibility for Diploma. Compulsory subjects: English 4, Mathematics/Technical Maths or 3, Mathematical Literacy 4, Physical Science /Technical Science 3. Total: 21 (Mathematics or Technical Mathematics, excl. LO) or 22 (Mathematical Literacy, excl. LO). Matric certificate must indicate admission to Diploma. Total APS is 21 for Mathematics or Technical Mathematics (excluding LO) or 22 for Mathematical Literacy (excluding LO)."
+        },
+        {
+            "course_name": "Diploma: Policing",
+            "course_code": "",
+            "duration": "",
+            "aps": "20",
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "NSC endorsement. Compulsory subjects: English 4, Other Language 3, Mathematics/Technical Maths or 3, Mathematical Literacy 4. Total: 20 (Mathematics or Technical Mathematics, excl. LO) or 21 (Mathematical Literacy, excl. LO). Matric certificate must indicate admission to Diploma. Total APS is 20 for Mathematics or Technical Mathematics (excluding LO) or 21 for Mathematical Literacy (excluding LO)."
+        },
+        {
+            "course_name": "B Ed (Senior Phase & FET Teaching)",
+            "course_code": "",
+            "duration": "",
+            "aps": "22",
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "Compulsory subjects: Language of Teaching & Learning 4, Mathematics/Technical Mathematics or 3, Mathematical Literacy 6, Physical Science /Technical Science 3. Total: 22 (Mathematics or Technical Mathematics, excl. LO) or 24 (Mathematical Literacy, excl. LO). Matric certificate must indicate admission to Diploma. Total APS is 22 for Mathematics or Technical Mathematics (excluding LO) or 24 for Mathematical Literacy (excluding LO). The prospectus states 'Matric certificate must indicate admission to Diploma' for this Bachelor's degree, which may be a typo."
+        },
+        {
+            "course_name": "Bachelor of Communication Studies",
+            "course_code": "",
+            "duration": "",
+            "aps": "20",
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "NSC endorsement. Compulsory subjects: English 5, Additional Language 4, Mathematics/Technical Maths or 3, Mathematical Literacy 4. Total: 20 (Mathematics or Technical Mathematics, excl. LO) or 21 (Mathematical Literacy, excl. LO). Matric certificate must indicate admission to Bachelor's Degree. Total APS is 20 for Mathematics or Technical Mathematics (excluding LO) or 21 for Mathematical Literacy (excluding LO)."
         }
-      ]
-    },
-    {
-      "course_name": "Bachelor of Health Sciences: Medical Laboratory Science",
-      "course_code": "",
-      "duration": "4",
-      "aps": "27",
-      "required_subjects": [
+    ],
+    "Faculty of Engineering & Technology": [
         {
-          "subject": "English",
-          "level": "4",
-          "percentage": "50-59%"
+            "course_name": "Chemical Engineering",
+            "course_code": "",
+            "duration": "3",
+            "aps": "24",
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "Compulsory Subjects: Mathematics 4, Physical Sciences 4, English Language 4 National Senior Certificate with a minimum of 24 and above APS points. Total for subjects (excluding Life Orientation) must be 24."
         },
         {
-          "subject": "Mathematics",
-          "level": "4",
-          "percentage": "50-59%"
+            "course_name": "Civil Engineering",
+            "course_code": "",
+            "duration": "3",
+            "aps": "24",
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "Compulsory Subjects: Mathematics 4, Physical Sciences 4, English Language 4 National Senior Certificate with a minimum of 24 and above APS points. Total for subjects (excluding Life Orientation) must be 24."
         },
         {
-          "subject": "Physical Science",
-          "level": "4",
-          "percentage": "50-59%"
+            "course_name": "Industrial Engineering",
+            "course_code": "",
+            "duration": "3",
+            "aps": "24",
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "Compulsory Subjects: Mathematics 4, Physical Sciences 4, English Language 4 National Senior Certificate with a minimum of 24 and above APS points. Total for subjects (excluding Life Orientation) must be 24."
         },
         {
-          "subject": "Life Science",
-          "level": "5",
-          "percentage": "60-69%"
+            "course_name": "Mechanical Engineering",
+            "course_code": "",
+            "duration": "3",
+            "aps": "24",
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "Compulsory Subjects: Mathematics 4, Physical Sciences 4, English Language 4 National Senior Certificate with a minimum of 24 and above APS points. Total for subjects (excluding Life Orientation) must be 24."
+        },
+        {
+            "course_name": "Metallurgical Engineering",
+            "course_code": "",
+            "duration": "3",
+            "aps": "24",
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "Compulsory Subjects: Mathematics 4, Physical Sciences 4, English Language 4 National Senior Certificate with a minimum of 24 and above APS points. Total for subjects (excluding Life Orientation) must be 24."
+        },
+        {
+            "course_name": "Electronic Engineering",
+            "course_code": "",
+            "duration": "3",
+            "aps": "24",
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "Compulsory Subjects: Mathematics 4, Physical Sciences 4, English Language 4 National Senior Certificate with a minimum of 24 and above APS points. Total for subjects (excluding Life Orientation) must be 24."
+        },
+        {
+            "course_name": "Power Engineering",
+            "course_code": "",
+            "duration": "3",
+            "aps": "24",
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "Compulsory Subjects: Mathematics 4, Physical Sciences 4, English Language 4 National Senior Certificate with a minimum of 24 and above APS points. Total for subjects (excluding Life Orientation) must be 24."
+        },
+        {
+            "course_name": "Process Control Engineering",
+            "course_code": "",
+            "duration": "3",
+            "aps": "24",
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "Compulsory Subjects: Mathematics 4, Physical Sciences 4, English Language 4 National Senior Certificate with a minimum of 24 and above APS points. Total for subjects (excluding Life Orientation) must be 24."
+        },
+        {
+            "course_name": "Computer Systems Engineering",
+            "course_code": "",
+            "duration": "3",
+            "aps": "24",
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "Compulsory Subjects: Mathematics 4, Physical Sciences 4, English Language 4 National Senior Certificate with a minimum of 24 and above APS points. Total for subjects (excluding Life Orientation) must be 24."
         }
-      ]
-    },
-    {
-      "course_name": "Dip: Agricultural Management",
-      "course_code": "",
-      "duration": "3",
-      "aps": "21",
-      "required_subjects": [
-        {
-          "subject": "English",
-          "level": "4",
-          "percentage": "50-59%"
-        },
-        {
-          "subject": "Mathematics or Technical Mathematics",
-          "level": "3",
-          "percentage": "40-49%"
-        },
-        {
-          "subject": "Mathematics Literacy",
-          "level": "4",
-          "percentage": "50-59%"
-        },
-        {
-          "subject": "Agriculture or Life Science",
-          "level": "3",
-          "percentage": "40-49%"
-        }
-      ]
-    },
-    {
-      "course_name": "Dip: Environmental Science",
-      "course_code": "",
-      "duration": "3",
-      "aps": "21",
-      "required_subjects": [
-        {
-          "subject": "English",
-          "level": "4",
-          "percentage": "50-59%"
-        },
-        {
-          "subject": "Mathematics",
-          "level": "4",
-          "percentage": "50-59%"
-        },
-        {
-          "subject": "Physical Science",
-          "level": "4",
-          "percentage": "50-59%"
-        }
-      ]
-    },
-    {
-      "course_name": "Dip: Information Technology",
-      "course_code": "",
-      "duration": "3",
-      "aps": "26",
-      "required_subjects": [
-        {
-          "subject": "English",
-          "level": "4",
-          "percentage": "50-59%"
-        },
-        {
-          "subject": "Mathematics or Technical Mathematics",
-          "level": "4",
-          "percentage": "50-59%"
-        },
-        {
-          "subject": "Mathematical Literacy",
-          "level": "6",
-          "percentage": "70-79%"
-        }
-      ]
-    },
-    {
-      "course_name": "Extended Information Technology Programme",
-      "course_code": "",
-      "duration": "",
-      "aps": "24",
-      "required_subjects": [
-        {
-          "subject": "English",
-          "level": "4",
-          "percentage": "50-59%"
-        },
-        {
-          "subject": "Mathematics or Technical Mathematics",
-          "level": "4",
-          "percentage": "50-59%"
-        },
-        {
-          "subject": "Mathematical Literacy",
-          "level": "6",
-          "percentage": "70-79%"
-        }
-      ]
-    }
-  ],
-  "Faculty of Management Sciences": [
-    {
-      "course_name": "Financial Info. Systems",
-      "course_code": "",
-      "duration": "",
-      "aps": "20",
-      "required_subjects": [
-        {
-          "subject": "Accounting",
-          "level": "4"
-        },
-        {
-          "subject": "English",
-          "level": "4"
-        },
-        {
-          "subject": "Mathematics or Technical Mathematics",
-          "level": "3"
-        },
-        {
-          "subject": "Mathematical Literacy",
-          "level": "5"
-        }
-      ]
-    },
-    {
-      "course_name": "Cost & Man. Accounting",
-      "course_code": "",
-      "duration": "",
-      "aps": "20",
-      "required_subjects": [
-        {
-          "subject": "Accounting",
-          "level": "4"
-        },
-        {
-          "subject": "English",
-          "level": "4"
-        },
-        {
-          "subject": "Mathematics or Technical Mathematics",
-          "level": "3"
-        },
-        {
-          "subject": "Mathematical Literacy",
-          "level": "5"
-        }
-      ]
-    },
-    {
-      "course_name": "Internal Auditing",
-      "course_code": "",
-      "duration": "",
-      "aps": "20",
-      "required_subjects": [
-        {
-          "subject": "Accounting",
-          "level": "4"
-        },
-        {
-          "subject": "English",
-          "level": "4"
-        },
-        {
-          "subject": "Mathematics or Technical Mathematics",
-          "level": "3"
-        },
-        {
-          "subject": "Mathematical Literacy",
-          "level": "5"
-        }
-      ]
-    },
-    {
-      "course_name": "Human Resources Management",
-      "course_code": "",
-      "duration": "",
-      "aps": "20",
-      "required_subjects": [
-        {
-          "subject": "English",
-          "level": "4"
-        },
-        {
-          "subject": "Mathematics or Technical Maths",
-          "level": "3"
-        },
-        {
-          "subject": "Mathematical Literacy",
-          "level": "4"
-        },
-        {
-          "subject": "Any other subject",
-          "level": "4"
-        }
-      ]
-    },
-    {
-      "course_name": "Logistics and Supply Chain Management",
-      "course_code": "",
-      "duration": "",
-      "aps": "20",
-      "required_subjects": [
-        {
-          "subject": "English",
-          "level": "4"
-        },
-        {
-          "subject": "Mathematics or Technical Maths",
-          "level": "3"
-        },
-        {
-          "subject": "Mathematical Literacy",
-          "level": "4"
-        },
-        {
-          "subject": "Any other subject",
-          "level": "4"
-        }
-      ]
-    },
-    {
-      "course_name": "Marketing",
-      "course_code": "",
-      "duration": "",
-      "aps": "20",
-      "required_subjects": [
-        {
-          "subject": "English",
-          "level": "4"
-        },
-        {
-          "subject": "Mathematics or Technical Mathematics",
-          "level": "3"
-        },
-        {
-          "subject": "Mathematical Literacy",
-          "level": "4"
-        },
-        {
-          "subject": "Any other subject",
-          "level": "4"
-        }
-      ]
-    },
-    {
-      "course_name": "Retail Business Management",
-      "course_code": "",
-      "duration": "",
-      "aps": "20",
-      "required_subjects": [
-        {
-          "subject": "English",
-          "level": "4"
-        },
-        {
-          "subject": "Mathematics or Technical Mathematics",
-          "level": "3"
-        },
-        {
-          "subject": "Mathematical Literacy",
-          "level": "4"
-        },
-        {
-          "subject": "Any other subject",
-          "level": "4"
-        }
-      ]
-    },
-    {
-      "course_name": "Sport Management",
-      "course_code": "",
-      "duration": "",
-      "aps": "20",
-      "required_subjects": [
-        {
-          "subject": "English",
-          "level": "4"
-        },
-        {
-          "subject": "Mathematics or Technical Mathematics",
-          "level": "3"
-        },
-        {
-          "subject": "Mathematical Literacy",
-          "level": "4"
-        },
-        {
-          "subject": "Any other subject",
-          "level": "4"
-        }
-      ]
-    }
-  ],
-  "Faculty of Human Sciences": [
-    {
-      "course_name": "Diploma: Fashion, Photography, Graphic Design & Fine Art",
-      "course_code": "",
-      "duration": "",
-      "aps": "21",
-      "required_subjects": [
-        {
-          "subject": "English",
-          "level": "4"
-        },
-        {
-          "subject": "Mathematics or Technical Maths",
-          "level": "2",
-          "percentage": "30%"
-        },
-        {
-          "subject": "Mathematical Literacy",
-          "level": "3",
-          "percentage": "40%"
-        }
-      ]
-    },
-    {
-      "course_name": "Diploma: Food Service Management",
-      "course_code": "",
-      "duration": "",
-      "aps": "20",
-      "required_subjects": [
-        {
-          "subject": "English",
-          "level": "4"
-        },
-        {
-          "subject": "Business Studies & Consumer Studies)",
-          "level": "4"
-        },
-        {
-          "subject": "Mathematics/Technical Maths or",
-          "level": "3"
-        },
-        {
-          "subject": "Mathematical Literacy",
-          "level": "4"
-        }
-      ]
-    },
-    {
-      "course_name": "Diploma: Tourism Management",
-      "course_code": "",
-      "duration": "",
-      "aps": "20",
-      "required_subjects": [
-        {
-          "subject": "English",
-          "level": "4"
-        },
-        {
-          "subject": "Mathematics/Technical Maths or",
-          "level": "3"
-        },
-        {
-          "subject": "Mathematical Literacy",
-          "level": "4"
-        },
-        {
-          "subject": "Business Studies & History)",
-          "level": "4"
-        }
-      ]
-    },
-    {
-      "course_name": "Diploma: Public Relations Management",
-      "course_code": "",
-      "duration": "",
-      "aps": "20",
-      "required_subjects": [
-        {
-          "subject": "English",
-          "level": "4"
-        },
-        {
-          "subject": "Mathematics/Technical Maths or",
-          "level": "3"
-        },
-        {
-          "subject": "Mathematical Literacy",
-          "level": "4"
-        },
-        {
-          "subject": "Additional Language",
-          "level": "4"
-        }
-      ]
-    },
-    {
-      "course_name": "Diploma: Ecotourism Management",
-      "course_code": "",
-      "duration": "",
-      "aps": "20",
-      "required_subjects": [
-        {
-          "subject": "English",
-          "level": "4"
-        },
-        {
-          "subject": "Biology / Life Science",
-          "level": "4"
-        },
-        {
-          "subject": "Mathematics / Technical Maths or",
-          "level": "3"
-        },
-        {
-          "subject": "Mathematical Literacy",
-          "level": "4"
-        }
-      ]
-    },
-    {
-      "course_name": "Diploma: Legal Assistance",
-      "course_code": "",
-      "duration": "",
-      "aps": "23",
-      "required_subjects": [
-        {
-          "subject": "English",
-          "level": "5"
-        },
-        {
-          "subject": "Additional Language",
-          "level": "3"
-        },
-        {
-          "subject": "Mathematics/Technical Maths or Mathematical Literacy",
-          "level": "4"
-        }
-      ]
-    },
-    {
-      "course_name": "Diploma: Labour Law",
-      "course_code": "",
-      "duration": "",
-      "aps": "21",
-      "required_subjects": [
-        {
-          "subject": "English",
-          "level": "5"
-        },
-        {
-          "subject": "Additional Language",
-          "level": "3"
-        },
-        {
-          "subject": "Mathematics/Technical Maths or",
-          "level": "3"
-        },
-        {
-          "subject": "Mathematical Literacy",
-          "level": "4"
-        }
-      ]
-    },
-    {
-      "course_name": "Diploma: Safety Management",
-      "course_code": "",
-      "duration": "",
-      "aps": "21",
-      "required_subjects": [
-        {
-          "subject": "English",
-          "level": "4"
-        },
-        {
-          "subject": "Mathematics/Technical Maths or",
-          "level": "3"
-        },
-        {
-          "subject": "Mathematical Literacy",
-          "level": "4"
-        },
-        {
-          "subject": "Physical Science /Technical Science",
-          "level": "3"
-        }
-      ]
-    },
-    {
-      "course_name": "Diploma: Policing",
-      "course_code": "",
-      "duration": "",
-      "aps": "20",
-      "required_subjects": [
-        {
-          "subject": "English",
-          "level": "4"
-        },
-        {
-          "subject": "Additional Language",
-          "level": "3"
-        },
-        {
-          "subject": "Mathematics/Technical Maths or",
-          "level": "3"
-        },
-        {
-          "subject": "Mathematical Literacy",
-          "level": "4"
-        }
-      ]
-    },
-    {
-      "course_name": "B Ed (Senior Phase & FET Teaching)",
-      "course_code": "",
-      "duration": "",
-      "aps": "22",
-      "required_subjects": [
-        {
-          "subject": "Language of Teaching & Learning",
-          "level": "4"
-        },
-        {
-          "subject": "Mathematics/Technical Mathematics or",
-          "level": "3"
-        },
-        {
-          "subject": "Mathematical Literacy",
-          "level": "6"
-        },
-        {
-          "subject": "Physical Science /Technical Science",
-          "level": "3"
-        }
-      ]
-    },
-    {
-      "course_name": "Bachelor of Communication Studies",
-      "course_code": "",
-      "duration": "",
-      "aps": "20",
-      "required_subjects": [
-        {
-          "subject": "English",
-          "level": "5"
-        },
-        {
-          "subject": "Additional Language",
-          "level": "4"
-        },
-        {
-          "subject": "Mathematics/Technical Maths or",
-          "level": "3"
-        },
-        {
-          "subject": "Mathematical Literacy",
-          "level": "4"
-        }
-      ]
-    }
-  ],
-  "Faculty of Engineering & Technology": [
-    {
-      "course_name": "Chemical Engineering",
-      "course_code": "",
-      "duration": "",
-      "aps": "24",
-      "required_subjects": [
-        {
-          "subject": "Mathematics",
-          "level": "4"
-        },
-        {
-          "subject": "Physical Sciences",
-          "level": "4"
-        },
-        {
-          "subject": "English Language",
-          "level": "4"
-        }
-      ]
-    },
-    {
-      "course_name": "Civil Engineering",
-      "course_code": "",
-      "duration": "",
-      "aps": "24",
-      "required_subjects": [
-        {
-          "subject": "Mathematics",
-          "level": "4"
-        },
-        {
-          "subject": "Physical Sciences",
-          "level": "4"
-        },
-        {
-          "subject": "English Language",
-          "level": "4"
-        }
-      ]
-    },
-    {
-      "course_name": "Industrial Engineering",
-      "course_code": "",
-      "duration": "",
-      "aps": "24",
-      "required_subjects": [
-        {
-          "subject": "Mathematics",
-          "level": "4"
-        },
-        {
-          "subject": "Physical Sciences",
-          "level": "4"
-        },
-        {
-          "subject": "English Language",
-          "level": "4"
-        }
-      ]
-    },
-    {
-      "course_name": "Mechanical Engineering",
-      "course_code": "",
-      "duration": "",
-      "aps": "24",
-      "required_subjects": [
-        {
-          "subject": "Mathematics",
-          "level": "4"
-        },
-        {
-          "subject": "Physical Sciences",
-          "level": "4"
-        },
-        {
-          "subject": "English Language",
-          "level": "4"
-        }
-      ]
-    },
-    {
-      "course_name": "Metallurgical Engineering",
-      "course_code": "",
-      "duration": "",
-      "aps": "24",
-      "required_subjects": [
-        {
-          "subject": "Mathematics",
-          "level": "4"
-        },
-        {
-          "subject": "Physical Sciences",
-          "level": "4"
-        },
-        {
-          "subject": "English Language",
-          "level": "4"
-        }
-      ]
-    },
-    {
-      "course_name": "Electronic Engineering",
-      "course_code": "",
-      "duration": "",
-      "aps": "24",
-      "required_subjects": [
-        {
-          "subject": "Mathematics",
-          "level": "4"
-        },
-        {
-          "subject": "Physical Sciences",
-          "level": "4"
-        },
-        {
-          "subject": "English Language",
-          "level": "4"
-        }
-      ]
-    },
-    {
-      "course_name": "Power Engineering",
-      "course_code": "",
-      "duration": "",
-      "aps": "24",
-      "required_subjects": [
-        {
-          "subject": "Mathematics",
-          "level": "4"
-        },
-        {
-          "subject": "Physical Sciences",
-          "level": "4"
-        },
-        {
-          "subject": "English Language",
-          "level": "4"
-        }
-      ]
-    },
-    {
-      "course_name": "Process Control Engineering",
-      "course_code": "",
-      "duration": "",
-      "aps": "24",
-      "required_subjects": [
-        {
-          "subject": "Mathematics",
-          "level": "4"
-        },
-        {
-          "subject": "Physical Sciences",
-          "level": "4"
-        },
-        {
-          "subject": "English Language",
-          "level": "4"
-        }
-      ]
-    },
-    {
-      "course_name": "Computer Systems Engineering",
-      "course_code": "",
-      "duration": "",
-      "aps": "24",
-      "required_subjects": [
-        {
-          "subject": "Mathematics",
-          "level": "4"
-        },
-        {
-          "subject": "Physical Sciences",
-          "level": "4"
-        },
-        {
-          "subject": "English Language",
-          "level": "4"
-        }
-      ]
-    }
-  ]
+    ]
 }

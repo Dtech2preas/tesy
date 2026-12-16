@@ -1,40 +1,50 @@
 {
-    "FACULTY OF COMMERCE, LAW & MANAGEMENT": [
+    "Faculty of Commerce, Law and Management - School of Business Sciences": [
         {
             "course_name": "Bachelor of Commerce (BCom): General, Politics, Philosophy and Economics, Information Systems",
             "course_code": "",
             "duration": "3",
             "aps": "38",
             "required_subjects": [
-                {
-                    "subject": "English Home Language OR First Additional Language",
-                    "level": "5",
-                    "percentage": "60"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "5",
-                    "percentage": "60"
-                }
-            ]
-        },
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language OR First Additional Language 5(60%+), Mathematics 5(60%+) Applicants with an APS of 35-37, as well as English Level 6 AND Mathematics Level 6, will be wait-listed, subject to place availability."
+        }
+    ],
+    "Faculty of Commerce, Law and Management - Wits Margo Steele School of Accountancy": [
         {
             "course_name": "Bachelor of Accounting Science (BAccSci)",
             "course_code": "",
             "duration": "3",
             "aps": "44",
             "required_subjects": [
-                {
-                    "subject": "English Home Language OR First Additional Language",
-                    "level": "5",
-                    "percentage": "60"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "6",
-                    "percentage": "70"
-                }
-            ]
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language OR First Additional Language 5(60%+), Mathematics 6(70%+) Applicants with an APS of 39-43, as well as English Level 6 AND Mathematics Level 6, will be wait-listed, subject to place availability."
         },
         {
             "course_name": "Bachelor of Commerce (BCom):  Accounting",
@@ -42,53 +52,69 @@
             "duration": "3",
             "aps": "38",
             "required_subjects": [
-                {
-                    "subject": "English Home Language OR First Additional Language",
-                    "level": "5",
-                    "percentage": "60"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "5",
-                    "percentage": "60"
-                }
-            ]
-        },
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language OR First Additional Language 5(60%+), Mathematics 5(60%+) Applicants with an APS of 35-37, as well as English Level 6 AND Mathematics Level 6, will be wait-listed, subject to place availability."
+        }
+    ],
+    "Faculty of Commerce, Law and Management - School of Economics and Finance": [
         {
             "course_name": "Bachelor of Economic Science (BEconSci)",
             "course_code": "",
             "duration": "3",
             "aps": "42",
             "required_subjects": [
-                {
-                    "subject": "English Home Language OR First Additional Language",
-                    "level": "5",
-                    "percentage": "60"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "7",
-                    "percentage": "80"
-                }
-            ]
-        },
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language OR First Additional Language 5(60%+), Mathematics 7(80%+) Applicants with an APS of 39-41, as well as English Level 5 AND Mathematics Level 7, will be wait-listed, subject to place availability."
+        }
+    ],
+    "Faculty of Commerce, Law and Management - School of Law": [
         {
             "course_name": "Bachelor of Commerce with Law - BCom (Law)",
             "course_code": "",
             "duration": "3",
             "aps": "43",
             "required_subjects": [
-                {
-                    "subject": "English Home Language OR First Additional Language",
-                    "level": "5",
-                    "percentage": "60"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "5",
-                    "percentage": "60"
-                }
-            ]
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language OR First Additional Language 5(60%+), Mathematics 5(60%+) Applicants with an APS of 35-42, as well as English Level 6 AND Mathematics Level 6, will be wait-listed, subject to place availability."
         },
         {
             "course_name": "Four-year LLB",
@@ -96,178 +122,55 @@
             "duration": "3",
             "aps": "46",
             "required_subjects": [
-                {
-                    "subject": "English Home Language OR First Additional Language",
-                    "level": "6",
-                    "percentage": "70"
-                },
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "6",
+                        "percentage": "70"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "6",
+                        "percentage": "70"
+                    }
+                ],
                 {
                     "subject": "Mathematics",
                     "level": "4",
                     "percentage": "50"
                 }
-            ]
-        },
-        {
-            "course_name": "Bachelor of Economic Science (BEconSci)",
-            "course_code": "",
-            "duration": "3",
-            "aps": "42",
-            "required_subjects": [
-                {
-                    "subject": "English Home Language or First Additional Language",
-                    "level": "5"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "7"
-                }
-            ]
-        },
-        {
-            "course_name": "Bachelor of Accounting Science (BAccSci)",
-            "course_code": "",
-            "duration": "3",
-            "aps": "44",
-            "required_subjects": [
-                {
-                    "subject": "English Home Language or First Additional Language",
-                    "level": "5"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "6"
-                }
-            ]
-        },
-        {
-            "course_name": "Two-year LLB (for graduates only)",
-            "course_code": "",
-            "duration": "2",
-            "aps": "",
-            "required_subjects": [
-                {
-                    "subject": "English Home Language or First Additional Language",
-                    "level": "4"
-                }
-            ]
-        },
-        {
-            "course_name": "Bachelor of Commerce (BCom) in the field of Accounting",
-            "course_code": "",
-            "duration": "3",
-            "aps": "38",
-            "required_subjects": [
-                {
-                    "subject": "English Home Language or First Additional Language",
-                    "level": "5"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "5"
-                }
-            ]
-        },
-        {
-            "course_name": "Four-year LLB",
-            "course_code": "",
-            "duration": "4",
-            "aps": "46",
-            "required_subjects": [
-                {
-                    "subject": "English Home Language or First Additional Language",
-                    "level": "6"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "5"
-                }
-            ]
-        },
-        {
-            "course_name": "Three-year LLB (for graduates only)",
-            "course_code": "",
-            "duration": "2",
-            "aps": "",
-            "required_subjects": [
-                {
-                    "subject": "English Home Language or First Additional Language",
-                    "level": "4"
-                }
-            ]
-        },
-        {
-            "course_name": "Bachelor of Commerce (BCom) in the fields of: General, Politics, Philosophy and Economics, Information Systems",
-            "course_code": "",
-            "duration": "3",
-            "aps": "38",
-            "required_subjects": [
-                {
-                    "subject": "English Home Language or First Additional Language",
-                    "level": "5"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "5"
-                }
-            ]
-        },
-        {
-            "course_name": "Bachelor of Commerce (BCom) in the field of Law",
-            "course_code": "",
-            "duration": "3",
-            "aps": "43",
-            "required_subjects": [
-                {
-                    "subject": "English Home Language or First Additional Language",
-                    "level": "5"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "5"
-                }
-            ]
-        },
-        {
-            "course_name": "Bachelor of Commerce (BCom) in the field of Financial Sciences",
-            "course_code": "",
-            "duration": "3",
-            "aps": "42",
-            "required_subjects": [
-                {
-                    "subject": "English Home Language or First Additional Language",
-                    "level": "5"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "7"
-                }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language OR First Additional Language 6(70%+), Mathematics 4(50%) OR Maths Literacy 6(70%+) Applicants with an APS of 40-45, as well as English Level 6 AND Mathematics Level 4 OR Maths Literacy Level 6, will be wait-listed, subject to place availability."
         }
     ],
-    "FACULTY OF ENGINEERING & THE BUILT ENVIRONMENT": [
+    "Faculty of Engineering and the Built Environment - School of Chemical and Metallurgical Engineering": [
         {
             "course_name": "Bachelor of Science in Engineering in Chemical Engineering (BSc(Eng))",
             "course_code": "",
             "duration": "4",
             "aps": "42",
             "required_subjects": [
-                {
-                    "subject": "English Home Language OR First Additional Language",
-                    "level": "5",
-                    "percentage": "60"
-                },
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
                 {
                     "subject": "Mathematics",
                     "level": "5",
                     "percentage": "60"
-                },
-                {
-                    "subject": "Physical Science",
-                    "level": "5",
-                    "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language OR First Additional Language 5(60%+), Mathematics 5(60%+), Physical Science 5(60%+) Generally, applicants who achieve Level 6 in English, Mathematics and Physical Sciences stand a greater chance of being accepted."
         },
         {
             "course_name": "Bachelor of Science in Engineering in Metallurgy and Materials Engineering (BSc(Eng))",
@@ -275,68 +178,84 @@
             "duration": "4",
             "aps": "42",
             "required_subjects": [
-                {
-                    "subject": "English Home Language OR First Additional Language",
-                    "level": "5",
-                    "percentage": "60"
-                },
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
                 {
                     "subject": "Mathematics",
                     "level": "5",
                     "percentage": "60"
-                },
-                {
-                    "subject": "Physical Science",
-                    "level": "5",
-                    "percentage": "60"
                 }
-            ]
-        },
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language OR First Additional Language 5(60%+), Mathematics 5(60%+), Physical Science 5(60%+) Generally, applicants who achieve Level 6 in English, Mathematics and Physical Sciences stand a greater chance of being accepted."
+        }
+    ],
+    "Faculty of Engineering and the Built Environment - School of Civil and Environmental Engineering": [
         {
             "course_name": "Bachelor of Science in Engineering in Civil Engineering (BSc(Eng))",
             "course_code": "",
             "duration": "4",
             "aps": "42",
             "required_subjects": [
-                {
-                    "subject": "English Home Language OR First Additional Language",
-                    "level": "5",
-                    "percentage": "60"
-                },
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
                 {
                     "subject": "Mathematics",
                     "level": "5",
                     "percentage": "60"
-                },
-                {
-                    "subject": "Physical Science",
-                    "level": "5",
-                    "percentage": "60"
                 }
-            ]
-        },
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language OR First Additional Language 5(60%+), Mathematics 5(60%+), Physical Science 5(60%+) Generally, applicants who achieve Level 6 in English, Mathematics and Physical Sciences stand a greater chance of being accepted."
+        }
+    ],
+    "Faculty of Engineering and the Built Environment - School of Electrical and Information Engineering": [
         {
             "course_name": "Bachelor of Science in Engineering in Electrical Engineering (BSc(Eng))",
             "course_code": "",
             "duration": "4",
             "aps": "42",
             "required_subjects": [
-                {
-                    "subject": "English Home Language OR First Additional Language",
-                    "level": "5",
-                    "percentage": "60"
-                },
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
                 {
                     "subject": "Mathematics",
                     "level": "5",
                     "percentage": "60"
-                },
-                {
-                    "subject": "Physical Science",
-                    "level": "5",
-                    "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language OR First Additional Language 5(60%+), Mathematics 5(60%+), Physical Science 5(60%+) Generally, applicants who achieve Level 6 in English, Mathematics and Physical Sciences stand a greater chance of being accepted."
         },
         {
             "course_name": "Bachelor of Engineering Science in Biomedical Engineering (BEngSc(BME))",
@@ -344,22 +263,26 @@
             "duration": "3",
             "aps": "42",
             "required_subjects": [
-                {
-                    "subject": "English Home Language OR First Additional Language",
-                    "level": "5",
-                    "percentage": "60"
-                },
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
                 {
                     "subject": "Mathematics",
                     "level": "5",
                     "percentage": "60"
-                },
-                {
-                    "subject": "Physical Science",
-                    "level": "5",
-                    "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language OR First Additional Language 5(60%+), Mathematics 5(60%+), Physical Science 5(60%+) Generally, applicants who achieve Level 6 in English, Mathematics and Physical Sciences stand a greater chance of being accepted."
         },
         {
             "course_name": "Bachelor of Engineering Science in Digital Arts (BEngSc(DA))",
@@ -367,45 +290,55 @@
             "duration": "3",
             "aps": "42",
             "required_subjects": [
-                {
-                    "subject": "English Home Language OR First Additional Language",
-                    "level": "5",
-                    "percentage": "60"
-                },
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
                 {
                     "subject": "Mathematics",
                     "level": "5",
                     "percentage": "60"
-                },
-                {
-                    "subject": "Physical Science",
-                    "level": "5",
-                    "percentage": "60"
                 }
-            ]
-        },
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language OR First Additional Language 5(60%+), Mathematics 5(60%+), Physical Science 5(60%+) Generally, applicants who achieve Level 6 in English, Mathematics and Physical Sciences stand a greater chance of being accepted."
+        }
+    ],
+    "Faculty of Engineering and the Built Environment - School of Mechanical, Industrial and Aeronautical Engineering": [
         {
             "course_name": "Bachelor of Science in Engineering in Aeronautical Engineering (BSc(Eng))",
             "course_code": "",
             "duration": "4",
             "aps": "42",
             "required_subjects": [
-                {
-                    "subject": "English Home Language OR First Additional Language",
-                    "level": "5",
-                    "percentage": "60"
-                },
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
                 {
                     "subject": "Mathematics",
                     "level": "5",
                     "percentage": "60"
-                },
-                {
-                    "subject": "Physical Science",
-                    "level": "5",
-                    "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language OR First Additional Language 5(60%+), Mathematics 5(60%+), Physical Science 5(60%+) Generally, applicants who achieve Level 6 in English, Mathematics and Physical Sciences stand a greater chance of being accepted."
         },
         {
             "course_name": "Bachelor of Science in Engineering in Industrial Engineering (BSc(Eng)) (4 years)",
@@ -413,22 +346,26 @@
             "duration": "4",
             "aps": "42",
             "required_subjects": [
-                {
-                    "subject": "English Home Language OR First Additional Language",
-                    "level": "5",
-                    "percentage": "60"
-                },
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
                 {
                     "subject": "Mathematics",
                     "level": "5",
                     "percentage": "60"
-                },
-                {
-                    "subject": "Physical Science",
-                    "level": "5",
-                    "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language OR First Additional Language 5(60%+), Mathematics 5(60%+), Physical Science 5(60%+) Generally, applicants who achieve Level 6 in English, Mathematics and Physical Sciences stand a greater chance of being accepted."
         },
         {
             "course_name": "Bachelor of Science in Engineering in Mechanical Engineering (BSc(Eng)) (4 years)",
@@ -436,22 +373,26 @@
             "duration": "4",
             "aps": "42",
             "required_subjects": [
-                {
-                    "subject": "English Home Language OR First Additional Language",
-                    "level": "5",
-                    "percentage": "60"
-                },
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
                 {
                     "subject": "Mathematics",
                     "level": "5",
                     "percentage": "60"
-                },
-                {
-                    "subject": "Physical Science",
-                    "level": "5",
-                    "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language OR First Additional Language 5(60%+), Mathematics 5(60%+), Physical Science 5(60%+) Generally, applicants who achieve Level 6 in English, Mathematics and Physical Sciences stand a greater chance of being accepted."
         },
         {
             "course_name": "Bachelor of Science in Engineering in Mining Engineering BSc(Eng) (4 years)",
@@ -459,22 +400,26 @@
             "duration": "4",
             "aps": "42",
             "required_subjects": [
-                {
-                    "subject": "English Home Language OR First Additional Language",
-                    "level": "5",
-                    "percentage": "60"
-                },
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
                 {
                     "subject": "Mathematics",
                     "level": "5",
                     "percentage": "60"
-                },
-                {
-                    "subject": "Physical Science",
-                    "level": "5",
-                    "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language OR First Additional Language 5(60%+), Mathematics 5(60%+), Physical Science 5(60%+) Generally, applicants who achieve Level 6 in English, Mathematics and Physical Sciences stand a greater chance of being accepted."
         },
         {
             "course_name": "Bachelor of Architectural Studies (BAS) (3 years)",
@@ -482,17 +427,26 @@
             "duration": "3",
             "aps": "34",
             "required_subjects": [
-                {
-                    "subject": "English Home Language OR First Additional Language",
-                    "level": "4",
-                    "percentage": "50"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "4",
-                    "percentage": "50"
-                }
-            ]
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "nonAcademicRequirements": [
+                "Applicants must complete a written and graphic exercise and may be required to attend an interview",
+                "Following an interview,applicants with a Wits APS of 29-33 may be accepted on the basis of exceptional scores",
+                "The BAS selection process is conducted by a panel of senior academics from the School of Architecture and Planning, which is monitored by the Assistant Dean",
+                "Selection is based predominantly on performance in the selection exercise, interview and academics"
+            ],
+            "rawRequirements": "English Home Language OR First Additional Language 4(50%+), Mathematics 4(50%+) Acceptance depends on departmental selection. Applicants must complete a written and graphic exercise and may be required to attend an interview. Following an interview,applicants with a Wits APS of 29-33 may be accepted on the basis of exceptional scores. The BAS selection process is conducted by a panel of senior academics from the School of Architecture and Planning, which is monitored by the Assistant Dean. Selection is based predominantly on performance in the selection exercise, interview and academics. Demographic balance is taken into consideration where a choice needs to be made between applicants scoring within the same range."
         },
         {
             "course_name": "Bachelor of Science in Urban and Regional Planning (BSc(URP)) (3 years)",
@@ -500,17 +454,21 @@
             "duration": "3",
             "aps": "36",
             "required_subjects": [
-                {
-                    "subject": "English Home Language OR First Additional Language",
-                    "level": "4",
-                    "percentage": "50"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "4",
-                    "percentage": "50"
-                }
-            ]
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language OR First Additional Language 4(50%+), Mathematics 4(50%+) Applicants with an APS of 30-35 will be wait-listed subject to place availability."
         },
         {
             "course_name": "Bachelor of Science in Construction Studies (BSc(CS)) (3 years)",
@@ -518,17 +476,21 @@
             "duration": "3",
             "aps": "36",
             "required_subjects": [
-                {
-                    "subject": "English Home Language OR First Additional Language",
-                    "level": "4",
-                    "percentage": "50"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "4",
-                    "percentage": "50"
-                }
-            ]
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language OR First Additional Language 4(50%+), Mathematics 4(50%+) Applicants with an APS of 30-35 will be wait-listed subject to place availability."
         },
         {
             "course_name": "Bachelor of Science in Construction Studies(in the field of Property Studies) (BSc(CS) (Property Studies) (3 years)",
@@ -536,306 +498,50 @@
             "duration": "3",
             "aps": "36",
             "required_subjects": [
-                {
-                    "subject": "English Home Language OR First Additional Language",
-                    "level": "4",
-                    "percentage": "50"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "4",
-                    "percentage": "50"
-                }
-            ]
-        },
-        {
-            "course_name": "Bachelor of Science in Engineering in Mining Engineering",
-            "course_code": "",
-            "duration": "4",
-            "aps": "42",
-            "required_subjects": [
-                {
-                    "subject": "English Home Language or First Additional Language",
-                    "level": "5"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "5"
-                },
-                {
-                    "subject": "Physical Sciences",
-                    "level": "5"
-                }
-            ]
-        },
-        {
-            "course_name": "Bachelor of Science in Engineering in Mechanical Engineering",
-            "course_code": "",
-            "duration": "4",
-            "aps": "42",
-            "required_subjects": [
-                {
-                    "subject": "English Home Language or First Additional Language",
-                    "level": "5"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "5"
-                },
-                {
-                    "subject": "Physical Sciences",
-                    "level": "5"
-                }
-            ]
-        },
-        {
-            "course_name": "Bachelor of Science in Urban and Regional Planning",
-            "course_code": "",
-            "duration": "3",
-            "aps": "36",
-            "required_subjects": [
-                {
-                    "subject": "English Home Language or First Additional Language",
-                    "level": "5"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "5"
-                }
-            ]
-        },
-        {
-            "course_name": "Bachelor of Science in Engineering in Chemical Engineering",
-            "course_code": "",
-            "duration": "4",
-            "aps": "42",
-            "required_subjects": [
-                {
-                    "subject": "English Home Language or First Additional Language",
-                    "level": "5"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "5"
-                },
-                {
-                    "subject": "Physical Sciences",
-                    "level": "5"
-                }
-            ]
-        },
-        {
-            "course_name": "Bachelor of Science in Engineering in Industrial Engineering",
-            "course_code": "",
-            "duration": "4",
-            "aps": "42",
-            "required_subjects": [
-                {
-                    "subject": "English Home Language or First Additional Language",
-                    "level": "5"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "5"
-                },
-                {
-                    "subject": "Physical Sciences",
-                    "level": "5"
-                }
-            ]
-        },
-        {
-            "course_name": "Bachelor of Engineering Science in Digital Arts",
-            "course_code": "",
-            "duration": "3",
-            "aps": "42",
-            "required_subjects": [
-                {
-                    "subject": "English Home Language or First Additional Language",
-                    "level": "5"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "5"
-                },
-                {
-                    "subject": "Physical Sciences",
-                    "level": "5"
-                }
-            ]
-        },
-        {
-            "course_name": "Bachelor of Architectural Studies",
-            "course_code": "",
-            "duration": "3",
-            "aps": "34",
-            "required_subjects": [
-                {
-                    "subject": "English Home Language or First Additional Language",
-                    "level": "4"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "4"
-                }
-            ]
-        },
-        {
-            "course_name": "Bachelor of Science in Construction Studies",
-            "course_code": "",
-            "duration": "3",
-            "aps": "36",
-            "required_subjects": [
-                {
-                    "subject": "English Home Language or First Additional Language",
-                    "level": "5"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "5"
-                }
-            ]
-        },
-        {
-            "course_name": "Bachelor of Science in Engineering in Civil Engineering",
-            "course_code": "",
-            "duration": "4",
-            "aps": "42",
-            "required_subjects": [
-                {
-                    "subject": "English Home Language or First Additional Language",
-                    "level": "5"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "5"
-                },
-                {
-                    "subject": "Physical Sciences",
-                    "level": "5"
-                }
-            ]
-        },
-        {
-            "course_name": "Bachelor of Science in Property Studies",
-            "course_code": "",
-            "duration": "3",
-            "aps": "36",
-            "required_subjects": [
-                {
-                    "subject": "English Home Language or First Additional Language",
-                    "level": "5"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "5"
-                }
-            ]
-        },
-        {
-            "course_name": "Bachelor of Engineering Science in Biomedical Engineering",
-            "course_code": "",
-            "duration": "3",
-            "aps": "42",
-            "required_subjects": [
-                {
-                    "subject": "English Home Language or First Additional Language",
-                    "level": "5"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "5"
-                },
-                {
-                    "subject": "Physical Sciences",
-                    "level": "5"
-                }
-            ]
-        },
-        {
-            "course_name": "Bachelor of Science in Engineering in Electrical Engineering",
-            "course_code": "",
-            "duration": "4",
-            "aps": "42",
-            "required_subjects": [
-                {
-                    "subject": "English Home Language or First Additional Language",
-                    "level": "5"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "5"
-                },
-                {
-                    "subject": "Physical Sciences",
-                    "level": "5"
-                }
-            ]
-        },
-        {
-            "course_name": "Bachelor of Science in Engineering in Metallurgy and Materials Engineering",
-            "course_code": "",
-            "duration": "4",
-            "aps": "42",
-            "required_subjects": [
-                {
-                    "subject": "English Home Language or First Additional Language",
-                    "level": "5"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "5"
-                },
-                {
-                    "subject": "Physical Sciences",
-                    "level": "5"
-                }
-            ]
-        },
-        {
-            "course_name": "Bachelor of Science in Engineering in Aeronautical Engineering",
-            "course_code": "",
-            "duration": "4",
-            "aps": "42",
-            "required_subjects": [
-                {
-                    "subject": "English Home Language or First Additional Language",
-                    "level": "5"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "5"
-                },
-                {
-                    "subject": "Physical Sciences",
-                    "level": "5"
-                }
-            ]
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language OR First Additional Language 4(50%+), Mathematics 4(50%+) Applicants with an APS of 30-35 will be wait-listed subject to place availability."
         }
     ],
-    "FACULTY OF HEALTH SCIENCES": [
+    "Faculty of Health Sciences": [
         {
             "course_name": "Bachelor of Health Sciences (BHSci): Biomedical Sciences, Biokinetics, Health Systems Sciences",
             "course_code": "",
             "duration": "3",
             "aps": "",
             "required_subjects": [
-                {
-                    "subject": "English Home Language OR First Additional Language",
-                    "level": "5",
-                    "percentage": "60"
-                },
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
                 {
                     "subject": "Mathematics",
                     "level": "5",
                     "percentage": "60"
-                },
-                {
-                    "subject": "Life Sciences AND/OR Physical Sciences",
-                    "level": "5",
-                    "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language OR First Additional Language 5(60%+), Mathematics 5(60%+), Life Sciences AND/OR Physical Sciences 5(60%+) When applying to the Faculty of Health Sciences, your selection will not be based solely on your school leaving results. A Composite Index (CI) is calculated with 60% from your academic results (five subjects) and 40% from your National Benchmark Test (NBT) scores. The academic score includes English, Mathematics, Physical Sciences or Life Sciences, and the best two other subjects. For Dental Science, both Physical Sciences and Life Sciences are required All Faculty of Health Sciences applicants, except those applying to the Graduate Entry Medical Programme (GEMP) or the Graduate Entry Physiotherapy Programme (GEPP), those who are in their final year of a degree and those who have already completed a degree, must write the NBT by 18 August before being considered for admission."
         },
         {
             "course_name": "Bachelor of Clinical Medical Practice (BCMP)",
@@ -843,23 +549,36 @@
             "duration": "3",
             "aps": "",
             "required_subjects": [
-                {
-                    "subject": "English Home Language or First Additional Language",
-                    "level": "4"
-                },
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
                 {
                     "subject": "Mathematics",
-                    "level": "4"
+                    "level": "4",
+                    "percentage": "50"
                 },
                 {
                     "subject": "Life Sciences",
-                    "level": "7"
+                    "level": "7",
+                    "percentage": "80"
                 },
                 {
                     "subject": "Physical Sciences",
-                    "level": "4"
+                    "level": "4",
+                    "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or First Additional Language: Level 4, Mathematics: Level 4, Life Sciences: Level 7, Physical Sciences: Level 4. All Faculty of Health Sciences applicants must write the NBT by 17 August 2026 for early feedback on their application. Results from online NBT's will not be considered. Refer to Page 75 for more information on the NBT or refer to: www.nbt.ac.za. Only subject levels are provided, not an overall APS score."
         },
         {
             "course_name": "Bachelor of Medicine and Bachelor of Surgery (MBBCh)",
@@ -867,23 +586,36 @@
             "duration": "6",
             "aps": "",
             "required_subjects": [
-                {
-                    "subject": "English Home Language or First Additional Language",
-                    "level": "5"
-                },
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
                 {
                     "subject": "Mathematics",
-                    "level": "5"
+                    "level": "5",
+                    "percentage": "60"
                 },
                 {
                     "subject": "Life Sciences",
-                    "level": "5"
+                    "level": "5",
+                    "percentage": "60"
                 },
                 {
                     "subject": "Physical Sciences",
-                    "level": "5"
+                    "level": "5",
+                    "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or First Additional Language: Level 5, Mathematics: Level 5, Life Sciences: Level 5, Physical Sciences: Level 5. There are two entry points into the MBBCh: first year, for applicants currently in Grade 12, and third year, for applicants who have completed a relevant degree (GEMP). All Faculty of Health Sciences applicants must write the NBT by 17 August 2026 for early feedback on their application. Results from online NBT's will not be considered. Refer to Page 75 for more information on the NBT or refer to: www.nbt.ac.za. Only subject levels are provided, not an overall APS score."
         },
         {
             "course_name": "Bachelor of Dental Science (BDS)",
@@ -891,9 +623,36 @@
             "duration": "5",
             "aps": "",
             "required_subjects": [
-                "English Home Language or First Additional Language: Level 5, Mathematics: Level 5, Life Sciences: Level 5, Physical Sciences: Level 5. All applicants must spend time observing specific procedures as performed by a Dentist/Dental Therapist/Oral Hygienist to gain insight into the profession. Applicants must complete a job shadowing certificate of attendance (minimum 16 hours). Only observation hours completed between 1 July 2025 and 31 July 2026 will be accepted. Please download the form from: www.wits.ac.za/undergraduate/apply-to-wits/additional-requirements/ under Additional Requirements. Applicants who fail to submit a certificate of attendance will not be considered for admission."
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Life Sciences",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "5",
+                    "percentage": "60"
+                }
             ],
-            "rawRequirements": "English Home Language or First Additional Language: Level 5, Mathematics: Level 5, Life Sciences: Level 5, Physical Sciences: Level 5. All applicants must spend time observing specific procedures as performed by a Dentist/Dental Therapist/Oral Hygienist to gain insight into the profession. Applicants must complete a job shadowing certificate of attendance (minimum 16 hours). Only observation hours completed between 1 July 2025 and 31 July 2026 will be accepted. Please download the form from: www.wits.ac.za/undergraduate/apply-to-wits/additional-requirements/ under Additional Requirements. Applicants who fail to submit a certificate of attendance will not be considered for admission."
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or First Additional Language: Level 5, Mathematics: Level 5, Life Sciences: Level 5, Physical Sciences: Level 5. All applicants must spend time observing specific procedures as performed by a Dentist/Dental Therapist/Oral Hygienist to gain insight into the profession. Applicants must complete a job shadowing certificate of attendance (minimum 16 hours). Only observation hours completed between 1 July 2025 and 31 July 2026 will be accepted. Please download the form from: www.wits.ac.za/undergraduate/apply-to-wits/additional-requirements/ under Additional Requirements. Applicants who fail to submit a certificate of attendance will not be considered for admission. All Faculty of Health Sciences applicants must write the NBT by 17 August 2026 for early feedback on their application. Results from online NBT's will not be considered. Refer to Page 75 for more information on the NBT or refer to: www.nbt.ac.za. Only subject levels are provided, not an overall APS score."
         },
         {
             "course_name": "Bachelor of Oral Health Sciences (BOHS)",
@@ -901,9 +660,36 @@
             "duration": "3",
             "aps": "",
             "required_subjects": [
-                "English Home Language or First Additional Language: Level 4, Mathematics: Level 4, Life Sciences: Level 7, Physical Sciences: Level 4. All applicants to Bachelor of Dental Science and Bachelor of Oral Health Sciences must spend time observing specific procedures as performed by a Dentist/Dental Therapist/Oral Hygienist to gain insight into the profession. Applicants must complete a job shadowing certificate of attendance (minimum 16 hours). Only observation hours completed between 1 July 2025 and 31 July 2026 will be accepted. Please download the form from: www.wits.ac.za/undergraduate/apply-to-wits/additional-requirements/ under Additional Requirements. Applicants who fail to submit a certificate of attendance will not be considered for admission."
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Sciences",
+                    "level": "7",
+                    "percentage": "80"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
             ],
-            "rawRequirements": "English Home Language or First Additional Language: Level 4, Mathematics: Level 4, Life Sciences: Level 7, Physical Sciences: Level 4. All applicants to Bachelor of Dental Science and Bachelor of Oral Health Sciences must spend time observing specific procedures as performed by a Dentist/Dental Therapist/Oral Hygienist to gain insight into the profession. Applicants must complete a job shadowing certificate of attendance (minimum 16 hours). Only observation hours completed between 1 July 2025 and 31 July 2026 will be accepted. Please download the form from: www.wits.ac.za/undergraduate/apply-to-wits/additional-requirements/ under Additional Requirements. Applicants who fail to submit a certificate of attendance will not be considered for admission."
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or First Additional Language: Level 4, Mathematics: Level 4, Life Sciences: Level 7, Physical Sciences: Level 4. All applicants to Bachelor of Dental Science and Bachelor of Oral Health Sciences must spend time observing specific procedures as performed by a Dentist/Dental Therapist/Oral Hygienist to gain insight into the profession. Applicants must complete a job shadowing certificate of attendance (minimum 16 hours). Only observation hours completed between 1 July 2025 and 31 July 2026 will be accepted. Please download the form from: www.wits.ac.za/undergraduate/apply-to-wits/additional-requirements/ under Additional Requirements. Applicants who fail to submit a certificate of attendance will not be considered for admission. All Faculty of Health Sciences applicants must write the NBT by 17 August 2026 for early feedback on their application. Results from online NBT's will not be considered. Refer to Page 75 for more information on the NBT or refer to: www.nbt.ac.za. Only subject levels are provided, not an overall APS score."
         },
         {
             "course_name": "Bachelor of Nursing (BNurs)",
@@ -911,23 +697,36 @@
             "duration": "4",
             "aps": "",
             "required_subjects": [
-                {
-                    "subject": "English Home Language or First Additional Language",
-                    "level": "4"
-                },
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
                 {
                     "subject": "Mathematics",
-                    "level": "4"
+                    "level": "4",
+                    "percentage": "50"
                 },
                 {
                     "subject": "Life Sciences",
-                    "level": "4"
+                    "level": "4",
+                    "percentage": "50"
                 },
                 {
                     "subject": "Physical Sciences",
-                    "level": "4"
+                    "level": "4",
+                    "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or First Additional Language: Level 4, Mathematics: Level 4, Life Sciences: Level 4, Physical Sciences: Level 4. All Faculty of Health Sciences applicants must write the NBT by 17 August 2026 for early feedback on their application. Results from online NBT's will not be considered. Refer to Page 75 for more information on the NBT or refer to: www.nbt.ac.za. Only subject levels are provided, not an overall APS score."
         },
         {
             "course_name": "Bachelor of Pharmacy (BPharm)",
@@ -935,23 +734,36 @@
             "duration": "4",
             "aps": "",
             "required_subjects": [
-                {
-                    "subject": "English Home Language or First Additional Language",
-                    "level": "5"
-                },
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
                 {
                     "subject": "Mathematics",
-                    "level": "5"
+                    "level": "5",
+                    "percentage": "60"
                 },
                 {
                     "subject": "Life Sciences",
-                    "level": "5"
+                    "level": "5",
+                    "percentage": "60"
                 },
                 {
                     "subject": "Physical Sciences",
-                    "level": "5"
+                    "level": "5",
+                    "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or First Additional Language: Level 5, Mathematics: Level 5, Life Sciences: Level 5, Physical Sciences: Level 5. All Faculty of Health Sciences applicants must write the NBT by 17 August 2026 for early feedback on their application. Results from online NBT's will not be considered. Refer to Page 75 for more information on the NBT or refer to: www.nbt.ac.za. Only subject levels are provided, not an overall APS score."
         },
         {
             "course_name": "Bachelor of Science in Occupational Therapy (BSc (OT))",
@@ -959,9 +771,36 @@
             "duration": "4",
             "aps": "",
             "required_subjects": [
-                "English Home Language or First Additional Language: Level 4, Mathematics: Level 4, Life Sciences: Level 4, Physical Sciences: Level 4. All applicants to BSc Occupational Therapy must spend time observing an Occupational Therapist to gain insight into the profession. Applicants must complete a job shadowing certificate of attendance (minimum 16 hours). Only observation hours completed between 1 July 2025 and 31 July 2026 will be accepted. Please download the form from: www.wits.ac.za/undergraduate/apply-to-wits/additional-requirements/ under Additional Requirements. Applicants who fail to submit a certificate of attendance will not be considered for admission."
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
             ],
-            "rawRequirements": "English Home Language or First Additional Language: Level 4, Mathematics: Level 4, Life Sciences: Level 4, Physical Sciences: Level 4. All applicants to BSc Occupational Therapy must spend time observing an Occupational Therapist to gain insight into the profession. Applicants must complete a job shadowing certificate of attendance (minimum 16 hours). Only observation hours completed between 1 July 2025 and 31 July 2026 will be accepted. Please download the form from: www.wits.ac.za/undergraduate/apply-to-wits/additional-requirements/ under Additional Requirements. Applicants who fail to submit a certificate of attendance will not be considered for admission."
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or First Additional Language: Level 4, Mathematics: Level 4, Life Sciences: Level 4, Physical Sciences: Level 4. All applicants to BSc Occupational Therapy must spend time observing an Occupational Therapist to gain insight into the profession. Applicants must complete a job shadowing certificate of attendance (minimum 16 hours). Only observation hours completed between 1 July 2025 and 31 July 2026 will be accepted. Please download the form from: www.wits.ac.za/undergraduate/apply-to-wits/additional-requirements/ under Additional Requirements. Applicants who fail to submit a certificate of attendance will not be considered for admission. All Faculty of Health Sciences applicants must write the NBT by 17 August 2026 for early feedback on their application. Results from online NBT's will not be considered. Refer to Page 75 for more information on the NBT or refer to: www.nbt.ac.za. Only subject levels are provided, not an overall APS score."
         },
         {
             "course_name": "Bachelor of Science in Physiotherapy (BSc Physiotherapy)",
@@ -969,9 +808,36 @@
             "duration": "4",
             "aps": "",
             "required_subjects": [
-                "English Home Language or First Additional Language: Level 5, Mathematics: Level 5, Life Sciences: Level 5, Physical Sciences: Level 5. All applicants to BSc Physiotherapy must spend time observing a Physiotherapist to gain insight into the profession. Applicants must complete a job shadowing certificate of attendance (minimum 16 hours). Only observation hours completed between 1 July 2025 and 31 July 2026 will be accepted. Please download the form from: www.wits.ac.za/undergraduate/apply-to-wits/additional-requirements/ under Additional Requirements. Applicants who fail to submit a certificate of attendance will not be considered for admission."
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Life Sciences",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "5",
+                    "percentage": "60"
+                }
             ],
-            "rawRequirements": "English Home Language or First Additional Language: Level 5, Mathematics: Level 5, Life Sciences: Level 5, Physical Sciences: Level 5. All applicants to BSc Physiotherapy must spend time observing a Physiotherapist to gain insight into the profession. Applicants must complete a job shadowing certificate of attendance (minimum 16 hours). Only observation hours completed between 1 July 2025 and 31 July 2026 will be accepted. Please download the form from: www.wits.ac.za/undergraduate/apply-to-wits/additional-requirements/ under Additional Requirements. Applicants who fail to submit a certificate of attendance will not be considered for admission."
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or First Additional Language: Level 5, Mathematics: Level 5, Life Sciences: Level 5, Physical Sciences: Level 5. All applicants to BSc Physiotherapy must spend time observing a Physiotherapist to gain insight into the profession. Applicants must complete a job shadowing certificate of attendance (minimum 16 hours). Only observation hours completed between 1 July 2025 and 31 July 2026 will be accepted. Please download the form from: www.wits.ac.za/undergraduate/apply-to-wits/additional-requirements/ under Additional Requirements. Applicants who fail to submit a certificate of attendance will not be considered for admission. All Faculty of Health Sciences applicants must write the NBT by 17 August 2026 for early feedback on their application. Results from online NBT's will not be considered. Refer to Page 75 for more information on the NBT or refer to: www.nbt.ac.za. Only subject levels are provided, not an overall APS score."
         },
         {
             "course_name": "Bachelor of Health Sciences: (BHSci) Biomedical Sciences, Biokinetics, Health Systems Sciences",
@@ -979,34 +845,49 @@
             "duration": "3",
             "aps": "",
             "required_subjects": [
-                {
-                    "subject": "English Home Language or First Additional Language",
-                    "level": "5"
-                },
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
                 {
                     "subject": "Mathematics",
-                    "level": "5"
+                    "level": "5",
+                    "percentage": "60"
                 },
-                {
-                    "subject": "Life Sciences AND/OR Physical Sciences",
-                    "level": "5"
-                }
-            ]
+                [
+                    {
+                        "subject": "Life Sciences AND",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "OR Physical Sciences",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or First Additional Language: Level 5, Mathematics: Level 5, Life Sciences AND/OR Physical Sciences: Level 5. All Faculty of Health Sciences applicants must write the NBT by 17 August 2026 for early feedback on their application. Results from online NBT's will not be considered. Refer to Page 75 for more information on the NBT or refer to: www.nbt.ac.za. Only subject levels are provided, not an overall APS score."
         }
     ],
-    "FACULTY OF HUMANITIES": [
+    "Faculty of Humanities": [
         {
             "course_name": "Bachelor of Arts (BA)",
             "course_code": "",
             "duration": "3",
             "aps": "36",
-            "required_subjects": [
-                {
-                    "subject": "English Home Language OR First Additional Language",
-                    "level": "5",
-                    "percentage": "60"
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language OR First Additional Language 5(60%+) 30-35 points. Preference is given to higher English results."
         },
         {
             "course_name": "Bachelor of Arts (Law)",
@@ -1014,222 +895,55 @@
             "duration": "3",
             "aps": "43",
             "required_subjects": [
-                {
-                    "subject": "English Home Language or First Additional Language",
-                    "level": "5"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "3"
-                },
-                {
-                    "subject": "Technical Mathematics",
-                    "level": "4"
-                }
-            ]
-        },
-        {
-            "course_name": "Bachelor of Arts in Digital Arts",
-            "course_code": "",
-            "duration": "4",
-            "aps": "36",
-            "required_subjects": [
-                {
-                    "subject": "English Home Language OR First Additional Language",
-                    "level": "5",
-                    "percentage": "60"
-                }
-            ]
-        },
-        {
-            "course_name": "Bachelor of Arts in Theatre and Performance",
-            "course_code": "",
-            "duration": "4",
-            "aps": "34",
-            "required_subjects": [
-                {
-                    "subject": "English Home Language OR First Additional Language",
-                    "level": "5",
-                    "percentage": "60"
-                }
-            ]
-        },
-        {
-            "course_name": "Bachelor of Arts in Film and Television",
-            "course_code": "",
-            "duration": "4",
-            "aps": "34",
-            "required_subjects": [
-                {
-                    "subject": "English Home Language OR First Additional Language",
-                    "level": "5",
-                    "percentage": "60"
-                }
-            ]
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or First Additional Language: 5, Mathematics: 3, Technical Mathematics: 4 Waitlisting: Applicants who wish to take law courses in their first year of study must meet the admission requirements for law (40-42 points). Preference is given to higher English results. APS range for law courses is 40-42 points."
         },
         {
             "course_name": "Bachelor of Arts in Fine Arts",
             "course_code": "",
             "duration": "4",
             "aps": "34",
-            "required_subjects": [
-                {
-                    "subject": "English Home Language OR First Additional Language",
-                    "level": "5",
-                    "percentage": "60"
-                }
-            ]
-        },
-        {
-            "course_name": "Bachelor of Music",
-            "course_code": "",
-            "duration": "4",
-            "aps": "34",
-            "required_subjects": [
-                {
-                    "subject": "English Home Language OR First Additional Language",
-                    "level": "5",
-                    "percentage": "60"
-                }
-            ]
-        },
-        {
-            "course_name": "Bachelor of Education (BEd): Foundation Phase Teaching",
-            "course_code": "",
-            "duration": "4",
-            "aps": "37",
-            "required_subjects": [
-                {
-                    "subject": "English Home Language OR First Additional Language",
-                    "level": "5",
-                    "percentage": "60"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "4",
-                    "percentage": "50"
-                },
-                {
-                    "subject": "Maths Literacy",
-                    "level": "5",
-                    "percentage": "60"
-                },
-                {
-                    "subject": "Technical Mathematics",
-                    "level": "5",
-                    "percentage": "60"
-                }
-            ]
-        },
-        {
-            "course_name": "Bachelor of Education (BEd): Intermediate Phase Teaching",
-            "course_code": "",
-            "duration": "4",
-            "aps": "37",
-            "required_subjects": [
-                {
-                    "subject": "English Home Language OR First Additional Language",
-                    "level": "5",
-                    "percentage": "60"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "4",
-                    "percentage": "50"
-                },
-                {
-                    "subject": "Maths Literacy",
-                    "level": "5",
-                    "percentage": "60"
-                },
-                {
-                    "subject": "Technical Mathematics",
-                    "level": "5",
-                    "percentage": "60"
-                }
-            ]
-        },
-        {
-            "course_name": "Bachelor of Education (BEd): Senior Phase and Further Education and Training Teaching",
-            "course_code": "",
-            "duration": "4",
-            "aps": "37",
-            "required_subjects": [
-                {
-                    "subject": "English Home Language OR First Additional Language",
-                    "level": "5",
-                    "percentage": "60"
-                }
-            ]
-        },
-        {
-            "course_name": "Bachelor of Speech-Language Pathology",
-            "course_code": "",
-            "duration": "4",
-            "aps": "34",
-            "required_subjects": [
-                {
-                    "subject": "English Home Language OR First Additional Language",
-                    "level": "5",
-                    "percentage": "60"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "4",
-                    "percentage": "50"
-                }
-            ]
-        },
-        {
-            "course_name": "Bachelor of Audiology",
-            "course_code": "",
-            "duration": "4",
-            "aps": "34",
-            "required_subjects": [
-                {
-                    "subject": "English Home Language OR First Additional Language",
-                    "level": "5",
-                    "percentage": "60"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "4",
-                    "percentage": "50"
-                }
-            ]
-        },
-        {
-            "course_name": "Bachelor of Social Work",
-            "course_code": "",
-            "duration": "4",
-            "aps": "34",
-            "required_subjects": [
-                {
-                    "subject": "English Home Language OR First Additional Language",
-                    "level": "5",
-                    "percentage": "60"
-                }
-            ]
-        },
-        {
-            "course_name": "Bachelor of Arts in Fine Arts",
-            "course_code": "",
-            "duration": "4",
-            "aps": "34",
-            "required_subjects": [
-                "English Home Language OR First Additional Language 5(60%+)"
+            "required_subjects": [],
+            "nonAcademicRequirements": [
+                "In addition, it is required that the applicant successfully complete an interview/audition/portfolio/written assignment at the Wits School of Arts that will take place from May 2026"
             ],
-            "rawRequirements": "English Home Language OR First Additional Language 5(60%+)"
+            "rawRequirements": "Consideration for any degree in the Wits School of Arts requires applicants to fulfil the academic entrance criteria set out by the University. In addition, it is required that the applicant successfully complete an interview/audition/portfolio/written assignment at the Wits School of Arts that will take place from May 2026. Consideration into the degree is dependent on you successfully fulfilling both these criteria. English Home Language or First Additional Language: 5 Waitlisting: An APS of 30-33 points may be wait-listed, subject to place availability. Preference is given to higher English results."
         },
         {
             "course_name": "Bachelor of Arts in Film and Television",
             "course_code": "",
             "duration": "4",
             "aps": "34",
-            "required_subjects": [
-                "English Home Language OR First Additional Language 5(60%+)"
+            "required_subjects": [],
+            "nonAcademicRequirements": [
+                "In addition, it is required that the applicant successfully complete an interview/audition/portfolio/written assignment at the Wits School of Arts that will take place from May 2026"
             ],
-            "rawRequirements": "English Home Language OR First Additional Language 5(60%+)"
+            "rawRequirements": "Consideration for any degree in the Wits School of Arts requires applicants to fulfil the academic entrance criteria set out by the University. In addition, it is required that the applicant successfully complete an interview/audition/portfolio/written assignment at the Wits School of Arts that will take place from May 2026. Consideration into the degree is dependent on you successfully fulfilling both these criteria. English Home Language or First Additional Language: 5 Waitlisting: An APS of 30-33 points may be wait-listed, subject to place availability. Preference is given to higher English results."
         },
         {
             "course_name": "Intermediate Phase Teaching",
@@ -1237,23 +951,33 @@
             "duration": "4",
             "aps": "37",
             "required_subjects": [
-                {
-                    "subject": "English Home Language or First Additional Language",
-                    "level": "5"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "4"
-                },
-                {
-                    "subject": "Maths Literacy",
-                    "level": "5"
-                },
-                {
-                    "subject": "Technical Mathematics",
-                    "level": "5"
-                }
-            ]
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Maths Literacy",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or First Additional Language: 5, Mathematics: 4, Maths Literacy: 5, Technical Mathematics: 5 Waitlisting: An APS of 34-36 may be wait-listed, subject to place availability. Preference is given to higher English results."
         },
         {
             "course_name": "Foundation Phase Teaching",
@@ -1261,23 +985,33 @@
             "duration": "4",
             "aps": "37",
             "required_subjects": [
-                {
-                    "subject": "English Home Language or First Additional Language",
-                    "level": "5"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "4"
-                },
-                {
-                    "subject": "Maths Literacy",
-                    "level": "5"
-                },
-                {
-                    "subject": "Technical Mathematics",
-                    "level": "5"
-                }
-            ]
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Maths Literacy",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or First Additional Language: 5, Mathematics: 4, Maths Literacy: 5, Technical Mathematics: 5 Waitlisting: An APS of 34-36 may be wait-listed, subject to place availability. Preference is given to higher English results."
         },
         {
             "course_name": "Senior Phase and Further Education and Training Teaching",
@@ -1285,19 +1019,32 @@
             "duration": "4",
             "aps": "37",
             "required_subjects": [
-                "English Home Language OR First Additional Language 5(60%)"
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
             ],
-            "rawRequirements": "English Home Language OR First Additional Language 5(60%)"
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or First Additional Language: 5, Teaching subjects: Physical Sciences, Life Sciences, Engineering Graphics & Design (EGD), Geography, History, IsiZulu Home Language, IsiZulu First Additional Language, Sesotho Home Language, Sesotho First Additional Language, Information Technology, Mechanical Technology (Auto), Mathematics, Technical Mathematics Waitlisting: An APS of 34-36 may be wait-listed, subject to place availability. Preference is given to higher English results."
         },
         {
             "course_name": "Bachelor of Arts in Theatre and Performance",
             "course_code": "",
             "duration": "4",
             "aps": "34",
-            "required_subjects": [
-                "English Home Language OR First Additional Language 5(60%+)"
+            "required_subjects": [],
+            "nonAcademicRequirements": [
+                "In addition, it is required that the applicant successfully complete an interview/audition/portfolio/written assignment at the Wits School of Arts that will take place from May 2026"
             ],
-            "rawRequirements": "English Home Language OR First Additional Language 5(60%+)"
+            "rawRequirements": "Consideration for any degree in the Wits School of Arts requires applicants to fulfil the academic entrance criteria set out by the University. In addition, it is required that the applicant successfully complete an interview/audition/portfolio/written assignment at the Wits School of Arts that will take place from May 2026. Consideration into the degree is dependent on you successfully fulfilling both these criteria. English Home Language or First Additional Language: 5 Waitlisting: An APS of 30-33 points may be wait-listed, subject to place availability. Preference is given to higher English results."
         },
         {
             "course_name": "Bachelor of Arts",
@@ -1305,11 +1052,21 @@
             "duration": "3",
             "aps": "36",
             "required_subjects": [
-                {
-                    "subject": "English Home Language or First Additional Language",
-                    "level": "5"
-                }
-            ]
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or First Additional Language: 5 Waitlisting: 30-35 points. Preference is given to higher English results."
         },
         {
             "course_name": "Bachelor of Speech-Language Pathology",
@@ -1317,19 +1074,32 @@
             "duration": "4",
             "aps": "34",
             "required_subjects": [
-                "English Home Language OR First Additional Language 5(60%), Mathematics 4(50%)"
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
             ],
-            "rawRequirements": "English Home Language OR First Additional Language 5(60%), Mathematics 4(50%)"
+            "nonAcademicRequirements": [],
+            "rawRequirements": "Applicants for the Bachelor of Speech-Language Pathology and Bachelor of Audiology are required to write the NBT. Please refer to Page 14 for more information on the NBT. English Home Language or First Additional Language: 5, Mathematics: 4 Waitlisting: An APS of 30-33 points may be wait-listed, subject to place availability. Preference is given to higher English results."
         },
         {
             "course_name": "Bachelor of Music",
             "course_code": "",
             "duration": "4",
             "aps": "34",
-            "required_subjects": [
-                "English Home Language OR First Additional Language 5(60%+)"
+            "required_subjects": [],
+            "nonAcademicRequirements": [
+                "In addition, it is required that the applicant successfully complete an interview/audition/portfolio/written assignment at the Wits School of Arts that will take place from May 2026"
             ],
-            "rawRequirements": "English Home Language OR First Additional Language 5(60%+)"
+            "rawRequirements": "Consideration for any degree in the Wits School of Arts requires applicants to fulfil the academic entrance criteria set out by the University. In addition, it is required that the applicant successfully complete an interview/audition/portfolio/written assignment at the Wits School of Arts that will take place from May 2026. Consideration into the degree is dependent on you successfully fulfilling both these criteria. English Home Language or First Additional Language: 5 Waitlisting: An APS of 30-33 points may be wait-listed, subject to place availability. Preference is given to higher English results."
         },
         {
             "course_name": "Bachelor of Social Work",
@@ -1337,21 +1107,32 @@
             "duration": "4",
             "aps": "36",
             "required_subjects": [
-                {
-                    "subject": "English Home Language or First Additional Language",
-                    "level": "5"
-                }
-            ]
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or First Additional Language: 5 *Only 60 1st year places are available for the Bachelor of Social Work degree. Selection is based on academic merit within various school quintiles. Waitlisting: An APS of 34-35 points may be wait-listed, subject to place availability. Preference is given to higher English results."
         },
         {
             "course_name": "Bachelor of Arts in Digital Arts",
             "course_code": "",
             "duration": "4",
             "aps": "36",
-            "required_subjects": [
-                "English Home Language OR First Additional Language 5(60%+)"
+            "required_subjects": [],
+            "nonAcademicRequirements": [
+                "In addition, it is required that the applicant successfully complete an interview/audition/portfolio/written assignment at the Wits School of Arts that will take place from May 2026"
             ],
-            "rawRequirements": "English Home Language OR First Additional Language 5(60%+)"
+            "rawRequirements": "Consideration for any degree in the Wits School of Arts requires applicants to fulfil the academic entrance criteria set out by the University. In addition, it is required that the applicant successfully complete an interview/audition/portfolio/written assignment at the Wits School of Arts that will take place from May 2026. Consideration into the degree is dependent on you successfully fulfilling both these criteria. English Home Language or First Additional Language: 5 Waitlisting: An APS of 30-35 points may be wait-listed, subject to place availability. Preference is given to higher English results."
         },
         {
             "course_name": "Bachelor of Audiology",
@@ -1359,31 +1140,236 @@
             "duration": "4",
             "aps": "34",
             "required_subjects": [
-                "English Home Language OR First Additional Language 5(60%), Mathematics 4(50%)"
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
             ],
-            "rawRequirements": "English Home Language OR First Additional Language 5(60%), Mathematics 4(50%)"
+            "nonAcademicRequirements": [],
+            "rawRequirements": "Applicants for the Bachelor of Speech-Language Pathology and Bachelor of Audiology are required to write the NBT. Please refer to Page 14 for more information on the NBT. English Home Language or First Additional Language: 5, Mathematics: 4 Waitlisting: An APS of 30-33 points may be wait-listed, subject to place availability. Preference is given to higher English results."
         }
     ],
-    "FACULTY OF SCIENCE": [
+    "Faculty of Humanities - Wits School of Arts": [
+        {
+            "course_name": "Bachelor of Arts in Digital Arts",
+            "course_code": "",
+            "duration": "4",
+            "aps": "36",
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language OR First Additional Language 5(60%+) An APS of 30-35 points may be wait-listed, subject to place availability. Preference is given to higher English results."
+        },
+        {
+            "course_name": "Bachelor of Arts in Theatre and Performance",
+            "course_code": "",
+            "duration": "4",
+            "aps": "34",
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language OR First Additional Language 5(60%+) An APS of 30-33 points may be wait-listed, subject to place availability. Preference is given to higher English results."
+        },
+        {
+            "course_name": "Bachelor of Arts in Film and Television",
+            "course_code": "",
+            "duration": "4",
+            "aps": "34",
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language OR First Additional Language 5(60%+) An APS of 30-33 points may be wait-listed, subject to place availability. Preference is given to higher English results."
+        },
+        {
+            "course_name": "Bachelor of Arts in Fine Arts",
+            "course_code": "",
+            "duration": "4",
+            "aps": "34",
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language OR First Additional Language 5(60%+) An APS of 30-33 points may be wait-listed, subject to place availability. Preference is given to higher English results."
+        },
+        {
+            "course_name": "Bachelor of Music",
+            "course_code": "",
+            "duration": "4",
+            "aps": "34",
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language OR First Additional Language 5(60%+) An APS of 30-33 points may be wait-listed, subject to place availability. Preference is given to higher English results."
+        }
+    ],
+    "Faculty of Humanities - Wits School of Education": [
+        {
+            "course_name": "Bachelor of Education (BEd): Foundation Phase Teaching",
+            "course_code": "",
+            "duration": "4",
+            "aps": "37",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Maths Literacy",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language OR First Additional Language 5(60%), Mathematics 4(50%), Maths Literacy 5(60%), Technical Mathematics 5(60%) An APS of 31-36 may be wait-listed, subject to place availability. Preference is given to higher English results."
+        },
+        {
+            "course_name": "Bachelor of Education (BEd): Intermediate Phase Teaching",
+            "course_code": "",
+            "duration": "4",
+            "aps": "37",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Maths Literacy",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language OR First Additional Language 5(60%), Mathematics 4(50%), Maths Literacy 5(60%), Technical Mathematics 5(60%) An APS of 31-36 may be wait-listed, subject to place availability. Preference is given to higher English results."
+        },
+        {
+            "course_name": "Bachelor of Education (BEd): Senior Phase and Further Education and Training Teaching",
+            "course_code": "",
+            "duration": "4",
+            "aps": "37",
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language OR First Additional Language 5(60%) An APS of 31-36 may be wait-listed, subject to place availability. Preference is given to higher English results."
+        }
+    ],
+    "Faculty of Humanities - School of Human and Community Development": [
+        {
+            "course_name": "Bachelor of Speech-Language Pathology",
+            "course_code": "",
+            "duration": "4",
+            "aps": "34",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language OR First Additional Language 5(60%), Mathematics 4(50%) Applicants for the Bachelor of Speech-Language Pathology, Bachelor of Audiology are required to write the NBTAn APS of 30-33 points may be wait-listed, subject to place availability. Preference is given to higher English results."
+        },
+        {
+            "course_name": "Bachelor of Audiology",
+            "course_code": "",
+            "duration": "4",
+            "aps": "34",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language OR First Additional Language 5(60%), Mathematics 4(50%) Applicants for the Bachelor of Speech-Language Pathology, Bachelor of Audiology are required to write the NBTAn APS of 30-33 points may be wait-listed, subject to place availability. Preference is given to higher English results. An APS of 30-33 points may be wait-listed, subject to place availability. Preference is given to higher English results."
+        },
+        {
+            "course_name": "Bachelor of Social Work",
+            "course_code": "",
+            "duration": "4",
+            "aps": "34",
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language OR First Additional Language 5(60%) An APS of 30-33 points may be wait-listed, subject to place availability. Preference is given to higher English results."
+        }
+    ],
+    "Faculty of Science": [
         {
             "course_name": "Bachelor of Science (BSc) General",
             "course_code": "",
             "duration": "3",
             "aps": "42",
             "required_subjects": [
-                {
-                    "subject": "English Home Language or First Additional Language",
-                    "level": "5"
-                },
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
                 {
                     "subject": "Mathematics",
-                    "level": "5"
+                    "level": "5",
+                    "percentage": "60"
                 },
                 {
                     "subject": "Physical Sciences",
-                    "level": "5"
+                    "level": "5",
+                    "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or First Additional Language: 5, Mathematics: 5, Physical Sciences: 5 Applicants with 40-41 points may be wait-listed, subject to place availability."
         },
         {
             "course_name": "Bachelor of Science in the field of Biological Sciences",
@@ -1391,19 +1377,31 @@
             "duration": "3",
             "aps": "43",
             "required_subjects": [
-                {
-                    "subject": "English Home Language or First Additional Language",
-                    "level": "5"
-                },
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
                 {
                     "subject": "Mathematics",
-                    "level": "5"
+                    "level": "5",
+                    "percentage": "60"
                 },
                 {
                     "subject": "Physical Sciences",
-                    "level": "5"
+                    "level": "5",
+                    "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or First Additional Language: 5, Mathematics: 5, Physical Sciences: 5 Applicants with 41-42 points may be wait-listed, subject to place availability."
         },
         {
             "course_name": "Bachelor of Science in the fields of Geographical and Archaeological Sciences",
@@ -1411,19 +1409,31 @@
             "duration": "3",
             "aps": "42",
             "required_subjects": [
-                {
-                    "subject": "English Home Language or First Additional Language",
-                    "level": "5"
-                },
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
                 {
                     "subject": "Mathematics",
-                    "level": "5"
+                    "level": "5",
+                    "percentage": "60"
                 },
                 {
                     "subject": "Physical Sciences",
-                    "level": "5"
+                    "level": "5",
+                    "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or First Additional Language: 5, Mathematics: 5, Physical Sciences: 5"
         },
         {
             "course_name": "Bachelor of Science in the field of Geospatial Sciences",
@@ -1431,19 +1441,31 @@
             "duration": "3",
             "aps": "42",
             "required_subjects": [
-                {
-                    "subject": "English Home Language or First Additional Language",
-                    "level": "5"
-                },
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
                 {
                     "subject": "Mathematics",
-                    "level": "5"
+                    "level": "5",
+                    "percentage": "60"
                 },
                 {
                     "subject": "Physical Sciences",
-                    "level": "5"
+                    "level": "5",
+                    "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or First Additional Language: 5, Mathematics: 5, Physical Sciences: 5 Applicants with 40-41 points may be wait-listed, subject to place availability."
         },
         {
             "course_name": "Bachelor of Science in the field of Environmental Studies",
@@ -1451,19 +1473,31 @@
             "duration": "3",
             "aps": "42",
             "required_subjects": [
-                {
-                    "subject": "English Home Language or First Additional Language",
-                    "level": "5"
-                },
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
                 {
                     "subject": "Mathematics",
-                    "level": "5"
+                    "level": "5",
+                    "percentage": "60"
                 },
                 {
                     "subject": "Physical Sciences",
-                    "level": "5"
+                    "level": "5",
+                    "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or First Additional Language: 5, Mathematics: 5, Physical Sciences: 5"
         },
         {
             "course_name": "Bachelor of Science in the field of Geological Sciences",
@@ -1471,19 +1505,31 @@
             "duration": "3",
             "aps": "42",
             "required_subjects": [
-                {
-                    "subject": "English Home Language or First Additional Language",
-                    "level": "5"
-                },
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
                 {
                     "subject": "Mathematics",
-                    "level": "6"
+                    "level": "6",
+                    "percentage": "70"
                 },
                 {
                     "subject": "Physical Sciences",
-                    "level": "5"
+                    "level": "5",
+                    "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or First Additional Language: 5, Mathematics: 6, Physical Sciences: 5"
         },
         {
             "course_name": "Bachelor of Science in the field of Actuarial Science",
@@ -1491,19 +1537,31 @@
             "duration": "3",
             "aps": "44",
             "required_subjects": [
-                {
-                    "subject": "English Home Language or First Additional Language",
-                    "level": "7"
-                },
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "7",
+                        "percentage": "80"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "7",
+                        "percentage": "80"
+                    }
+                ],
                 {
                     "subject": "Mathematics",
-                    "level": "7"
+                    "level": "7",
+                    "percentage": "80"
                 },
                 {
                     "subject": "Physical Sciences",
-                    "level": "7"
+                    "level": "6",
+                    "percentage": "70"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or First Additional Language: 7, Mathematics: 7, Physical Sciences: 7 Applicants with 44+ points and English Level 6 may be wait-listed, subject to place availability."
         },
         {
             "course_name": "Bachelor of Science in the field of Computational and Applied Mathematics",
@@ -1511,19 +1569,31 @@
             "duration": "3",
             "aps": "44",
             "required_subjects": [
-                {
-                    "subject": "English Home Language or First Additional Language",
-                    "level": "5"
-                },
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
                 {
                     "subject": "Mathematics",
-                    "level": "6"
+                    "level": "6",
+                    "percentage": "70"
                 },
                 {
                     "subject": "Physical Sciences",
-                    "level": "6"
+                    "level": "6",
+                    "percentage": "70"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or First Additional Language: 5, Mathematics: 6, Physical Sciences: 6 Applicants with 41-43 points may be wait-listed, subject to place availability."
         },
         {
             "course_name": "Bachelor of Science in the field of Computer Science",
@@ -1531,19 +1601,31 @@
             "duration": "3",
             "aps": "44",
             "required_subjects": [
-                {
-                    "subject": "English Home Language or First Additional Language",
-                    "level": "5"
-                },
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
                 {
                     "subject": "Mathematics",
-                    "level": "6"
+                    "level": "6",
+                    "percentage": "70"
                 },
                 {
                     "subject": "Physical Sciences",
-                    "level": "6"
+                    "level": "6",
+                    "percentage": "70"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or First Additional Language: 5, Mathematics: 6, Physical Sciences: 6"
         },
         {
             "course_name": "Bachelor of Science in the field of Mathematical Sciences",
@@ -1551,19 +1633,31 @@
             "duration": "3",
             "aps": "44",
             "required_subjects": [
-                {
-                    "subject": "English Home Language or First Additional Language",
-                    "level": "7"
-                },
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "7",
+                        "percentage": "80"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "7",
+                        "percentage": "80"
+                    }
+                ],
                 {
                     "subject": "Mathematics",
-                    "level": "7"
+                    "level": "7",
+                    "percentage": "80"
                 },
                 {
                     "subject": "Physical Sciences",
-                    "level": "7"
+                    "level": "6",
+                    "percentage": "70"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or First Additional Language: 7, Mathematics: 7, Physical Sciences: 7 Applicants with 44+ points and English Level 6, Mathematics Level 7 and Physical Sciences Level 7 may be wait-listed, subject to place availability."
         },
         {
             "course_name": "Bachelor of Science in the field of Physical Sciences (Chemistry/Physics)",
@@ -1571,19 +1665,31 @@
             "duration": "3",
             "aps": "42",
             "required_subjects": [
-                {
-                    "subject": "English Home Language or First Additional Language",
-                    "level": "5"
-                },
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
                 {
                     "subject": "Mathematics",
-                    "level": "6"
+                    "level": "6",
+                    "percentage": "70"
                 },
                 {
                     "subject": "Physical Sciences",
-                    "level": "5"
+                    "level": "6",
+                    "percentage": "70"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or First Additional Language: 5, Mathematics: 6, Physical Sciences: 5 Applicants with 44+ points and English Level 6, Mathematics Level 7 and Physical Sciences Level 7 may be wait-listed, subject to place availability."
         },
         {
             "course_name": "Bachelor of Science in the field of Chemistry with Chemical Engineering",
@@ -1591,19 +1697,31 @@
             "duration": "3",
             "aps": "43",
             "required_subjects": [
-                {
-                    "subject": "English Home Language or First Additional Language",
-                    "level": "5"
-                },
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
                 {
                     "subject": "Mathematics",
-                    "level": "6"
+                    "level": "6",
+                    "percentage": "70"
                 },
                 {
                     "subject": "Physical Sciences",
-                    "level": "6"
+                    "level": "6",
+                    "percentage": "70"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or First Additional Language: 5, Mathematics: 6, Physical Sciences: 6 Applicants with 40-42 points may be wait-listed, subject to place availability."
         },
         {
             "course_name": "Bachelor of Science in the field of Materials Science",
@@ -1611,22 +1729,26 @@
             "duration": "3",
             "aps": "43",
             "required_subjects": [
-                {
-                    "subject": "English Home Language OR First Additional Language",
-                    "level": "5",
-                    "percentage": "60"
-                },
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
                 {
                     "subject": "Mathematics",
                     "level": "6",
                     "percentage": "70"
-                },
-                {
-                    "subject": "Physical Science",
-                    "level": "5",
-                    "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language OR First Additional Language 5(60%), Mathematics 6(70%), Physical Science 5(60%) Applicants with 40-42 points may be wait-listed, subject to place availability."
         },
         {
             "course_name": "Bachelor of Science in the field of Astronomy and Astrophysics",
@@ -1634,19 +1756,671 @@
             "duration": "3",
             "aps": "43",
             "required_subjects": [
-                {
-                    "subject": "English Home Language or First Additional Language",
-                    "level": "5"
-                },
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
                 {
                     "subject": "Mathematics",
-                    "level": "6"
+                    "level": "6",
+                    "percentage": "70"
                 },
                 {
                     "subject": "Physical Sciences",
-                    "level": "6"
+                    "level": "6",
+                    "percentage": "70"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or First Additional Language: 5, Mathematics: 6, Physical Sciences: 6"
+        }
+    ],
+    "Faculty of Engineering and the Built Environment": [
+        {
+            "course_name": "Bachelor of Science in Engineering in Mining Engineering",
+            "course_code": "",
+            "duration": "4",
+            "aps": "42",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "5",
+                    "percentage": "60"
+                }
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or First Additional Language: 5, Mathematics: 5, Physical Sciences: 5 Generally, applicants who achieve Level 6 in English, Mathematics and Physical Sciences stand a greater chance of being accepted. Those meeting the minimum requirements may be wait-listed."
+        },
+        {
+            "course_name": "Bachelor of Science in Engineering in Mechanical Engineering",
+            "course_code": "",
+            "duration": "4",
+            "aps": "42",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "5",
+                    "percentage": "60"
+                }
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or First Additional Language: 5, Mathematics: 5, Physical Sciences: 5"
+        },
+        {
+            "course_name": "Bachelor of Science in Urban and Regional Planning",
+            "course_code": "",
+            "duration": "3",
+            "aps": "36",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                }
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or First Additional Language: 5, Mathematics: 5, Physical Sciences: null Applicants with an APS of 30-35 may be wait-listed subject to place availability. Note: Minimum APS is 36, but applicants with an APS of 30-35 may be wait-listed."
+        },
+        {
+            "course_name": "Bachelor of Science in Engineering in Chemical Engineering",
+            "course_code": "",
+            "duration": "4",
+            "aps": "42",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "5",
+                    "percentage": "60"
+                }
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or First Additional Language: 5, Mathematics: 5, Physical Sciences: 5 Generally, applicants who achieve Level 6 in English, Mathematics and Physical Sciences stand a greater chance of being accepted. Those meeting the minimum requirements may be wait-listed."
+        },
+        {
+            "course_name": "Bachelor of Science in Engineering in Industrial Engineering",
+            "course_code": "",
+            "duration": "4",
+            "aps": "42",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "5",
+                    "percentage": "60"
+                }
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or First Additional Language: 5, Mathematics: 5, Physical Sciences: 5 Generally, applicants who achieve Level 6 in English, Mathematics and Physical Sciences stand a greater chance of being accepted. Those meeting the minimum requirements may be wait-listed."
+        },
+        {
+            "course_name": "Bachelor of Engineering Science in Digital Arts",
+            "course_code": "",
+            "duration": "3",
+            "aps": "42",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "5",
+                    "percentage": "60"
+                }
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or First Additional Language: 5, Mathematics: 5, Physical Sciences: 5"
+        },
+        {
+            "course_name": "Bachelor of Architectural Studies",
+            "course_code": "",
+            "duration": "3",
+            "aps": "34",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "nonAcademicRequirements": [
+                "Applicants must complete a written and graphic exercise and may be required to attend an interview",
+                "Following an interview, applicants with a Wits APS of 30-33 may be accepted on the basis of exceptional scores",
+                "The BAS selection process is conducted by a panel of senior academics from the School of Architecture and Planning, which is monitored by the Assistant Dean",
+                "Selection is based predominantly on performance in the selection exercise, interview and academics"
+            ],
+            "rawRequirements": "English Home Language or First Additional Language: 4, Mathematics: 4, Physical Sciences: null Acceptance depends on departmental selection. Applicants must complete a written and graphic exercise and may be required to attend an interview. Following an interview, applicants with a Wits APS of 30-33 may be accepted on the basis of exceptional scores. The BAS selection process is conducted by a panel of senior academics from the School of Architecture and Planning, which is monitored by the Assistant Dean. Selection is based predominantly on performance in the selection exercise, interview and academics. Demographic balance is taken into consideration where a choice needs to be made between applicants scoring within the same range. Note: Minimum APS is 34, but applicants with an APS of 30-33 may be accepted based on exceptional scores."
+        },
+        {
+            "course_name": "Bachelor of Science in Construction Studies",
+            "course_code": "",
+            "duration": "3",
+            "aps": "36",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                }
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or First Additional Language: 5, Mathematics: 5, Physical Sciences: null Applicants with an APS of 30-35 may be wait-listed subject to place availability. Note: Minimum APS is 36, but applicants with an APS of 30-35 may be wait-listed."
+        },
+        {
+            "course_name": "Bachelor of Science in Engineering in Civil Engineering",
+            "course_code": "",
+            "duration": "4",
+            "aps": "42",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "5",
+                    "percentage": "60"
+                }
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or First Additional Language: 5, Mathematics: 5, Physical Sciences: 5 Generally, applicants who achieve Level 6 in English, Mathematics and Physical Sciences stand a greater chance of being accepted. Those meeting the minimum requirements may be wait-listed."
+        },
+        {
+            "course_name": "Bachelor of Science in Property Studies",
+            "course_code": "",
+            "duration": "3",
+            "aps": "36",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                }
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or First Additional Language: 5, Mathematics: 5, Physical Sciences: null Applicants with an APS of 30-35 may be wait-listed subject to place availability. Note: Minimum APS is 36, but applicants with an APS of 30-35 may be wait-listed."
+        },
+        {
+            "course_name": "Bachelor of Engineering Science in Biomedical Engineering",
+            "course_code": "",
+            "duration": "3",
+            "aps": "42",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "5",
+                    "percentage": "60"
+                }
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or First Additional Language: 5, Mathematics: 5, Physical Sciences: 5 Generally, applicants who achieve Level 6 in English, Mathematics and Physical Sciences stand a greater chance of being accepted. Those meeting the minimum requirements may be wait-listed."
+        },
+        {
+            "course_name": "Bachelor of Science in Engineering in Electrical Engineering",
+            "course_code": "",
+            "duration": "4",
+            "aps": "42",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "5",
+                    "percentage": "60"
+                }
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or First Additional Language: 5, Mathematics: 5, Physical Sciences: 5 Generally, applicants who achieve Level 6 in English, Mathematics and Physical Sciences stand a greater chance of being accepted. Those meeting the minimum requirements may be wait-listed."
+        },
+        {
+            "course_name": "Bachelor of Science in Engineering in Metallurgy and Materials Engineering",
+            "course_code": "",
+            "duration": "4",
+            "aps": "42",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "5",
+                    "percentage": "60"
+                }
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or First Additional Language: 5, Mathematics: 5, Physical Sciences: 5"
+        },
+        {
+            "course_name": "Bachelor of Science in Engineering in Aeronautical Engineering",
+            "course_code": "",
+            "duration": "4",
+            "aps": "42",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "5",
+                    "percentage": "60"
+                }
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or First Additional Language: 5, Mathematics: 5, Physical Sciences: 5 Generally, applicants who achieve Level 6 in English, Mathematics and Physical Sciences stand a greater chance of being accepted. Those meeting the minimum requirements may be wait-listed."
+        }
+    ],
+    "Faculty of Commerce, Law and Management": [
+        {
+            "course_name": "Bachelor of Economic Science (BEconSci)",
+            "course_code": "",
+            "duration": "3",
+            "aps": "42",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or First Additional Language: 5, Mathematics: 7 Applicants with an APS of 39-41, as well as English Level 5 AND Mathematics Level 7, may be wait-listed, subject to place availability."
+        },
+        {
+            "course_name": "Bachelor of Accounting Science (BAccSci)",
+            "course_code": "",
+            "duration": "3",
+            "aps": "44",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or First Additional Language: 5, Mathematics: 6 Applicants with an APS of 39-43, as well as English Level 6 AND Mathematics Level 6, may be wait-listed, subject to place availability."
+        },
+        {
+            "course_name": "Two-year LLB (for graduates only)",
+            "course_code": "",
+            "duration": "2",
+            "aps": "",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or First Additional Language: 4 Subject to assessment criteria as determined by the School of Law and place availability. Wits students who have completed a BA Law or BCom Law are eligible to apply for the two-year LLB."
+        },
+        {
+            "course_name": "Bachelor of Commerce (BCom) in the field of Accounting",
+            "course_code": "",
+            "duration": "3",
+            "aps": "38",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or First Additional Language: 5, Mathematics: 5 Applicants with an APS of 35-37, as well as English Level 6 AND Mathematics Level 6, may be wait-listed, subject to place availability."
+        },
+        {
+            "course_name": "Four-year LLB",
+            "course_code": "",
+            "duration": "4",
+            "aps": "46",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "6",
+                        "percentage": "70"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "6",
+                        "percentage": "70"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                }
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or First Additional Language: 6, Mathematics: 5 OR Maths Literacy: 6 Applicants with an APS of 40-45, as well as English Level 6 AND Mathematics Level 5 OR Maths Literacy Level 6, will be wait-listed, subject to place availability. Minimum APS 46 required for direct admission."
+        },
+        {
+            "course_name": "Three-year LLB (for graduates only)",
+            "course_code": "",
+            "duration": "2",
+            "aps": "",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or First Additional Language: 4 Subject to assessment criteria as determined by the School of Law and place availability. Applicants who have completed an undergraduate degree at an institution other than Wits may be required to apply for the three-year LLB programme. Wits students who have completed an undergraduate degree without Law majors are also required to apply for the three-year LLB. Applicants must have obtained an average of at least 65% for the final year of their undergraduate degree."
+        },
+        {
+            "course_name": "Bachelor of Commerce (BCom) in the fields of: General, Politics, Philosophy and Economics, Information Systems",
+            "course_code": "",
+            "duration": "3",
+            "aps": "38",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or First Additional Language: 5, Mathematics: 5 Applicants with an APS of 35-37, as well as English Level 6 AND Mathematics Level 6, may be wait-listed, subject to place availability."
+        },
+        {
+            "course_name": "Bachelor of Commerce (BCom) in the field of Law",
+            "course_code": "",
+            "duration": "3",
+            "aps": "43",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or First Additional Language: 5, Mathematics: 5 Applicants with an APS of 35-42, as well as English Level 6 AND Mathematics Level 6, may be wait-listed subject to place availability."
+        },
+        {
+            "course_name": "Bachelor of Commerce (BCom) in the field of Financial Sciences",
+            "course_code": "",
+            "duration": "3",
+            "aps": "42",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or First Additional Language: 5, Mathematics: 7 Applicants with an APS of 39-41, as well as English Level 5 AND Mathematics Level 7, may be wait-listed, subject to place availability."
         }
     ]
 }

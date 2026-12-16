@@ -26,59 +26,74 @@ def get_level(text):
         return match.group(1), ""
     return "", ""
 
+def _parse_single_subject(part):
+    """Parse a single subject clause into a list of requirement dicts."""
+    part = part.strip()
+    if not part:
+        return []
+    if "APS" in part and "with Mathematics" not in part:
+        return []
+    if "Qualification Code" in part:
+        return []
+    if "not accepted" in part.lower() or "not applicable" in part.lower():
+        return []
+
+    results = []
+    # English: 5 (60%+)
+    if ":" in part:
+        sub_parts = part.split(':', 1)
+        subject = sub_parts[0].strip()
+        if "APS" in subject or "Qualification Code" in subject:
+            return []
+
+        lvl, pct = get_level(sub_parts[1])
+        if lvl or pct:
+            for s in subject.split('/'):
+                s_clean = s.strip()
+                if not s_clean:
+                    continue
+                req = {"subject": s_clean}
+                if lvl:
+                    req["level"] = lvl
+                if pct:
+                    req["percentage"] = pct
+                results.append(req)
+    else:
+        # Mathematics / Technical Mathematics 5 (60%+)
+        match = re.search(r'([A-Za-z\s/]+)\s+(\d)\s*\((\d+)%\+\)', part)
+        if match:
+            subj = match.group(1).strip()
+            for s in subj.split('/'):
+                s_clean = s.strip()
+                if s_clean and "APS" not in s_clean and "Qualification Code" not in s_clean:
+                    results.append({
+                        "subject": s_clean,
+                        "level": match.group(2),
+                        "percentage": match.group(3),
+                    })
+    return results
+
+
 def parse_subjects(text):
-    # Standardize commas, semicolons, and ORs
     required_subjects = []
 
-    # Split text intelligently
-    parts = re.split(r'[,;]|(?<=\)) OR |(?<=\+) OR ', text)
+    # Split into AND-separated clauses first, then OR-separated alternatives
+    and_clauses = re.split(r'[,;]', text)
 
-    for part in parts:
-        if "APS" in part and "with Mathematics" not in part: continue
-        if "Qualification Code" in part: continue
-        part = part.strip()
-        if not part: continue
+    for clause in and_clauses:
+        clause = clause.strip()
+        if not clause:
+            continue
 
-        # English: 5 (60%+)
-        if ":" in part:
-            sub_parts = part.split(':')
-            subject = sub_parts[0].strip()
-            if "APS" in subject: continue
-            if "Qualification Code" in subject: continue
-            if "not accepted" in part.lower() or "not applicable" in part.lower(): continue
+        or_parts = re.split(r'(?i)(?<=\))\s+OR\s+|\s+OR\s+', clause)
+        or_group = []
+        for part in or_parts:
+            or_group.extend(_parse_single_subject(part))
 
-            lvl, pct = get_level(sub_parts[1])
-            if lvl or pct:
-                req = {"subject": subject}
-                if lvl: req["level"] = lvl
-                if pct: req["percentage"] = pct
-                required_subjects.append(req)
-
-        # Mathematics / Technical Mathematics 5 (60%+)
-        else:
-            if "APS" in part: continue
-            if "Qualification Code" in part: continue
-            if "not accepted" in part.lower() or "not applicable" in part.lower(): continue
-            match = re.search(r'([A-Za-z\s/]+)\s+(\d)\s*\((\d+)%\+\)', part)
-            if match:
-                subj = match.group(1).strip()
-                # Split alternative inline subjects
-                subjs = subj.split('/')
-                if len(subjs) > 1:
-                    group = []
-                    for s in subjs:
-                        group.append({"subject": f"OR {s.strip()}", "level": match.group(2), "percentage": match.group(3)})
-                    if group:
-                        group[0]["subject"] = group[0]["subject"].replace("OR ", "").strip()
-                        required_subjects.extend(group)
-                else:
-                    required_subjects.append({"subject": subj, "level": match.group(2), "percentage": match.group(3)})
-            else:
-                 # English 5 (60%+)
-                 match2 = re.search(r'([A-Za-z\s]+)\s+(\d)\s*\((\d+)%\+\)', part)
-                 if match2:
-                     if "APS" not in match2.group(1) and "Qualification Code" not in match2.group(1):
-                         required_subjects.append({"subject": match2.group(1).strip(), "level": match2.group(2), "percentage": match2.group(3)})
+        if len(or_group) == 1:
+            required_subjects.append(or_group[0])
+        elif len(or_group) > 1:
+            required_subjects.append(or_group)
 
     return required_subjects
 

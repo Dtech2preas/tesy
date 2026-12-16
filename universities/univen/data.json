@@ -8,13 +8,13 @@
             "required_subjects": [
                 {
                     "subject": "English",
-                    "level": "Unspecified",
-                    "percentage": "50-59%"
+                    "level": "4",
+                    "percentage": "50"
                 },
                 {
                     "subject": "African Languages",
-                    "level": "Unspecified",
-                    "percentage": "50-59%"
+                    "level": "4",
+                    "percentage": "50"
                 }
             ]
         },
@@ -26,18 +26,18 @@
             "required_subjects": [
                 {
                     "subject": "English",
-                    "level": "Unspecified",
-                    "percentage": "50-59%"
+                    "level": "4",
+                    "percentage": "50"
                 },
                 {
                     "subject": "History",
-                    "level": "Unspecified",
-                    "percentage": "50-59%"
+                    "level": "4",
+                    "percentage": "50"
                 },
                 {
                     "subject": "Economics",
-                    "level": "Unspecified",
-                    "percentage": "50-59%"
+                    "level": "4",
+                    "percentage": "50"
                 }
             ]
         },
@@ -70,18 +70,18 @@
             "required_subjects": [
                 {
                     "subject": "History",
-                    "level": "Unspecified",
-                    "percentage": "50-59%"
+                    "level": "4",
+                    "percentage": "50"
                 },
                 {
                     "subject": "Economics",
-                    "level": "Unspecified",
-                    "percentage": "50-59%"
+                    "level": "4",
+                    "percentage": "50"
                 },
                 {
                     "subject": "English",
-                    "level": "Unspecified",
-                    "percentage": "50-59%"
+                    "level": "4",
+                    "percentage": "50"
                 }
             ]
         },
@@ -106,9 +106,7 @@
             "aps": "30",
             "required_subjects": [
                 {
-                    "subject": "English",
-                    "level": "Unspecified",
-                    "percentage": "Unspecified"
+                    "subject": "English"
                 }
             ]
         },
@@ -127,63 +125,63 @@
             "required_subjects": [
                 {
                     "subject": "Mathematics",
-                    "level": "Unspecified",
-                    "percentage": "50%"
+                    "level": "4",
+                    "percentage": "50"
                 },
                 {
                     "subject": "English",
-                    "level": "Unspecified",
-                    "percentage": "50%"
+                    "level": "4",
+                    "percentage": "50"
                 },
                 {
                     "subject": "Physical Sciences",
-                    "level": "Unspecified",
-                    "percentage": "50%"
+                    "level": "4",
+                    "percentage": "50"
                 },
                 {
                     "subject": "Life Sciences",
-                    "level": "Unspecified",
-                    "percentage": "50%"
+                    "level": "4",
+                    "percentage": "50"
                 },
                 {
                     "subject": "Accounting",
-                    "level": "Unspecified",
-                    "percentage": "50%"
+                    "level": "4",
+                    "percentage": "50"
                 },
                 {
                     "subject": "Business Studies",
-                    "level": "Unspecified",
-                    "percentage": "50%"
+                    "level": "4",
+                    "percentage": "50"
                 },
                 {
                     "subject": "Economics",
-                    "level": "Unspecified",
-                    "percentage": "50%"
+                    "level": "4",
+                    "percentage": "50"
                 },
                 {
                     "subject": "History",
-                    "level": "Unspecified",
-                    "percentage": "50%"
+                    "level": "4",
+                    "percentage": "50"
                 },
                 {
                     "subject": "Geography",
-                    "level": "Unspecified",
-                    "percentage": "50%"
+                    "level": "4",
+                    "percentage": "50"
                 },
                 {
                     "subject": "Sepedi",
-                    "level": "Unspecified",
-                    "percentage": "50%"
+                    "level": "4",
+                    "percentage": "50"
                 },
                 {
                     "subject": "Tshivenda",
-                    "level": "Unspecified",
-                    "percentage": "50%"
+                    "level": "4",
+                    "percentage": "50"
                 },
                 {
                     "subject": "Xitsonga",
-                    "level": "Unspecified",
-                    "percentage": "50%"
+                    "level": "4",
+                    "percentage": "50"
                 }
             ]
         },
@@ -211,28 +209,28 @@
             "required_subjects": [
                 {
                     "subject": "Life Sciences",
-                    "level": "Unspecified",
-                    "percentage": "50-59%"
+                    "level": "4",
+                    "percentage": "50"
                 },
                 {
                     "subject": "English",
-                    "level": "Unspecified",
-                    "percentage": "50-59%"
+                    "level": "4",
+                    "percentage": "50"
                 },
                 {
                     "subject": "Mathematics",
-                    "level": "Unspecified",
-                    "percentage": "50-59%"
+                    "level": "4",
+                    "percentage": "50"
                 },
                 {
                     "subject": "Physical Sciences",
-                    "level": "Unspecified",
-                    "percentage": "50-59%"
+                    "level": "4",
+                    "percentage": "50"
                 },
                 {
                     "subject": "Agricultural Sciences",
-                    "level": "Unspecified",
-                    "percentage": "50-59%"
+                    "level": "4",
+                    "percentage": "50"
                 }
             ]
         },
@@ -251,8 +249,8 @@
             "required_subjects": [
                 {
                     "subject": "English",
-                    "level": "Unspecified",
-                    "percentage": "50-59%"
+                    "level": "4",
+                    "percentage": "50"
                 }
             ]
         },
@@ -264,13 +262,13 @@
             "required_subjects": [
                 {
                     "subject": "English",
-                    "level": "Unspecified",
-                    "percentage": "50-59%"
+                    "level": "4",
+                    "percentage": "50"
                 },
                 {
                     "subject": "Life Sciences",
-                    "level": "Unspecified",
-                    "percentage": "50-59%"
+                    "level": "4",
+                    "percentage": "50"
                 }
             ]
         },
@@ -283,22 +281,22 @@
                 {
                     "subject": "Life Sciences",
                     "level": "4",
-                    "percentage": "59%"
+                    "percentage": "59"
                 },
                 {
                     "subject": "English",
                     "level": "4",
-                    "percentage": "59%"
+                    "percentage": "59"
                 },
                 {
                     "subject": "Physical Sciences",
                     "level": "4",
-                    "percentage": "59%"
+                    "percentage": "59"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "4",
-                    "percentage": "49%"
+                    "percentage": "49"
                 }
             ]
         }
@@ -312,8 +310,8 @@
             "required_subjects": [
                 {
                     "subject": "English",
-                    "level": "Unspecified",
-                    "percentage": "50-59%"
+                    "level": "4",
+                    "percentage": "50"
                 }
             ]
         },
@@ -339,43 +337,43 @@
             "required_subjects": [
                 {
                     "subject": "English",
-                    "level": "Unspecified",
-                    "percentage": "50-59%"
+                    "level": "4",
+                    "percentage": "50"
                 },
                 {
                     "subject": "Mathematics",
-                    "level": "Unspecified",
-                    "percentage": "50-59%"
+                    "level": "4",
+                    "percentage": "50"
                 },
                 {
                     "subject": "Mathematical Literacy",
-                    "level": "Unspecified",
-                    "percentage": "75%"
+                    "level": "6",
+                    "percentage": "75"
                 },
                 {
                     "subject": "Accounting",
-                    "level": "Unspecified",
-                    "percentage": "50-59%"
+                    "level": "4",
+                    "percentage": "50"
                 },
                 {
                     "subject": "Business Studies",
-                    "level": "Unspecified",
-                    "percentage": "50-59%"
+                    "level": "4",
+                    "percentage": "50"
                 },
                 {
                     "subject": "Economics",
-                    "level": "Unspecified",
-                    "percentage": "50-59%"
+                    "level": "4",
+                    "percentage": "50"
                 },
                 {
                     "subject": "Information Technology",
-                    "level": "Unspecified",
-                    "percentage": "50-59%"
+                    "level": "4",
+                    "percentage": "50"
                 },
                 {
                     "subject": "Computer Studies",
-                    "level": "Unspecified",
-                    "percentage": "50-59%"
+                    "level": "4",
+                    "percentage": "50"
                 }
             ]
         },
@@ -387,33 +385,33 @@
             "required_subjects": [
                 {
                     "subject": "English",
-                    "level": "Unspecified",
-                    "percentage": "50-59%"
+                    "level": "4",
+                    "percentage": "50"
                 },
                 {
                     "subject": "Business Studies",
-                    "level": "Unspecified",
-                    "percentage": "49%"
+                    "level": "3",
+                    "percentage": "49"
                 },
                 {
                     "subject": "Accounting",
-                    "level": "Unspecified",
-                    "percentage": "50-59%"
+                    "level": "4",
+                    "percentage": "50"
                 },
                 {
                     "subject": "Economics",
-                    "level": "Unspecified",
-                    "percentage": "50-59%"
+                    "level": "4",
+                    "percentage": "50"
                 },
                 {
                     "subject": "Information Technology",
-                    "level": "Unspecified",
-                    "percentage": "50-59%"
+                    "level": "4",
+                    "percentage": "50"
                 },
                 {
                     "subject": "Mathematics",
-                    "level": "Unspecified",
-                    "percentage": "50-59%"
+                    "level": "4",
+                    "percentage": "50"
                 }
             ]
         },
@@ -425,18 +423,18 @@
             "required_subjects": [
                 {
                     "subject": "English",
-                    "level": "Unspecified",
-                    "percentage": "50-59%"
+                    "level": "4",
+                    "percentage": "50"
                 },
                 {
                     "subject": "Accounting",
-                    "level": "Unspecified",
-                    "percentage": "50-59%"
+                    "level": "4",
+                    "percentage": "50"
                 },
                 {
                     "subject": "Mathematics",
-                    "level": "Unspecified",
-                    "percentage": "50-59%"
+                    "level": "4",
+                    "percentage": "50"
                 }
             ]
         },
@@ -448,33 +446,33 @@
             "required_subjects": [
                 {
                     "subject": "English",
-                    "level": "Unspecified",
-                    "percentage": "50-59%"
+                    "level": "4",
+                    "percentage": "50"
                 },
                 {
                     "subject": "Economics",
-                    "level": "Unspecified",
-                    "percentage": "50-59%"
+                    "level": "4",
+                    "percentage": "50"
                 },
                 {
                     "subject": "Mathematics",
-                    "level": "Unspecified",
-                    "percentage": "50-59%"
+                    "level": "4",
+                    "percentage": "50"
                 },
                 {
                     "subject": "Accounting",
-                    "level": "Unspecified",
-                    "percentage": "50-59%"
+                    "level": "4",
+                    "percentage": "50"
                 },
                 {
                     "subject": "Business Studies",
-                    "level": "Unspecified",
-                    "percentage": "50-59%"
+                    "level": "4",
+                    "percentage": "50"
                 },
                 {
                     "subject": "Information Technology",
-                    "level": "Unspecified",
-                    "percentage": "50-59%"
+                    "level": "4",
+                    "percentage": "50"
                 }
             ]
         },
@@ -486,33 +484,33 @@
             "required_subjects": [
                 {
                     "subject": "English",
-                    "level": "Unspecified",
-                    "percentage": "50-59%"
+                    "level": "4",
+                    "percentage": "50"
                 },
                 {
                     "subject": "Accounting",
-                    "level": "Unspecified",
-                    "percentage": "50-59%"
+                    "level": "4",
+                    "percentage": "50"
                 },
                 {
                     "subject": "Business Studies",
-                    "level": "Unspecified",
-                    "percentage": "50-59%"
+                    "level": "4",
+                    "percentage": "50"
                 },
                 {
                     "subject": "Economics",
-                    "level": "Unspecified",
-                    "percentage": "50-59%"
+                    "level": "4",
+                    "percentage": "50"
                 },
                 {
                     "subject": "Information Technology",
-                    "level": "Unspecified",
-                    "percentage": "50-59%"
+                    "level": "4",
+                    "percentage": "50"
                 },
                 {
                     "subject": "Mathematics",
-                    "level": "Unspecified",
-                    "percentage": "50-59%"
+                    "level": "4",
+                    "percentage": "50"
                 }
             ]
         },
@@ -524,33 +522,33 @@
             "required_subjects": [
                 {
                     "subject": "English",
-                    "level": "Unspecified",
-                    "percentage": "50-59%"
+                    "level": "4",
+                    "percentage": "50"
                 },
                 {
                     "subject": "Accounting",
-                    "level": "Unspecified",
-                    "percentage": "50-59%"
+                    "level": "4",
+                    "percentage": "50"
                 },
                 {
                     "subject": "Business Studies",
-                    "level": "Unspecified",
-                    "percentage": "50-59%"
+                    "level": "4",
+                    "percentage": "50"
                 },
                 {
                     "subject": "Economics",
-                    "level": "Unspecified",
-                    "percentage": "50-59%"
+                    "level": "4",
+                    "percentage": "50"
                 },
                 {
                     "subject": "Information Technology",
-                    "level": "Unspecified",
-                    "percentage": "50-59%"
+                    "level": "4",
+                    "percentage": "50"
                 },
                 {
                     "subject": "Mathematics",
-                    "level": "Unspecified",
-                    "percentage": "50-59%"
+                    "level": "4",
+                    "percentage": "50"
                 }
             ]
         },
@@ -562,43 +560,43 @@
             "required_subjects": [
                 {
                     "subject": "English",
-                    "level": "Unspecified",
-                    "percentage": "50-59%"
+                    "level": "4",
+                    "percentage": "50"
                 },
                 {
                     "subject": "Mathematics",
-                    "level": "Unspecified",
-                    "percentage": "50-59%"
+                    "level": "4",
+                    "percentage": "50"
                 },
                 {
                     "subject": "Mathematical Literacy",
-                    "level": "Unspecified",
-                    "percentage": "50-59%"
+                    "level": "4",
+                    "percentage": "50"
                 },
                 {
                     "subject": "Accounting",
-                    "level": "Unspecified",
-                    "percentage": "50-59%"
+                    "level": "4",
+                    "percentage": "50"
                 },
                 {
                     "subject": "Business Studies",
-                    "level": "Unspecified",
-                    "percentage": "50-59%"
+                    "level": "4",
+                    "percentage": "50"
                 },
                 {
                     "subject": "Economics",
-                    "level": "Unspecified",
-                    "percentage": "50-59%"
+                    "level": "4",
+                    "percentage": "50"
                 },
                 {
                     "subject": "Information Technology",
-                    "level": "Unspecified",
-                    "percentage": "50-59%"
+                    "level": "4",
+                    "percentage": "50"
                 },
                 {
                     "subject": "Geography",
-                    "level": "Unspecified",
-                    "percentage": "50-59%"
+                    "level": "4",
+                    "percentage": "50"
                 }
             ]
         },
@@ -648,22 +646,22 @@
                 {
                     "subject": "English",
                     "level": "4",
-                    "percentage": "50-59%"
+                    "percentage": "50"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "4",
-                    "percentage": "50-59%"
+                    "percentage": "50"
                 },
                 {
                     "subject": "Physical Sciences",
                     "level": "4",
-                    "percentage": "50-59%"
+                    "percentage": "50"
                 },
                 {
                     "subject": "Life Sciences",
                     "level": "4",
-                    "percentage": "50-59%"
+                    "percentage": "50"
                 }
             ]
         },
@@ -676,22 +674,22 @@
                 {
                     "subject": "English",
                     "level": "4",
-                    "percentage": "50-59%"
+                    "percentage": "50"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "4",
-                    "percentage": "50-59%"
+                    "percentage": "50"
                 },
                 {
                     "subject": "Physical Sciences",
                     "level": "4",
-                    "percentage": "50-59%"
+                    "percentage": "50"
                 },
                 {
                     "subject": "Life Sciences",
                     "level": "4",
-                    "percentage": "50-59%"
+                    "percentage": "50"
                 }
             ]
         },
@@ -704,22 +702,22 @@
                 {
                     "subject": "English",
                     "level": "4",
-                    "percentage": "50-59%"
+                    "percentage": "50"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "4",
-                    "percentage": "50-59%"
+                    "percentage": "50"
                 },
                 {
                     "subject": "Physical Sciences",
                     "level": "4",
-                    "percentage": "50-59%"
+                    "percentage": "50"
                 },
                 {
                     "subject": "Life Sciences",
                     "level": "4",
-                    "percentage": "50-59%"
+                    "percentage": "50"
                 }
             ]
         },
@@ -732,22 +730,22 @@
                 {
                     "subject": "English",
                     "level": "4",
-                    "percentage": "50-59%"
+                    "percentage": "50"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "4",
-                    "percentage": "50-59%"
+                    "percentage": "50"
                 },
                 {
                     "subject": "Physical Sciences",
                     "level": "4",
-                    "percentage": "50-59%"
+                    "percentage": "50"
                 },
                 {
                     "subject": "Life Sciences",
                     "level": "4",
-                    "percentage": "50-59%"
+                    "percentage": "50"
                 }
             ]
         },
@@ -760,22 +758,22 @@
                 {
                     "subject": "English",
                     "level": "4",
-                    "percentage": "50-59%"
+                    "percentage": "50"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "4",
-                    "percentage": "50-59%"
+                    "percentage": "50"
                 },
                 {
                     "subject": "Physical Sciences",
                     "level": "4",
-                    "percentage": "50-59%"
+                    "percentage": "50"
                 },
                 {
                     "subject": "Life Sciences",
                     "level": "4",
-                    "percentage": "50-59%"
+                    "percentage": "50"
                 }
             ]
         },
@@ -788,22 +786,22 @@
                 {
                     "subject": "English",
                     "level": "4",
-                    "percentage": "50-59%"
+                    "percentage": "50"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "4",
-                    "percentage": "50-59%"
+                    "percentage": "50"
                 },
                 {
                     "subject": "Physical Sciences",
                     "level": "4",
-                    "percentage": "50-59%"
+                    "percentage": "50"
                 },
                 {
                     "subject": "Life Sciences",
                     "level": "4",
-                    "percentage": "50-59%"
+                    "percentage": "50"
                 }
             ]
         },
@@ -928,27 +926,27 @@
                 {
                     "subject": "Mathematics",
                     "level": "5",
-                    "percentage": "65%"
+                    "percentage": "65"
                 },
                 {
                     "subject": "Physical Sciences",
                     "level": "5",
-                    "percentage": "65%"
+                    "percentage": "65"
                 },
                 {
                     "subject": "Life Sciences",
                     "level": "5",
-                    "percentage": "65%"
+                    "percentage": "65"
                 },
                 {
                     "subject": "Agricultural Sciences",
                     "level": "5",
-                    "percentage": "65%"
+                    "percentage": "65"
                 },
                 {
                     "subject": "English",
                     "level": "5",
-                    "percentage": "50-59%"
+                    "percentage": "50"
                 }
             ]
         },

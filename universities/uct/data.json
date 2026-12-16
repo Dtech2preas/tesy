@@ -13,12 +13,12 @@
                     "required_subjects": [
                         {
                             "subject": "Mathematics",
-                            "level": "",
+                            "level": "4",
                             "percentage": "50"
                         },
                         {
                             "subject": "English",
-                            "level": "",
+                            "level": "4",
                             "percentage": "50"
                         }
                     ],
@@ -31,12 +31,12 @@
                     "required_subjects": [
                         {
                             "subject": "Mathematics",
-                            "level": "",
+                            "level": "4",
                             "percentage": "50"
                         },
                         {
                             "subject": "English",
-                            "level": "",
+                            "level": "4",
                             "percentage": "50"
                         }
                     ],
@@ -49,12 +49,12 @@
                     "required_subjects": [
                         {
                             "subject": "Mathematics",
-                            "level": "",
+                            "level": "4",
                             "percentage": "50"
                         },
                         {
                             "subject": "English",
-                            "level": "",
+                            "level": "4",
                             "percentage": "50"
                         }
                     ],
@@ -65,12 +65,12 @@
             "required_subjects": [
                 {
                     "subject": "Mathematics",
-                    "level": "",
+                    "level": "4",
                     "percentage": "50"
                 },
                 {
                     "subject": "English",
-                    "level": "",
+                    "level": "4",
                     "percentage": "50"
                 }
             ],
@@ -90,12 +90,12 @@
                     "required_subjects": [
                         {
                             "subject": "Mathematics",
-                            "level": "",
+                            "level": "7",
                             "percentage": "80"
                         },
                         {
                             "subject": "Physical Sciences",
-                            "level": "",
+                            "level": "6",
                             "percentage": "75"
                         }
                     ],
@@ -108,12 +108,12 @@
                     "required_subjects": [
                         {
                             "subject": "Mathematics",
-                            "level": "",
+                            "level": "7",
                             "percentage": "80"
                         },
                         {
                             "subject": "Physical Sciences",
-                            "level": "",
+                            "level": "6",
                             "percentage": "75"
                         }
                     ],
@@ -126,12 +126,12 @@
                     "required_subjects": [
                         {
                             "subject": "Mathematics",
-                            "level": "",
+                            "level": "7",
                             "percentage": "80"
                         },
                         {
                             "subject": "Physical Sciences",
-                            "level": "",
+                            "level": "6",
                             "percentage": "75"
                         }
                     ],
@@ -142,12 +142,12 @@
             "required_subjects": [
                 {
                     "subject": "Mathematics",
-                    "level": "",
+                    "level": "7",
                     "percentage": "80"
                 },
                 {
                     "subject": "Physical Sciences",
-                    "level": "",
+                    "level": "6",
                     "percentage": "75"
                 }
             ],
@@ -167,12 +167,12 @@
                     "required_subjects": [
                         {
                             "subject": "Mathematics",
-                            "level": "",
+                            "level": "6",
                             "percentage": "75"
                         },
                         {
                             "subject": "Physical Sciences",
-                            "level": "",
+                            "level": "6",
                             "percentage": "70"
                         }
                     ],
@@ -185,12 +185,12 @@
                     "required_subjects": [
                         {
                             "subject": "Mathematics",
-                            "level": "",
+                            "level": "5",
                             "percentage": "65"
                         },
                         {
                             "subject": "Physical Sciences",
-                            "level": "",
+                            "level": "5",
                             "percentage": "60"
                         }
                     ],
@@ -203,12 +203,12 @@
                     "required_subjects": [
                         {
                             "subject": "Mathematics",
-                            "level": "",
+                            "level": "5",
                             "percentage": "65"
                         },
                         {
                             "subject": "Physical Sciences",
-                            "level": "",
+                            "level": "5",
                             "percentage": "60"
                         }
                     ],
@@ -219,12 +219,12 @@
             "required_subjects": [
                 {
                     "subject": "Mathematics",
-                    "level": "",
+                    "level": "6",
                     "percentage": "75"
                 },
                 {
                     "subject": "Physical Sciences",
-                    "level": "",
+                    "level": "6",
                     "percentage": "70"
                 }
             ],
@@ -244,12 +244,12 @@
                     "required_subjects": [
                         {
                             "subject": "Mathematics",
-                            "level": "",
+                            "level": "7",
                             "percentage": "80"
                         },
                         {
                             "subject": "Physical Sciences",
-                            "level": "",
+                            "level": "6",
                             "percentage": "75"
                         }
                     ],
@@ -262,12 +262,12 @@
                     "required_subjects": [
                         {
                             "subject": "Mathematics",
-                            "level": "",
+                            "level": "7",
                             "percentage": "80"
                         },
                         {
                             "subject": "Physical Sciences",
-                            "level": "",
+                            "level": "6",
                             "percentage": "70"
                         }
                     ],
@@ -280,12 +280,12 @@
                     "required_subjects": [
                         {
                             "subject": "Mathematics",
-                            "level": "",
+                            "level": "7",
                             "percentage": "80"
                         },
                         {
                             "subject": "Physical Sciences",
-                            "level": "",
+                            "level": "6",
                             "percentage": "70"
                         }
                     ],
@@ -296,12 +296,12 @@
             "required_subjects": [
                 {
                     "subject": "Mathematics",
-                    "level": "",
+                    "level": "7",
                     "percentage": "80"
                 },
                 {
                     "subject": "Physical Sciences",
-                    "level": "",
+                    "level": "6",
                     "percentage": "75"
                 }
             ],
@@ -321,12 +321,12 @@
                     "required_subjects": [
                         {
                             "subject": "Mathematics",
-                            "level": "",
+                            "level": "7",
                             "percentage": "80"
                         },
                         {
                             "subject": "Physical Sciences",
-                            "level": "",
+                            "level": "6",
                             "percentage": "70"
                         }
                     ],
@@ -339,12 +339,12 @@
                     "required_subjects": [
                         {
                             "subject": "Mathematics",
-                            "level": "",
+                            "level": "7",
                             "percentage": "80"
                         },
                         {
                             "subject": "Physical Sciences",
-                            "level": "",
+                            "level": "6",
                             "percentage": "70"
                         }
                     ],
@@ -357,12 +357,12 @@
                     "required_subjects": [
                         {
                             "subject": "Mathematics",
-                            "level": "",
+                            "level": "7",
                             "percentage": "80"
                         },
                         {
                             "subject": "Physical Sciences",
-                            "level": "",
+                            "level": "6",
                             "percentage": "70"
                         }
                     ],
@@ -373,12 +373,12 @@
             "required_subjects": [
                 {
                     "subject": "Mathematics",
-                    "level": "",
+                    "level": "7",
                     "percentage": "80"
                 },
                 {
                     "subject": "Physical Sciences",
-                    "level": "",
+                    "level": "6",
                     "percentage": "70"
                 }
             ],
@@ -398,12 +398,12 @@
                     "required_subjects": [
                         {
                             "subject": "Mathematics",
-                            "level": "",
+                            "level": "7",
                             "percentage": "80"
                         },
                         {
                             "subject": "Physical Sciences",
-                            "level": "",
+                            "level": "6",
                             "percentage": "75"
                         }
                     ],
@@ -416,12 +416,12 @@
                     "required_subjects": [
                         {
                             "subject": "Mathematics",
-                            "level": "",
+                            "level": "7",
                             "percentage": "80"
                         },
                         {
                             "subject": "Physical Sciences",
-                            "level": "",
+                            "level": "6",
                             "percentage": "75"
                         }
                     ],
@@ -434,12 +434,12 @@
                     "required_subjects": [
                         {
                             "subject": "Mathematics",
-                            "level": "",
+                            "level": "7",
                             "percentage": "80"
                         },
                         {
                             "subject": "Physical Sciences",
-                            "level": "",
+                            "level": "6",
                             "percentage": "75"
                         }
                     ],
@@ -450,12 +450,12 @@
             "required_subjects": [
                 {
                     "subject": "Mathematics",
-                    "level": "",
+                    "level": "7",
                     "percentage": "80"
                 },
                 {
                     "subject": "Physical Sciences",
-                    "level": "",
+                    "level": "6",
                     "percentage": "75"
                 }
             ],
@@ -475,7 +475,7 @@
                     "required_subjects": [
                         {
                             "subject": "Mathematics",
-                            "level": "",
+                            "level": "5",
                             "percentage": "65"
                         }
                     ],
@@ -488,7 +488,7 @@
                     "required_subjects": [
                         {
                             "subject": "Mathematics",
-                            "level": "",
+                            "level": "5",
                             "percentage": "65"
                         }
                     ],
@@ -501,7 +501,7 @@
                     "required_subjects": [
                         {
                             "subject": "Mathematics",
-                            "level": "",
+                            "level": "5",
                             "percentage": "65"
                         }
                     ],
@@ -512,7 +512,7 @@
             "required_subjects": [
                 {
                     "subject": "Mathematics",
-                    "level": "",
+                    "level": "5",
                     "percentage": "65"
                 }
             ],
@@ -532,12 +532,12 @@
                     "required_subjects": [
                         {
                             "subject": "Mathematics",
-                            "level": "",
+                            "level": "5",
                             "percentage": "65"
                         },
                         {
                             "subject": "Physical Sciences",
-                            "level": "",
+                            "level": "5",
                             "percentage": "60"
                         }
                     ],
@@ -550,12 +550,12 @@
                     "required_subjects": [
                         {
                             "subject": "Mathematics",
-                            "level": "",
+                            "level": "5",
                             "percentage": "65"
                         },
                         {
                             "subject": "Physical Sciences",
-                            "level": "",
+                            "level": "4",
                             "percentage": "55"
                         }
                     ],
@@ -568,12 +568,12 @@
                     "required_subjects": [
                         {
                             "subject": "Mathematics",
-                            "level": "",
+                            "level": "5",
                             "percentage": "65"
                         },
                         {
                             "subject": "Physical Sciences",
-                            "level": "",
+                            "level": "4",
                             "percentage": "55"
                         }
                     ],
@@ -584,12 +584,12 @@
             "required_subjects": [
                 {
                     "subject": "Mathematics",
-                    "level": "",
+                    "level": "5",
                     "percentage": "65"
                 },
                 {
                     "subject": "Physical Sciences",
-                    "level": "",
+                    "level": "5",
                     "percentage": "60"
                 }
             ],
@@ -630,17 +630,17 @@
                     "required_subjects": [
                         {
                             "subject": "Mathematics",
-                            "level": "",
+                            "level": "7",
                             "percentage": "80"
                         },
                         {
                             "subject": "English HL",
-                            "level": "",
+                            "level": "5",
                             "percentage": "60"
                         },
                         {
                             "subject": "English FAL",
-                            "level": "",
+                            "level": "7",
                             "percentage": "80"
                         }
                     ],
@@ -653,17 +653,17 @@
                     "required_subjects": [
                         {
                             "subject": "Mathematics",
-                            "level": "",
+                            "level": "7",
                             "percentage": "80"
                         },
                         {
                             "subject": "English HL",
-                            "level": "",
+                            "level": "5",
                             "percentage": "60"
                         },
                         {
                             "subject": "English FAL",
-                            "level": "",
+                            "level": "7",
                             "percentage": "80"
                         }
                     ],
@@ -674,17 +674,17 @@
             "required_subjects": [
                 {
                     "subject": "Mathematics",
-                    "level": "",
+                    "level": "7",
                     "percentage": "80"
                 },
                 {
                     "subject": "English HL",
-                    "level": "",
+                    "level": "5",
                     "percentage": "60"
                 },
                 {
                     "subject": "English FAL",
-                    "level": "",
+                    "level": "7",
                     "percentage": "80"
                 }
             ],
@@ -704,17 +704,17 @@
                     "required_subjects": [
                         {
                             "subject": "Mathematics",
-                            "level": "",
+                            "level": "6",
                             "percentage": "70"
                         },
                         {
                             "subject": "English HL",
-                            "level": "",
+                            "level": "4",
                             "percentage": "50"
                         },
                         {
                             "subject": "English FAL",
-                            "level": "",
+                            "level": "5",
                             "percentage": "60"
                         }
                     ],
@@ -727,17 +727,17 @@
                     "required_subjects": [
                         {
                             "subject": "Mathematics",
-                            "level": "",
+                            "level": "6",
                             "percentage": "70"
                         },
                         {
                             "subject": "English HL",
-                            "level": "",
+                            "level": "4",
                             "percentage": "50"
                         },
                         {
                             "subject": "English FAL",
-                            "level": "",
+                            "level": "5",
                             "percentage": "60"
                         }
                     ],
@@ -748,17 +748,17 @@
             "required_subjects": [
                 {
                     "subject": "Mathematics",
-                    "level": "",
+                    "level": "6",
                     "percentage": "70"
                 },
                 {
                     "subject": "English HL",
-                    "level": "",
+                    "level": "4",
                     "percentage": "50"
                 },
                 {
                     "subject": "English FAL",
-                    "level": "",
+                    "level": "5",
                     "percentage": "60"
                 }
             ],
@@ -778,17 +778,17 @@
                     "required_subjects": [
                         {
                             "subject": "Mathematics",
-                            "level": "",
+                            "level": "5",
                             "percentage": "60"
                         },
                         {
                             "subject": "English HL",
-                            "level": "",
+                            "level": "4",
                             "percentage": "50"
                         },
                         {
                             "subject": "English FAL",
-                            "level": "",
+                            "level": "5",
                             "percentage": "60"
                         }
                     ],
@@ -801,17 +801,17 @@
                     "required_subjects": [
                         {
                             "subject": "Mathematics",
-                            "level": "",
+                            "level": "5",
                             "percentage": "60"
                         },
                         {
                             "subject": "English HL",
-                            "level": "",
+                            "level": "4",
                             "percentage": "50"
                         },
                         {
                             "subject": "English FAL",
-                            "level": "",
+                            "level": "5",
                             "percentage": "60"
                         }
                     ],
@@ -822,17 +822,17 @@
             "required_subjects": [
                 {
                     "subject": "Mathematics",
-                    "level": "",
+                    "level": "5",
                     "percentage": "60"
                 },
                 {
                     "subject": "English HL",
-                    "level": "",
+                    "level": "4",
                     "percentage": "50"
                 },
                 {
                     "subject": "English FAL",
-                    "level": "",
+                    "level": "5",
                     "percentage": "60"
                 }
             ],
@@ -854,22 +854,22 @@
                     "required_subjects": [
                         {
                             "subject": "Mathematics",
-                            "level": "",
+                            "level": "5",
                             "percentage": "60"
                         },
                         {
                             "subject": "Physical Sciences",
-                            "level": "",
+                            "level": "5",
                             "percentage": "65"
                         },
                         {
                             "subject": "Life Sciences",
-                            "level": "",
+                            "level": "5",
                             "percentage": "65"
                         },
                         {
                             "subject": "Physical Sciences or Life Sciences",
-                            "level": "",
+                            "level": "5",
                             "percentage": "65"
                         }
                     ],
@@ -882,22 +882,22 @@
                     "required_subjects": [
                         {
                             "subject": "Mathematics",
-                            "level": "",
+                            "level": "5",
                             "percentage": "60"
                         },
                         {
                             "subject": "Physical Sciences",
-                            "level": "",
+                            "level": "5",
                             "percentage": "65"
                         },
                         {
                             "subject": "Life Sciences",
-                            "level": "",
+                            "level": "5",
                             "percentage": "65"
                         },
                         {
                             "subject": "Physical Sciences or Life Sciences",
-                            "level": "",
+                            "level": "5",
                             "percentage": "65"
                         }
                     ],
@@ -910,22 +910,22 @@
                     "required_subjects": [
                         {
                             "subject": "Mathematics",
-                            "level": "",
+                            "level": "5",
                             "percentage": "60"
                         },
                         {
                             "subject": "Physical Sciences",
-                            "level": "",
+                            "level": "5",
                             "percentage": "65"
                         },
                         {
                             "subject": "Life Sciences",
-                            "level": "",
+                            "level": "5",
                             "percentage": "65"
                         },
                         {
                             "subject": "Physical Sciences or Life Sciences",
-                            "level": "",
+                            "level": "5",
                             "percentage": "65"
                         }
                     ],
@@ -936,22 +936,22 @@
             "required_subjects": [
                 {
                     "subject": "Mathematics",
-                    "level": "",
+                    "level": "5",
                     "percentage": "60"
                 },
                 {
                     "subject": "Physical Sciences",
-                    "level": "",
+                    "level": "5",
                     "percentage": "65"
                 },
                 {
                     "subject": "Life Sciences",
-                    "level": "",
+                    "level": "5",
                     "percentage": "65"
                 },
                 {
                     "subject": "Physical Sciences or Life Sciences",
-                    "level": "",
+                    "level": "5",
                     "percentage": "65"
                 }
             ],
@@ -959,7 +959,7 @@
             "wps": ""
         },
         {
-            "course_name": "BACHELOR OF MEDICINE AND BACHELOR OF SURGERY \u2013 MBCHB",
+            "course_name": "BACHELOR OF MEDICINE AND BACHELOR OF SURGERY – MBCHB",
             "course_code": "",
             "duration": "",
             "aps": "450",
@@ -971,17 +971,17 @@
                     "required_subjects": [
                         {
                             "subject": "Mathematics",
-                            "level": "",
+                            "level": "6",
                             "percentage": "70"
                         },
                         {
                             "subject": "Physical Sciences",
-                            "level": "",
+                            "level": "6",
                             "percentage": "70"
                         },
                         {
                             "subject": "Mathematics and Physical Sciences",
-                            "level": "",
+                            "level": "6",
                             "percentage": "70"
                         }
                     ],
@@ -994,17 +994,17 @@
                     "required_subjects": [
                         {
                             "subject": "Mathematics",
-                            "level": "",
+                            "level": "6",
                             "percentage": "70"
                         },
                         {
                             "subject": "Physical Sciences",
-                            "level": "",
+                            "level": "6",
                             "percentage": "70"
                         },
                         {
                             "subject": "Mathematics and Physical Sciences",
-                            "level": "",
+                            "level": "6",
                             "percentage": "70"
                         }
                     ],
@@ -1017,17 +1017,17 @@
                     "required_subjects": [
                         {
                             "subject": "Mathematics",
-                            "level": "",
+                            "level": "6",
                             "percentage": "70"
                         },
                         {
                             "subject": "Physical Sciences",
-                            "level": "",
+                            "level": "6",
                             "percentage": "70"
                         },
                         {
                             "subject": "Mathematics and Physical Sciences",
-                            "level": "",
+                            "level": "6",
                             "percentage": "70"
                         }
                     ],
@@ -1038,17 +1038,17 @@
             "required_subjects": [
                 {
                     "subject": "Mathematics",
-                    "level": "",
+                    "level": "6",
                     "percentage": "70"
                 },
                 {
                     "subject": "Physical Sciences",
-                    "level": "",
+                    "level": "6",
                     "percentage": "70"
                 },
                 {
                     "subject": "Mathematics and Physical Sciences",
-                    "level": "",
+                    "level": "6",
                     "percentage": "70"
                 }
             ],
@@ -1068,27 +1068,27 @@
                     "required_subjects": [
                         {
                             "subject": "Mathematics",
-                            "level": "",
+                            "level": "5",
                             "percentage": "60"
                         },
                         {
                             "subject": "Mathematical Literacy",
-                            "level": "",
+                            "level": "6",
                             "percentage": "70"
                         },
                         {
                             "subject": "Physical Sciences",
-                            "level": "",
+                            "level": "5",
                             "percentage": "65"
                         },
                         {
                             "subject": "Life Sciences",
-                            "level": "",
+                            "level": "5",
                             "percentage": "65"
                         },
                         {
                             "subject": "Physical Sciences or Life Sciences",
-                            "level": "",
+                            "level": "5",
                             "percentage": "65"
                         }
                     ],
@@ -1101,27 +1101,27 @@
                     "required_subjects": [
                         {
                             "subject": "Mathematics",
-                            "level": "",
+                            "level": "5",
                             "percentage": "60"
                         },
                         {
                             "subject": "Mathematical Literacy",
-                            "level": "",
+                            "level": "6",
                             "percentage": "70"
                         },
                         {
                             "subject": "Physical Sciences",
-                            "level": "",
+                            "level": "5",
                             "percentage": "65"
                         },
                         {
                             "subject": "Life Sciences",
-                            "level": "",
+                            "level": "5",
                             "percentage": "65"
                         },
                         {
                             "subject": "Physical Sciences or Life Sciences",
-                            "level": "",
+                            "level": "5",
                             "percentage": "65"
                         }
                     ],
@@ -1134,27 +1134,27 @@
                     "required_subjects": [
                         {
                             "subject": "Mathematics",
-                            "level": "",
+                            "level": "5",
                             "percentage": "60"
                         },
                         {
                             "subject": "Mathematical Literacy",
-                            "level": "",
+                            "level": "6",
                             "percentage": "70"
                         },
                         {
                             "subject": "Physical Sciences",
-                            "level": "",
+                            "level": "5",
                             "percentage": "65"
                         },
                         {
                             "subject": "Life Sciences",
-                            "level": "",
+                            "level": "5",
                             "percentage": "65"
                         },
                         {
                             "subject": "Physical Sciences or Life Sciences",
-                            "level": "",
+                            "level": "5",
                             "percentage": "65"
                         }
                     ],
@@ -1165,27 +1165,27 @@
             "required_subjects": [
                 {
                     "subject": "Mathematics",
-                    "level": "",
+                    "level": "5",
                     "percentage": "60"
                 },
                 {
                     "subject": "Mathematical Literacy",
-                    "level": "",
+                    "level": "6",
                     "percentage": "70"
                 },
                 {
                     "subject": "Physical Sciences",
-                    "level": "",
+                    "level": "5",
                     "percentage": "65"
                 },
                 {
                     "subject": "Life Sciences",
-                    "level": "",
+                    "level": "5",
                     "percentage": "65"
                 },
                 {
                     "subject": "Physical Sciences or Life Sciences",
-                    "level": "",
+                    "level": "5",
                     "percentage": "65"
                 }
             ],
@@ -1205,27 +1205,27 @@
                     "required_subjects": [
                         {
                             "subject": "Mathematics",
-                            "level": "",
+                            "level": "5",
                             "percentage": "60"
                         },
                         {
                             "subject": "Mathematical Literacy",
-                            "level": "",
+                            "level": "6",
                             "percentage": "70"
                         },
                         {
                             "subject": "Physical Sciences",
-                            "level": "",
+                            "level": "5",
                             "percentage": "65"
                         },
                         {
                             "subject": "Life Sciences",
-                            "level": "",
+                            "level": "5",
                             "percentage": "65"
                         },
                         {
                             "subject": "Physical Sciences or Life Sciences",
-                            "level": "",
+                            "level": "5",
                             "percentage": "65"
                         }
                     ],
@@ -1238,27 +1238,27 @@
                     "required_subjects": [
                         {
                             "subject": "Mathematics",
-                            "level": "",
+                            "level": "5",
                             "percentage": "60"
                         },
                         {
                             "subject": "Mathematical Literacy",
-                            "level": "",
+                            "level": "6",
                             "percentage": "70"
                         },
                         {
                             "subject": "Physical Sciences",
-                            "level": "",
+                            "level": "5",
                             "percentage": "65"
                         },
                         {
                             "subject": "Life Sciences",
-                            "level": "",
+                            "level": "5",
                             "percentage": "65"
                         },
                         {
                             "subject": "Physical Sciences or Life Sciences",
-                            "level": "",
+                            "level": "5",
                             "percentage": "65"
                         }
                     ],
@@ -1271,27 +1271,27 @@
                     "required_subjects": [
                         {
                             "subject": "Mathematics",
-                            "level": "",
+                            "level": "5",
                             "percentage": "60"
                         },
                         {
                             "subject": "Mathematical Literacy",
-                            "level": "",
+                            "level": "6",
                             "percentage": "70"
                         },
                         {
                             "subject": "Physical Sciences",
-                            "level": "",
+                            "level": "5",
                             "percentage": "65"
                         },
                         {
                             "subject": "Life Sciences",
-                            "level": "",
+                            "level": "5",
                             "percentage": "65"
                         },
                         {
                             "subject": "Physical Sciences or Life Sciences",
-                            "level": "",
+                            "level": "5",
                             "percentage": "65"
                         }
                     ],
@@ -1302,27 +1302,27 @@
             "required_subjects": [
                 {
                     "subject": "Mathematics",
-                    "level": "",
+                    "level": "5",
                     "percentage": "60"
                 },
                 {
                     "subject": "Mathematical Literacy",
-                    "level": "",
+                    "level": "6",
                     "percentage": "70"
                 },
                 {
                     "subject": "Physical Sciences",
-                    "level": "",
+                    "level": "5",
                     "percentage": "65"
                 },
                 {
                     "subject": "Life Sciences",
-                    "level": "",
+                    "level": "5",
                     "percentage": "65"
                 },
                 {
                     "subject": "Physical Sciences or Life Sciences",
-                    "level": "",
+                    "level": "5",
                     "percentage": "65"
                 }
             ],
@@ -1342,27 +1342,27 @@
                     "required_subjects": [
                         {
                             "subject": "Mathematics",
-                            "level": "",
+                            "level": "5",
                             "percentage": "60"
                         },
                         {
                             "subject": "Mathematical Literacy",
-                            "level": "",
+                            "level": "6",
                             "percentage": "70"
                         },
                         {
                             "subject": "Physical Sciences",
-                            "level": "",
+                            "level": "5",
                             "percentage": "65"
                         },
                         {
                             "subject": "Life Sciences",
-                            "level": "",
+                            "level": "5",
                             "percentage": "65"
                         },
                         {
                             "subject": "Physical Sciences or Life Sciences",
-                            "level": "",
+                            "level": "5",
                             "percentage": "65"
                         }
                     ],
@@ -1375,27 +1375,27 @@
                     "required_subjects": [
                         {
                             "subject": "Mathematics",
-                            "level": "",
+                            "level": "5",
                             "percentage": "60"
                         },
                         {
                             "subject": "Mathematical Literacy",
-                            "level": "",
+                            "level": "6",
                             "percentage": "70"
                         },
                         {
                             "subject": "Physical Sciences",
-                            "level": "",
+                            "level": "5",
                             "percentage": "65"
                         },
                         {
                             "subject": "Life Sciences",
-                            "level": "",
+                            "level": "5",
                             "percentage": "65"
                         },
                         {
                             "subject": "Physical Sciences or Life Sciences",
-                            "level": "",
+                            "level": "5",
                             "percentage": "65"
                         }
                     ],
@@ -1408,27 +1408,27 @@
                     "required_subjects": [
                         {
                             "subject": "Mathematics",
-                            "level": "",
+                            "level": "5",
                             "percentage": "60"
                         },
                         {
                             "subject": "Mathematical Literacy",
-                            "level": "",
+                            "level": "6",
                             "percentage": "70"
                         },
                         {
                             "subject": "Physical Sciences",
-                            "level": "",
+                            "level": "5",
                             "percentage": "65"
                         },
                         {
                             "subject": "Life Sciences",
-                            "level": "",
+                            "level": "5",
                             "percentage": "65"
                         },
                         {
                             "subject": "Physical Sciences or Life Sciences",
-                            "level": "",
+                            "level": "5",
                             "percentage": "65"
                         }
                     ],
@@ -1439,27 +1439,27 @@
             "required_subjects": [
                 {
                     "subject": "Mathematics",
-                    "level": "",
+                    "level": "5",
                     "percentage": "60"
                 },
                 {
                     "subject": "Mathematical Literacy",
-                    "level": "",
+                    "level": "6",
                     "percentage": "70"
                 },
                 {
                     "subject": "Physical Sciences",
-                    "level": "",
+                    "level": "5",
                     "percentage": "65"
                 },
                 {
                     "subject": "Life Sciences",
-                    "level": "",
+                    "level": "5",
                     "percentage": "65"
                 },
                 {
                     "subject": "Physical Sciences or Life Sciences",
-                    "level": "",
+                    "level": "5",
                     "percentage": "65"
                 }
             ],
@@ -1481,17 +1481,17 @@
                     "required_subjects": [
                         {
                             "subject": "Mathematics",
-                            "level": "",
+                            "level": "6",
                             "percentage": "70"
                         },
                         {
                             "subject": "Physical Science",
-                            "level": "",
+                            "level": "5",
                             "percentage": "60"
                         },
                         {
                             "subject": "Physical Sciences",
-                            "level": "",
+                            "level": "5",
                             "percentage": "60"
                         }
                     ],
@@ -1504,17 +1504,17 @@
                     "required_subjects": [
                         {
                             "subject": "Mathematics",
-                            "level": "",
+                            "level": "6",
                             "percentage": "70"
                         },
                         {
                             "subject": "Physical Science",
-                            "level": "",
+                            "level": "5",
                             "percentage": "60"
                         },
                         {
                             "subject": "Physical Sciences",
-                            "level": "",
+                            "level": "5",
                             "percentage": "60"
                         }
                     ],
@@ -1527,17 +1527,17 @@
                     "required_subjects": [
                         {
                             "subject": "Mathematics",
-                            "level": "",
+                            "level": "6",
                             "percentage": "70"
                         },
                         {
                             "subject": "Physical Science",
-                            "level": "",
+                            "level": "5",
                             "percentage": "60"
                         },
                         {
                             "subject": "Physical Sciences",
-                            "level": "",
+                            "level": "5",
                             "percentage": "60"
                         }
                     ],
@@ -1548,17 +1548,17 @@
             "required_subjects": [
                 {
                     "subject": "Mathematics",
-                    "level": "",
+                    "level": "6",
                     "percentage": "70"
                 },
                 {
                     "subject": "Physical Science",
-                    "level": "",
+                    "level": "5",
                     "percentage": "60"
                 },
                 {
                     "subject": "Physical Sciences",
-                    "level": "",
+                    "level": "5",
                     "percentage": "60"
                 }
             ],
@@ -1710,12 +1710,12 @@
                     "required_subjects": [
                         {
                             "subject": "NSC Mathematics",
-                            "level": "",
+                            "level": "5",
                             "percentage": "60"
                         },
                         {
                             "subject": "Mathematics",
-                            "level": "",
+                            "level": "5",
                             "percentage": "60"
                         }
                     ],
@@ -1726,12 +1726,12 @@
             "required_subjects": [
                 {
                     "subject": "NSC Mathematics",
-                    "level": "",
+                    "level": "5",
                     "percentage": "60"
                 },
                 {
                     "subject": "Mathematics",
-                    "level": "",
+                    "level": "5",
                     "percentage": "60"
                 }
             ],
@@ -1867,7 +1867,7 @@
                     "required_subjects": [
                         {
                             "subject": "NSC Music",
-                            "level": "",
+                            "level": "5",
                             "percentage": "60"
                         }
                     ],
@@ -1878,7 +1878,7 @@
             "required_subjects": [
                 {
                     "subject": "NSC Music",
-                    "level": "",
+                    "level": "5",
                     "percentage": "60"
                 }
             ],

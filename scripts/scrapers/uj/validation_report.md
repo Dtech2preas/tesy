@@ -12,7 +12,7 @@
 ## Automated Testing & 0% Investigation
 ```text
 Total Courses: 104
-Genuine 0% Results (Expected due to low marks/missing subjects): 179
+Genuine 0% Results (Expected due to low marks/missing subjects): 163
 Potential Parser Errors (0% on Distinction Student for common subjects): 0
 No potential parser issues detected!
 ```

@@ -8,7 +8,8 @@
   "main": "index.js",
   "scripts": {
     "test": "node scripts/scrapers/common/run_uni_test.mjs --all",
-    "validate": "python3 scripts/scrapers/common/schema_validator.py"
+    "validate": "python3 scripts/scrapers/common/schema_validator.py",
+    "generate:pages": "python3 scripts/generate_uni_pages.py"
   },
   "repository": {
     "type": "git",

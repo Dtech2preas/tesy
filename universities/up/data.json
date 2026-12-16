@@ -1,58 +1,31 @@
 {
-    "FACULTY OF ECONOMIC & MANAGEMENT SCIENCES": [
+    "Faculty of Economic and Management Sciences": [
         {
             "course_name": "Bachelor of Administration specialising in Public Administration and International Relations",
             "course_code": "",
             "duration": "3",
             "aps": "28",
-            "required_subjects": [
-                {
-                    "subject": "English Home Language or English First Additional Language",
-                    "level": "5",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics 3 or Mathematical Literacy",
-                    "level": "4",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language 5, Mathematics 3 or Mathematical Literacy 4 For advice on a second-choice programme, please consult a student advisor. To make an appointment, send an email to [email protected]."
         },
         {
             "course_name": "Bachelor of Commerce in Accounting Sciences",
             "course_code": "",
             "duration": "3",
             "aps": "34",
-            "required_subjects": [
-                {
-                    "subject": "English Home Language or English First Additional Language",
-                    "level": "5",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "6",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language 5, Mathematics 6 Suggested second-choice programmes: Bachelor of Commerce and Bachelor of Commerce specialising in Financial Management Sciences."
         },
         {
             "course_name": "Bachelor of Commerce specialising in Investment Management",
             "course_code": "",
             "duration": "3",
             "aps": "34",
-            "required_subjects": [
-                {
-                    "subject": "English Home Language or English First Additional Language",
-                    "level": "5",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "6",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language 5, Mathematics 6 Suggested second-choice programmes: Bachelor of Commerce, Bachelor of Commerce specialising in Financial Management Sciences and Bachelor of Commerce specialising in Economics."
         },
         {
             "course_name": "Bachelor of Commerce specialising in Financial Management Sciences",
@@ -61,34 +34,22 @@
             "aps": "32",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
-                    "level": "5",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "5",
-                    "percentage": ""
+                    "subject": "Mathematics 5 Suggested second-choice programmes",
+                    "level": "4",
+                    "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language 5, Mathematics 5 Suggested second-choice programmes: Bachelor of Commerce and Bachelor of Commerce [4-year programme]."
         },
         {
             "course_name": "Bachelor of Commerce specialising in Econometrics",
             "course_code": "",
             "duration": "3",
             "aps": "32",
-            "required_subjects": [
-                {
-                    "subject": "English Home Language or English First Additional Language",
-                    "level": "5",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "6",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language 5, Mathematics 6 Suggested second-choice programmes: Bachelor of Commerce, Bachelor of Commerce specialising in Statistics and Data Science and Bachelor of Commerce specialising in Economics."
         },
         {
             "course_name": "Bachelor of Commerce specialising in Economics",
@@ -97,34 +58,22 @@
             "aps": "32",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
-                    "level": "5",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "5",
-                    "percentage": ""
+                    "subject": "Mathematics 5 Suggested second-choice programmes",
+                    "level": "4",
+                    "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language 5, Mathematics 5 Suggested second-choice programmes: Bachelor of Commerce and Bachelor of Commerce [4-year programme]."
         },
         {
             "course_name": "Bachelor of Commerce specialising in Law",
             "course_code": "",
             "duration": "3",
             "aps": "32",
-            "required_subjects": [
-                {
-                    "subject": "English Home Language or English First Additional Language",
-                    "level": "5",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "5",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language 5, Mathematics 5 Suggested second-choice programmes: Bachelor of Arts specialising in Law and Bachelor of Laws [also referred to as LLB]."
         },
         {
             "course_name": "Bachelor of Commerce specialising in Statistics and Data Science",
@@ -133,16 +82,13 @@
             "aps": "32",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
-                    "level": "5",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "5",
-                    "percentage": ""
+                    "subject": "Mathematics 5 Suggested second-choice programmes",
+                    "level": "4",
+                    "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language 5, Mathematics 5 Suggested second-choice programmes: Bachelor of Commerce and Bachelor of Commerce [4-year programme]."
         },
         {
             "course_name": "Bachelor of Commerce specialising in Information Systems",
@@ -151,16 +97,13 @@
             "aps": "30",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
-                    "level": "5",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "5",
-                    "percentage": ""
+                    "subject": "Mathematics 5 Suggested second-choice programmes",
+                    "level": "4",
+                    "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language 5, Mathematics 5 Suggested second-choice programmes: Bachelor of Commerce and Bachelor of Commerce [4-year programme]."
         },
         {
             "course_name": "Bachelor of Commerce specialising in Agribusiness Management",
@@ -169,109 +112,61 @@
             "aps": "30",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
-                    "level": "5",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "5",
-                    "percentage": ""
+                    "subject": "Mathematics 5 Suggested second-choice programmes",
+                    "level": "4",
+                    "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language 5, Mathematics 5 Suggested second-choice programmes: Bachelor of Commerce and Bachelor of Commerce [4-year programme]."
         },
         {
             "course_name": "Bachelor of Commerce specialising in Business Management",
             "course_code": "",
             "duration": "3",
             "aps": "30",
-            "required_subjects": [
-                {
-                    "subject": "English Home Language or English First Additional Language",
-                    "level": "5",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "4",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language 5, Mathematics 4 Suggested second-choice programmes: Bachelor of Commerce, Bachelor of Commerce specialising in Supply Chain Management and Bachelor of Commerce [4-year programme]."
         },
         {
             "course_name": "Bachelor of Commerce specialising in Supply Chain Management",
             "course_code": "",
             "duration": "3",
             "aps": "30",
-            "required_subjects": [
-                {
-                    "subject": "English Home Language or English First Additional Language",
-                    "level": "5",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "4",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language 5, Mathematics 4 Suggested second-choice programmes: Bachelor of Commerce, Bachelor of Commerce specialising in Business Management and Bachelor of Commerce [4-year programme]."
         },
         {
             "course_name": "Bachelor of Commerce specialising in Marketing Management",
             "course_code": "",
             "duration": "3",
             "aps": "30",
-            "required_subjects": [
-                {
-                    "subject": "English Home Language or English First Additional Language",
-                    "level": "5",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "4",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language 5, Mathematics 4 Suggested second-choice programmes: Bachelor of Commerce, Bachelor of Commerce specialising in Business Management and Bachelor of Commerce [4-year programme]."
         },
         {
             "course_name": "Bachelor of Commerce specialising in Human Resource Management",
             "course_code": "",
             "duration": "3",
             "aps": "30",
-            "required_subjects": [
-                {
-                    "subject": "English Home Language or English First Additional Language",
-                    "level": "5",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "4",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language 5, Mathematics 4 Suggested second-choice programmes: Bachelor of Commerce, Bachelor of Commerce specialising in Business Management and Bachelor of Commerce [4-year programme]."
         },
         {
             "course_name": "Bachelor of Commerce",
             "course_code": "",
             "duration": "3",
             "aps": "30",
-            "required_subjects": [
-                {
-                    "subject": "English Home Language or English First Additional Language",
-                    "level": "5",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "4",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language 5, Mathematics 4 For advice on a second-choice programme, please consult a student advisor. To make an appointment, send an email to [email protected]."
         }
     ],
-    "FACULTY OF EDUCATION": [
+    "Faculty of Education": [
         {
             "course_name": "Bachelor of Education in Early Childhood Care and Education",
             "course_code": "",
@@ -279,11 +174,15 @@
             "aps": "28",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "4",
-                    "percentage": ""
+                    "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [
+                "General Faculty of Education admission regulations also apply, including recommendations for a police clearance certificate and declaration in terms of the Children's Act (2005)"
+            ],
+            "rawRequirements": "English Home Language or English First Additional Language: 4 Suggested second-choice programmes: Any other Bachelor of Education programme. Careers: Teachers and training officials at pre-primary or primary schools. General Faculty of Education admission regulations also apply, including recommendations for a police clearance certificate and declaration in terms of the Children's Act (2005)."
         },
         {
             "course_name": "Bachelor of Education in Foundation Phase Teaching (Grade R to Grade 3)",
@@ -292,11 +191,15 @@
             "aps": "28",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "4",
-                    "percentage": ""
+                    "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [
+                "General Faculty of Education admission regulations also apply, including recommendations for a police clearance certificate and declaration in terms of the Children's Act (2005)"
+            ],
+            "rawRequirements": "English Home Language or English First Additional Language: 4 Suggested second-choice programmes: Any other Bachelor of Education programme. Careers: Teachers and training officials at pre-primary or primary schools. Faculty-specific admission regulation: Modules of this programme, namely English, Afrikaans and an Indigenous African language that are language context specific, will continue to be offered in current language contexts due to the recognition of the need for home-language teaching in the foundation environment, as specified in the Policy on Minimum Requirements for Teacher Education Qualifications (Gazette 38487 of 19 Feb 2015). The teaching practice modules will allow both English and Afrikaans assessments, depending on the language of tuition at the schools where the work-integrated learning was performed. General Faculty of Education admission regulations also apply, including recommendations for a police clearance certificate and declaration in terms of the Children's Act (2005)."
         },
         {
             "course_name": "Bachelor of Education in Intermediate Phase Teaching (Grades 4 to 6)",
@@ -305,11 +208,15 @@
             "aps": "28",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "4",
-                    "percentage": ""
+                    "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [
+                "General Faculty of Education admission regulations also apply, including recommendations for a police clearance certificate and declaration in terms of the Children's Act (2005)"
+            ],
+            "rawRequirements": "English Home Language or English First Additional Language: 4 Suggested second-choice programmes: Any other Bachelor of Education programme. Careers: Teachers and training officials at primary schools. General Faculty of Education admission regulations also apply, including recommendations for a police clearance certificate and declaration in terms of the Children's Act (2005)."
         },
         {
             "course_name": "Bachelor of Education in Senior Phase and Further Education and Training Teaching (Grades 7 to 12)",
@@ -317,25 +224,36 @@
             "duration": "4",
             "aps": "28",
             "required_subjects": [
-                "English Home Language or English First Additional Language: 4. Additional subject requirements for elective modules in Physical Sciences or Life Sciences are Physical Sciences, passed with an achievement level of at least 5 (60%-69%), and Mathematics passed with an achievement level of at least 5 (60%-69%) in the final NSC/IEB examination."
+                {
+                    "subject": "English First Additional Language",
+                    "level": "4",
+                    "percentage": "50"
+                }
             ],
-            "rawRequirements": "English Home Language or English First Additional Language: 4. Additional subject requirements for elective modules in Physical Sciences or Life Sciences are Physical Sciences, passed with an achievement level of at least 5 (60%-69%), and Mathematics passed with an achievement level of at least 5 (60%-69%) in the final NSC/IEB examination."
+            "nonAcademicRequirements": [
+                "General Faculty of Education admission regulations also apply, including recommendations for a police clearance certificate and declaration in terms of the Children's Act (2005)"
+            ],
+            "rawRequirements": "English Home Language or English First Additional Language: 4. Additional subject requirements for elective modules in Physical Sciences or Life Sciences are Physical Sciences, passed with an achievement level of at least 5 (60%-69%), and Mathematics passed with an achievement level of at least 5 (60%-69%) in the final NSC/IEB examination. Suggested second-choice programmes: Any other Bachelor of Education programme. Careers: Teachers and training officials at primary or secondary schools. Admission to the Bachelor of Education with an HCSS: Applicants who have a Diploma Studies endorsement for the NSC (or an equivalent qualification) may be considered for admission to this programme (code 09133031), with a specialisation in Human Movement Studies and Sports Management, if they first complete the Higher Certificate in Sports Sciences (HCSS) with a cumulative weighted average of at least 70%. This excludes marks obtained for JRC 150 Sports Practical (for the contact programme) and JRC 180 Sports Practical (for the online programme). General Faculty of Education admission regulations also apply, including recommendations for a police clearance certificate and declaration in terms of the Children's Act (2005)."
         },
         {
             "course_name": "Higher Certificate in Sports Sciences",
             "course_code": "",
-            "duration": "",
+            "duration": "1",
             "aps": "20",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "4",
-                    "percentage": ""
+                    "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [
+                "Selection process: Applicants who indicate the Higher Certificate in Sports Sciences as their first or second choice will be considered"
+            ],
+            "rawRequirements": "English Home Language or English First Additional Language: 4 For advice on a second-choice programme, please consult a student advisor. To make an appointment, send an email to [email protected]. Selection process: Applicants who indicate the Higher Certificate in Sports Sciences as their first or second choice will be considered. All applicants will be considered by the Faculty of Education's Student Administration based on the academic application requirements. Applicants who meet the academic requirements will then be further considered for the different sports codes in consultation with TuksSport, according to their sports achievements. Preference will be given to applicants who have been nominated by an official sports club of the University of Pretoria. Applicants who have a Diploma Studies endorsement for the NSC (or an equivalent qualification) may be considered for admission to the Bachelor of Education in Senior Phase and Further Education and Training (FET) Teaching (programme code 09133031), with a specialisation in Human Movement Studies and Sports Management, if they first complete the Higher Certificate in Sports Sciences (HCSS) with a cumulative weighted average of at least 70%. This excludes marks obtained for JRC 150 Sports Practical (for the contact programme) and JRC 180 Sports Practical (for the online programme). Careers: Sports coaching and roles in the sports and exercise industry. General Faculty of Education admission regulations apply, including that applicants with a Diploma Studies endorsement for the NSC (or an equivalent qualification) and who meet all other admission requirements for the Higher Certificate in Sports Sciences, may be considered for admission."
         }
     ],
-    "FACULTY OF ENGINEERING, BUILT ENVIRONMENT & INFORMATION TECHNOLOGY": [
+    "Faculty of Engineering, Built Environment and Information Technology": [
         {
             "course_name": "Bachelor of Engineering in Electronic Engineering",
             "course_code": "",
@@ -343,21 +261,23 @@
             "aps": "35",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "6",
-                    "percentage": ""
+                    "percentage": "70"
                 },
                 {
                     "subject": "Physical Sciences",
                     "level": "6",
-                    "percentage": ""
+                    "percentage": "70"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: 5, Mathematics: 6, Physical Sciences: 6 Suggested second-choice programmes*: Bachelor of Science in Chemistry, Bachelor of Science in Mathematics and Bachelor of Science in Physics. Careers: Electronic engineers work across telecommunications, medical technology (MRI, X-rays, ECGs), integrated circuit design, bioengineering, military systems, transport technology (GPS, e-tags, railway signalling), security systems, banking, robotics, environmental management and more."
         },
         {
             "course_name": "Bachelor of Engineering in Industrial Engineering",
@@ -366,21 +286,23 @@
             "aps": "35",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "6",
-                    "percentage": ""
+                    "percentage": "70"
                 },
                 {
                     "subject": "Physical Sciences",
                     "level": "6",
-                    "percentage": ""
+                    "percentage": "70"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: 5, Mathematics: 6, Physical Sciences: 6 Suggested second-choice programmes*: Bachelor of Science in Chemistry, Bachelor of Science in Mathematics and Bachelor of Science in Physics. Careers: Industrial engineers design and manage production and service delivery systems. They optimise facility layout, manufacturing, inventory control, supply chain management, quality management, cost control, maintenance, information systems and human resources."
         },
         {
             "course_name": "Bachelor of Engineering in Chemical Engineering",
@@ -389,21 +311,23 @@
             "aps": "35",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "6",
-                    "percentage": ""
+                    "percentage": "70"
                 },
                 {
                     "subject": "Physical Sciences",
                     "level": "6",
-                    "percentage": ""
+                    "percentage": "70"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: 5, Mathematics: 6, Physical Sciences: 6 Suggested second-choice programmes*: Bachelor of Science in Chemistry, Bachelor of Science in Mathematics and Bachelor of Science in Physics. Careers: Chemical engineers work across petroleum, food processing, minerals, power generation, paper and pulp, water and effluent treatment, environmental engineering and air pollution control. Roles include research and development, plant design, process control, operations and management."
         },
         {
             "course_name": "Bachelor of Engineering in Mechanical Engineering",
@@ -412,21 +336,23 @@
             "aps": "35",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "6",
-                    "percentage": ""
+                    "percentage": "70"
                 },
                 {
                     "subject": "Physical Sciences",
                     "level": "6",
-                    "percentage": ""
+                    "percentage": "70"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: 5, Mathematics: 6, Physical Sciences: 6 Suggested second-choice programmes*: Bachelor of Science in Chemistry, Bachelor of Science in Mathematics and Bachelor of Science in Physics. Careers: Mechanical and aeronautical engineers work with power-generating machines including vehicles, aircraft, engines, turbines, nuclear reactors and biomedical systems. Specialisations include product design and manufacturing, marine and naval architecture, biomedical engineering, air-conditioning, aerospace systems, vehicle engineering and energy management."
         },
         {
             "course_name": "Bachelor of Engineering in Civil Engineering",
@@ -435,21 +361,25 @@
             "aps": "35",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "6",
-                    "percentage": ""
+                    "percentage": "70"
                 },
                 {
                     "subject": "Physical Sciences",
                     "level": "6",
-                    "percentage": ""
+                    "percentage": "70"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [
+                "They are involved in financial modelling, feasibility studies and the management and rehabilitation of large asset portfolios"
+            ],
+            "rawRequirements": "English Home Language or English First Additional Language: 5, Mathematics: 6, Physical Sciences: 6 Suggested second-choice programmes*: Bachelor of Science in Chemistry, Bachelor of Science in Mathematics, Bachelor of Science in Physics, Bachelor of Science in Construction Management and Bachelor of Science in Quantity Surveying. Careers: Civil engineers design, build and maintain constructions such as tower blocks and skyscrapers, dams, canals and pipelines, roads, bridges, tunnels, railways, airports, power stations, towers, waterworks and outfall installations. They are involved in financial modelling, feasibility studies and the management and rehabilitation of large asset portfolios."
         },
         {
             "course_name": "Bachelor of Engineering in Metallurgical Engineering",
@@ -458,21 +388,23 @@
             "aps": "35",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "6",
-                    "percentage": ""
+                    "percentage": "70"
                 },
                 {
                     "subject": "Physical Sciences",
                     "level": "6",
-                    "percentage": ""
+                    "percentage": "70"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: 5, Mathematics: 6, Physical Sciences: 6 Suggested second-choice programmes*: Bachelor of Science in Chemistry, Bachelor of Science in Mathematics and Bachelor of Science in Physics. Careers: Metallurgical engineers extract metals from ores and optimise metallic components and products. They work in minerals processing, extractive metallurgy, materials engineering, advanced manufacturing (including laser-assisted additive manufacturing and welding) and failure analysis."
         },
         {
             "course_name": "Bachelor of Engineering in Computer Engineering",
@@ -481,21 +413,23 @@
             "aps": "35",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "6",
-                    "percentage": ""
+                    "percentage": "70"
                 },
                 {
                     "subject": "Physical Sciences",
                     "level": "6",
-                    "percentage": ""
+                    "percentage": "70"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: 5, Mathematics: 6, Physical Sciences: 6 Suggested second-choice programmes*: Bachelor of Science in Chemistry, Bachelor of Science in Mathematics and Bachelor of Science in Physics. Careers: Computer engineers work across computer systems, software engineering, networks, embedded software, electronics, automation, data security, e-commerce, pattern recognition and artificial intelligence. They specialise in integrating hardware, software and communications to optimise system performance."
         },
         {
             "course_name": "Bachelor of Engineering in Mining Engineering",
@@ -504,21 +438,23 @@
             "aps": "35",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "6",
-                    "percentage": ""
+                    "percentage": "70"
                 },
                 {
                     "subject": "Physical Sciences",
                     "level": "6",
-                    "percentage": ""
+                    "percentage": "70"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: 5, Mathematics: 6, Physical Sciences: 6 Suggested second-choice programmes*: Bachelor of Science in Chemistry, Bachelor of Science in Mathematics and Bachelor of Science in Physics. Careers: Mining engineers work in mine management, technical operations (ventilation, rock mechanics), financial evaluation and mine design, mining contracting (tunnelling, shaft sinking), mining research, equipment design and manufacture and mining administration at national, provincial and international levels."
         },
         {
             "course_name": "Bachelor of Engineering in Electrical Engineering",
@@ -527,21 +463,23 @@
             "aps": "35",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "6",
-                    "percentage": ""
+                    "percentage": "70"
                 },
                 {
                     "subject": "Physical Sciences",
                     "level": "6",
-                    "percentage": ""
+                    "percentage": "70"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: 5, Mathematics: 6, Physical Sciences: 6 Suggested second-choice programmes*: Bachelor of Science in Chemistry, Bachelor of Science in Mathematics and Bachelor of Science in Physics. Careers: Electrical engineers work in power generation, storage, transmission, distribution and renewable energy. They design and manage electrical installations for municipalities, buildings, factories, mines, rail transport, water pumping, electrical grids, telecommunications, energy management and smart lighting."
         },
         {
             "course_name": "Bachelor of Engineering",
@@ -550,21 +488,23 @@
             "aps": "33",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
-                    "level": "6",
-                    "percentage": "5"
+                    "subject": "English First Additional Language",
+                    "level": "5",
+                    "percentage": "65"
                 },
                 {
                     "subject": "Mathematics",
-                    "level": "6",
-                    "percentage": "5"
+                    "level": "5",
+                    "percentage": "65"
                 },
                 {
                     "subject": "Physical Sciences",
-                    "level": "6",
-                    "percentage": "5"
+                    "level": "5",
+                    "percentage": "65"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: 65%, Mathematics: 65%, Physical Sciences: 65% This is a five-year programme for all Engineering disciplines. For advice on a second-choice programme, please consult a student advisor. To make an appointment, send an email to [email protected]. Note: The admission requirements above are relevant to prospective students who will commence their studies in 2027. Admission to the five-year programme in the School of Engineering will be determined by the Grade 12 results."
         },
         {
             "course_name": "Bachelor of Science in Architecture",
@@ -573,21 +513,25 @@
             "aps": "30",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "4",
-                    "percentage": ""
+                    "percentage": "50"
                 },
                 {
                     "subject": "Physical Sciences",
                     "level": "4",
-                    "percentage": ""
+                    "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [
+                "Selection includes an interview"
+            ],
+            "rawRequirements": "English Home Language or English First Additional Language: 5, Mathematics: 4, Physical Sciences: 4 Will only be considered as first study choice. Selection includes an interview. Careers: The Bachelor of Science in Architecture degree programme enables graduates to register with the South African Council for the Architectural Profession (SACAP) as candidate architectural technologists. The qualification is the first step to future registration as a candidate senior architectural technologist or a candidate architect."
         },
         {
             "course_name": "Bachelor of Science in Construction Management",
@@ -596,21 +540,25 @@
             "aps": "30",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "or Accounting",
                     "level": "4",
-                    "percentage": ""
+                    "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [
+                "With the honours programme, graduates register as candidate professional construction managers or project managers, with opportunities in property development, portfolio management, commercial marketing and corporate management positions"
+            ],
+            "rawRequirements": "English Home Language or English First Additional Language: 5, Mathematics: 5, or Accounting: 4 Suggested second-choice programme*: Bachelor of Science in Real Estate. Careers: After the three-year degree, graduates can enter construction site management or subcontracting field. With the honours programme, graduates register as candidate professional construction managers or project managers, with opportunities in property development, portfolio management, commercial marketing and corporate management positions."
         },
         {
             "course_name": "Bachelor of Science in Real Estate",
@@ -619,21 +567,23 @@
             "aps": "30",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "4",
-                    "percentage": ""
+                    "percentage": "50"
                 },
                 {
                     "subject": "or Accounting",
                     "level": "4",
-                    "percentage": ""
+                    "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: 5, Mathematics: 4, or Accounting: 4 Suggested second-choice programme*: Bachelor of Commerce in Investment Management. Careers: Graduates work in property investment, finance, facilities management and property management. With an honours degree, graduates can register as professional property valuers. Career opportunities span the entire property sector as entrepreneurs or employees in private, government or semi-government sectors."
         },
         {
             "course_name": "Bachelor of Science in Quantity Surveying",
@@ -642,21 +592,23 @@
             "aps": "30",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "or Accounting",
                     "level": "4",
-                    "percentage": ""
+                    "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: 5, Mathematics: 5, or Accounting: 4 Suggested second-choice programme*: Bachelor of Science in Construction Management and Bachelor of Science in Real Estate. Careers: Quantity surveyors provide financial and contractual services in the built environment. After the three-year degree and honours programme, graduates register as candidate professional quantity surveyors. Opportunities exist in private, government and semi-government sectors, as well as property, banking, insurance, mining and manufacturing industries."
         },
         {
             "course_name": "Bachelor of Town and Regional Planning",
@@ -665,16 +617,18 @@
             "aps": "30",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "4",
-                    "percentage": ""
+                    "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: 5, Mathematics: 4 For advice on a second-choice programme, please consult a student advisor. To make an appointment, send an email to [email protected]. Careers: Graduates become town and regional planners, development practitioners, urban managers and real estate analysts. They work as private consultants or with government, research agencies (CSIR, HSRC), NGOs, financial institutions and property development groups. Graduates can register as professional town and regional planners with the South African Council for Planners."
         },
         {
             "course_name": "Bachelor of Commerce specialising in Information Systems",
@@ -683,16 +637,18 @@
             "aps": "30",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: 5, Mathematics: 5 This programme is administered by the Faculty of Economic and Management Sciences. Careers: Data scientists, IT auditors, IT entrepreneurs, IT tax specialists, e-business consultants, programmers, business analysts, project managers, CIOS, CTOs and knowledge managers"
         },
         {
             "course_name": "Bachelor of Information Science",
@@ -701,11 +657,13 @@
             "aps": "28",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "4",
-                    "percentage": ""
+                    "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: 4 Suggested second-choice programmes*: Bachelor of Information Science specialising in Publishing, Bachelor of Commerce specialising in Information Systems and Bachelor of Arts. If specialising in Information Systems is selected as a subject at the first-year level, an achievement level of 5 is required in Mathematics. Careers: Graduates become information and knowledge managers, information or e-commerce specialists, consultants on information products and systems, information brokers (infopreneurs) and system specialists who develop information systems."
         },
         {
             "course_name": "Bachelor of Information Science specialising in Publishing",
@@ -714,11 +672,13 @@
             "aps": "28",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: 5 Suggested second-choice programmes*: Bachelor of Information Science, Bachelor of Arts specialising in Languages and Bachelor of Arts. Careers: Entry-level opportunities include assisting publishing house managers, commissioning editors and production or marketing managers. Roles encompass market research, copyright negotiations, copy-editing, proofreading, marketing and promotion and distribution."
         },
         {
             "course_name": "Bachelor of Information Science specialising in Multimedia",
@@ -727,16 +687,18 @@
             "aps": "30",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "4",
-                    "percentage": ""
+                    "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: 5, Mathematics: 4 Suggested second-choice programmes*: Bachelor of Information Science, Bachelor of Information Science specialising in Publishing, Bachelor of Science in Information Technology in Information and Knowledge Systems and Bachelor of Commerce specialising in Information Systems. Careers: Graduates become programmers, web designers, animation specialists, video editors and electronic artists. They work for content producers across paper publications, television, radio, phone technologies and the web, or as coders for programming companies, specialising in digital music, video programming, graphics, games or web development. ** Possible name change to: Bachelor of Information Science specialising in Interactive Technology."
         },
         {
             "course_name": "Bachelor of Information Technology in Information Systems",
@@ -745,16 +707,18 @@
             "aps": "30",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: 5, Mathematics: 5 Suggested second-choice programme*: Bachelor of Information Science. Careers: Data scientists, IT auditors, IT entrepreneurs, IT tax specialists, e-business consultants, programmers, business analysts, project managers, CIOS, CTOs and knowledge managers"
         },
         {
             "course_name": "Bachelor of Science in Computer Science",
@@ -763,16 +727,18 @@
             "aps": "30",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "6",
-                    "percentage": ""
+                    "percentage": "70"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: 5, Mathematics: 6 Suggested second-choice programmes*: Bachelor of Science in Information Technology in Information and Knowledge Systems and Bachelor of Commerce specialising in Information Systems. Careers: Programmers, systems analysts, systems architects, consultants, database administrators, network analysts and researchers"
         },
         {
             "course_name": "Bachelor of Science in Information Technology in Information and Knowledge Systems",
@@ -781,19 +747,21 @@
             "aps": "30",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "4",
-                    "percentage": ""
+                    "percentage": "50"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "6",
-                    "percentage": ""
+                    "percentage": "70"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: 4, Mathematics: 6 Suggested second-choice programme*: Bachelor of Science in Computer Science. Careers: Graduates specialise in data science, genetics, geographical information systems, IT and enterprises, IT and law, IT and music or software development to differentiate themselves in the application environment."
         }
     ],
-    "FACULTY OF HEALTH SCIENCES": [
+    "Faculty of Health Sciences": [
         {
             "course_name": "Bachelor of Dental Surgery",
             "course_code": "",
@@ -801,21 +769,23 @@
             "aps": "35",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "6",
-                    "percentage": ""
+                    "percentage": "70"
                 },
                 {
                     "subject": "Physical Sciences",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: 5, Mathematics: 6, Physical Sciences: 5 Selection is based on a candidates' final Grade 11 examination results. Careers: Dentists, specialists, academics and researchers."
         },
         {
             "course_name": "Bachelor of Oral Hygiene",
@@ -824,21 +794,23 @@
             "aps": "25",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "4",
-                    "percentage": ""
+                    "percentage": "50"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "4",
-                    "percentage": ""
+                    "percentage": "50"
                 },
                 {
                     "subject": "Physical Sciences",
                     "level": "4",
-                    "percentage": ""
+                    "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: 4, Mathematics: 4, Physical Sciences: 4 Selection is based on a candidates' final Grade 11 examination results. Career: Oral hygienists."
         },
         {
             "course_name": "Bachelor of Dietetics",
@@ -847,21 +819,23 @@
             "aps": "28",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "4",
-                    "percentage": ""
+                    "percentage": "50"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "4",
-                    "percentage": ""
+                    "percentage": "50"
                 },
                 {
                     "subject": "Physical Sciences",
                     "level": "4",
-                    "percentage": ""
+                    "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: 4, Mathematics: 4, Physical Sciences: 4 Selection is based on a candidates' final Grade 11 examination results. Careers: Dieticians, academics and researchers."
         },
         {
             "course_name": "Bachelor of Nursing Science",
@@ -870,21 +844,23 @@
             "aps": "28",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "4",
-                    "percentage": ""
+                    "percentage": "50"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "4",
-                    "percentage": ""
+                    "percentage": "50"
                 },
                 {
                     "subject": "Life Sciences (not Physical Sciences)",
                     "level": "4",
-                    "percentage": ""
+                    "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: 4, Mathematics: 4, Life Sciences (not Physical Sciences): 4 Selection is based on a candidates' final Grade 11 examination results. Careers: General nursing and midwifery."
         },
         {
             "course_name": "Bachelor of Occupational Therapy",
@@ -893,21 +869,23 @@
             "aps": "30",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "4",
-                    "percentage": ""
+                    "percentage": "50"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "4",
-                    "percentage": ""
+                    "percentage": "50"
                 },
                 {
                     "subject": "Physical Sciences",
                     "level": "4",
-                    "percentage": ""
+                    "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: 4, Mathematics: 4, Physical Sciences: 4 Selection is based on a candidates' final Grade 11 examination results. Careers: Occupational therapists, academics and researchers."
         },
         {
             "course_name": "Bachelor of Physiotherapy",
@@ -916,21 +894,23 @@
             "aps": "30",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "4",
-                    "percentage": ""
+                    "percentage": "50"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "4",
-                    "percentage": ""
+                    "percentage": "50"
                 },
                 {
                     "subject": "Physical Sciences",
                     "level": "4",
-                    "percentage": ""
+                    "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: 4, Mathematics: 4, Physical Sciences: 4 Selection is based on a candidates' final Grade 11 examination results. Careers: Physiotherapists, academics and researchers."
         },
         {
             "course_name": "Bachelor of Radiography in Diagnostics",
@@ -939,21 +919,23 @@
             "aps": "30",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "4",
-                    "percentage": ""
+                    "percentage": "50"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "4",
-                    "percentage": ""
+                    "percentage": "50"
                 },
                 {
                     "subject": "Physical Sciences",
                     "level": "4",
-                    "percentage": ""
+                    "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: 4, Mathematics: 4, Physical Sciences: 4 Selection is based on a candidates' final Grade 11 examination results. Careers: Radiographers, academics and researchers."
         },
         {
             "course_name": "Bachelor of Clinical Medical Practice",
@@ -962,21 +944,23 @@
             "aps": "28",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "4",
-                    "percentage": ""
+                    "percentage": "50"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "4",
-                    "percentage": ""
+                    "percentage": "50"
                 },
                 {
-                    "subject": "Physical Sciences or Life Sciences",
+                    "subject": "Life Sciences",
                     "level": "4",
-                    "percentage": ""
+                    "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: 4, Mathematics: 4, Physical Sciences or Life Sciences: 4 Selection is based on a candidates' final Grade 11 examination results and the Biographical Information Form. Careers: Clinical associates, academics and researchers."
         },
         {
             "course_name": "Bachelor of Medicine and Surgery",
@@ -985,21 +969,23 @@
             "aps": "35",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "6",
-                    "percentage": ""
+                    "percentage": "70"
                 },
                 {
                     "subject": "Physical Sciences",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: 5, Mathematics: 6, Physical Sciences: 5 Selection is based on a candidates' final Grade 11 examination results. Careers: General medical practitioners, specialists (after postgraduate training)."
         },
         {
             "course_name": "Bachelor of Sports Science",
@@ -1008,21 +994,23 @@
             "aps": "30",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "4",
-                    "percentage": ""
+                    "percentage": "50"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "4",
-                    "percentage": ""
+                    "percentage": "50"
                 },
                 {
-                    "subject": "Physical Sciences or Life Sciences",
+                    "subject": "Life Sciences",
                     "level": "4",
-                    "percentage": ""
+                    "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: 4, Mathematics: 4, Physical Sciences or Life Sciences: 4 Selection is based on a candidates' final Grade 11 examination results. Careers: Sports scientists, biokineticists, personal trainers, strength and conditioning specialists, fitness instructors, exercise scientists, gym managers/owners, academics and researchers. Note: Students must complete a Bachelor of Science Honours in Sport Science or Biokinetics to qualify as sports scientists or biokineticists respectively."
         },
         {
             "course_name": "Bachelor of Science in Food Management",
@@ -1031,30 +1019,37 @@
             "aps": "",
             "required_subjects": [
                 {
-                    "subject": "For the admission requirements",
-                    "level": ""
-                },
-                {
-                    "subject": "please refer to the table in the Natural",
-                    "level": ""
-                },
-                {
-                    "subject": "Agricultural Sciences undergraduate faculty brochure",
-                    "level": ""
+                    "subject": "Options",
+                    "level": "1",
+                    "percentage": "0"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "For the admission requirements, please refer to the table in the Natural and Agricultural Sciences undergraduate faculty brochure. This is an interfaculty degree programme, jointly presented by Food Science (Faculty of Natural and Agricultural Sciences) and Human Nutrition (Faculty of Health Sciences). Options: 1. Nutritional Science 2. Culinary Science."
         }
     ],
-    "FACULTY OF HUMANITIES": [
+    "Faculty of Humanities": [
         {
             "course_name": "Bachelor of Arts in Speech-Language Pathology",
             "course_code": "",
             "duration": "4",
             "aps": "32",
             "required_subjects": [
-                "Mathematics: 4, English Home Language or English First Additional Language: 5. Selection is based on academic achievement, and only 50 students are admitted. The conditional selection process starts in August each year. For more information, please contact"
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "English First Additional Language",
+                    "level": "5",
+                    "percentage": "60"
+                }
             ],
-            "rawRequirements": "Mathematics: 4, English Home Language or English First Additional Language: 5. Selection is based on academic achievement, and only 50 students are admitted. The conditional selection process starts in August each year. For more information, please contact"
+            "nonAcademicRequirements": [
+                "The conditional selection process starts in August each year"
+            ],
+            "rawRequirements": "Mathematics: 4, English Home Language or English First Additional Language: 5. Selection is based on academic achievement, and only 50 students are admitted. The conditional selection process starts in August each year. For more information, please contact [email protected] or [email protected]. The first year of study is the same for both the Audiology and Speech-Language Pathology programmes. Careers: Work in education and special education, hospitals, clinics or rural communities, or private practices, government, military and academic institutions (teaching and research)"
         },
         {
             "course_name": "Bachelor of Arts in Audiology",
@@ -1062,9 +1057,21 @@
             "duration": "4",
             "aps": "32",
             "required_subjects": [
-                "Mathematics: 4, English Home Language or English First Additional Language: 5. Selection is based on academic achievement, and only 50 students are admitted. The conditional selection process starts in August each year. For more information, please contact"
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "English First Additional Language",
+                    "level": "5",
+                    "percentage": "60"
+                }
             ],
-            "rawRequirements": "Mathematics: 4, English Home Language or English First Additional Language: 5. Selection is based on academic achievement, and only 50 students are admitted. The conditional selection process starts in August each year. For more information, please contact"
+            "nonAcademicRequirements": [
+                "The conditional selection process starts in August each year"
+            ],
+            "rawRequirements": "Mathematics: 4, English Home Language or English First Additional Language: 5. Selection is based on academic achievement, and only 50 students are admitted. The conditional selection process starts in August each year. For more information, please contact [email protected] or [email protected]. The first year of study is the same for both the Audiology and Speech-Language Pathology programmes. Careers: Diagnostic audiometry and rehabilitative audiology, work in education, special education, private and public hospitals and clinics, private practice, military, community outreach programmes, higher education (teaching, research)."
         },
         {
             "course_name": "Bachelor of Arts in Information Design",
@@ -1072,9 +1079,17 @@
             "duration": "4",
             "aps": "30",
             "required_subjects": [
-                "English Home Language or English First Additional Language: 5. Applicants are considered for conditional admission with a minimum APS of 30 based on Grade 11 results. Along with your UP application, you must submit an online portfolio to the Information Design division by 30 June. Applications without a portfolio will not be considered. Final admission is confirmed with an APS of at least 28 in the Grade 12 final results."
+                {
+                    "subject": "English First Additional Language",
+                    "level": "5",
+                    "percentage": "60"
+                }
             ],
-            "rawRequirements": "English Home Language or English First Additional Language: 5. Applicants are considered for conditional admission with a minimum APS of 30 based on Grade 11 results. Along with your UP application, you must submit an online portfolio to the Information Design division by 30 June. Applications without a portfolio will not be considered. Final admission is confirmed with an APS of at least 28 in the Grade 12 final results."
+            "nonAcademicRequirements": [
+                "Along with your UP application, you must submit an online portfolio to the Information Design division by 30 June",
+                "Applications without a portfolio will not be considered"
+            ],
+            "rawRequirements": "English Home Language or English First Additional Language: 5. Applicants are considered for conditional admission with a minimum APS of 30 based on Grade 11 results. Along with your UP application, you must submit an online portfolio to the Information Design division by 30 June. Applications without a portfolio will not be considered. Final admission is confirmed with an APS of at least 28 in the Grade 12 final results. Careers: Graduates work as animators, graphic designers, illustrators, art directors, or typographers for advertising agencies, publishing industries, broadcasting studios, corporate design departments, or as freelance designers and studio owners."
         },
         {
             "course_name": "Bachelor of Arts",
@@ -1082,9 +1097,14 @@
             "duration": "3",
             "aps": "30",
             "required_subjects": [
-                "Mathematics: 4, English Home Language or English First Additional Language: 5. Selection is based on academic achievement, and only 50 students are admitted. The conditional selection process starts in August each year. For more information, please contact"
+                {
+                    "subject": "English First Additional Language",
+                    "level": "5",
+                    "percentage": "60"
+                }
             ],
-            "rawRequirements": "Mathematics: 4, English Home Language or English First Additional Language: 5. Selection is based on academic achievement, and only 50 students are admitted. The conditional selection process starts in August each year. For more information, please contact"
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: 5. Applicants are considered for conditional admission with a minimum APS of 30 based on Grade 11 results. To retain admission, candidates must obtain an APS of at least 28 in the Grade final results. Careers: Depending on the choice of disciplines majoring in, the Bachelor of Arts lays the foundation for further studies and work in the following fields: Community engagement and development, counselling, cultural studies, diplomacy and politics, education, governance, heritage conservation, journalism, language services, media studies, policy analysis, psychology, societal analysis, work and organisational studies. Note: Students who wish to become psychologists must complete a Bachelor of Arts majoring in Psychology, the Bachelor of Social Science Honours specialising in Psychology and the Master of Arts in Clinical, Counselling or Research Psychology."
         },
         {
             "course_name": "Bachelor of Social Work",
@@ -1092,9 +1112,21 @@
             "duration": "4",
             "aps": "30",
             "required_subjects": [
-                "English Home Language or English First Additional Language: 5. Applicants are considered for conditional admission with a minimum APS of 30 based on Grade 11 results. Final admission is confirmed with a minimum APS of 28 in the Grade 12 final results. Admission to this programme is initially based on school results. To continue in the programme, students must successfully complete departmental selection at the end of their first year. This process assesses academic performance and may include an aptitude test and interview. Requirement for selection into the second year: A general average mark of 60% for all the social work first year level modules respectively, and a weighted average of 60% for the rest of the required modules in the BSW programme. In terms of the Children's Act (2005), all registered student social workers have to complete Form 30 in Part B of the National Child Protection Register (NCPR)."
+                {
+                    "subject": "English First Additional Language",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Requirement for selection into the second year",
+                    "level": "5",
+                    "percentage": "60"
+                }
             ],
-            "rawRequirements": "English Home Language or English First Additional Language: 5. Applicants are considered for conditional admission with a minimum APS of 30 based on Grade 11 results. Final admission is confirmed with a minimum APS of 28 in the Grade 12 final results. Admission to this programme is initially based on school results. To continue in the programme, students must successfully complete departmental selection at the end of their first year. This process assesses academic performance and may include an aptitude test and interview. Requirement for selection into the second year: A general average mark of 60% for all the social work first year level modules respectively, and a weighted average of 60% for the rest of the required modules in the BSW programme. In terms of the Children's Act (2005), all registered student social workers have to complete Form 30 in Part B of the National Child Protection Register (NCPR)."
+            "nonAcademicRequirements": [
+                "This process assesses academic performance and may include an aptitude test and interview"
+            ],
+            "rawRequirements": "English Home Language or English First Additional Language: 5. Applicants are considered for conditional admission with a minimum APS of 30 based on Grade 11 results. Final admission is confirmed with a minimum APS of 28 in the Grade 12 final results. Admission to this programme is initially based on school results. To continue in the programme, students must successfully complete departmental selection at the end of their first year. This process assesses academic performance and may include an aptitude test and interview. Requirement for selection into the second year: A general average mark of 60% for all the social work first year level modules respectively, and a weighted average of 60% for the rest of the required modules in the BSW programme. In terms of the Children's Act (2005), all registered student social workers have to complete Form 30 in Part B of the National Child Protection Register (NCPR). Suggested second-choice programme: Bachelor of Arts. Career: Social worker"
         },
         {
             "course_name": "Bachelor of Arts specialising in Law",
@@ -1103,11 +1135,13 @@
             "aps": "34",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: 5. Applicants are considered for conditional admission with a minimum APS of 34 based on Grade 11 results. Suggested second-choice programmes: Bachelor of Laws, also referred to as LLB, Bachelor of Commerce specialising in Law and Bachelor of Arts. Career: Lawyer (A Bachelor of Arts specialising in Law degree and a Bachelor of Laws degree are required.). Final admission is confirmed with a minimum APS of 32 in the Grade 12 final results."
         },
         {
             "course_name": "Bachelor of Arts specialising in Languages",
@@ -1115,9 +1149,14 @@
             "duration": "3",
             "aps": "30",
             "required_subjects": [
-                "English Home Language or English First Additional Language: 5. Applicants are considered for conditional admission with a minimum APS of 30 based on Grade 11 results. To retain admission, candidates must obtain an APS of at least 28 in the Grade final results."
+                {
+                    "subject": "English First Additional Language",
+                    "level": "5",
+                    "percentage": "60"
+                }
             ],
-            "rawRequirements": "English Home Language or English First Additional Language: 5. Applicants are considered for conditional admission with a minimum APS of 30 based on Grade 11 results. To retain admission, candidates must obtain an APS of at least 28 in the Grade final results."
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: 5. Applicants are considered for conditional admission with a minimum APS of 30 based on Grade 11 results. Final admission is confirmed with an APS of at least 28 in the Grade 12 final results. Suggested second-choice programme: Bachelor of Arts. Careers: Graduates work in advertising, media, copywriting, editing, language teaching, lexicography, technical writing, public relations, translation, publishing, diplomacy or tourism. An honours degree enables registration as a language practitioner; a Postgraduate Certificate in Education leads to teaching careers."
         },
         {
             "course_name": "Bachelor of Social Science specialising in Industrial Sociology and Labour Studies",
@@ -1125,9 +1164,14 @@
             "duration": "3",
             "aps": "30",
             "required_subjects": [
-                "English Home Language or English First Additional Language: 5. Applicants are considered for conditional admission with a minimum APS of 30 based on Grade 11 results. Final admission is confirmed with an APS of at least 28 in the Grade 12 final results."
+                {
+                    "subject": "English First Additional Language",
+                    "level": "5",
+                    "percentage": "60"
+                }
             ],
-            "rawRequirements": "English Home Language or English First Additional Language: 5. Applicants are considered for conditional admission with a minimum APS of 30 based on Grade 11 results. Final admission is confirmed with an APS of at least 28 in the Grade 12 final results."
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: 5. Applicants are considered for conditional admission with a minimum APS of 30 based on Grade 11 results. Final admission is confirmed with an APS of at least 28 in the Grade 12 final results. Suggested second-choice programme: Bachelor of Arts. Careers: Labour relations practice, arbitration, conflict management and resolution, labour administration and research, gender issues and dismissals, work for government institutions, parastatals, private sector and trade union organisations."
         },
         {
             "course_name": "Bachelor of Social Science in Heritage and Cultural Sciences",
@@ -1135,9 +1179,14 @@
             "duration": "3",
             "aps": "30",
             "required_subjects": [
-                "English Home Language or English First Additional Language: 5. Applicants are considered for conditional admission with a minimum APS of 30 based on Grade 11 results. Final admission is confirmed with an APS of at least 28 in the Grade 12 final results."
+                {
+                    "subject": "English First Additional Language",
+                    "level": "5",
+                    "percentage": "60"
+                }
             ],
-            "rawRequirements": "English Home Language or English First Additional Language: 5. Applicants are considered for conditional admission with a minimum APS of 30 based on Grade 11 results. Final admission is confirmed with an APS of at least 28 in the Grade 12 final results."
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: 5. Applicants are considered for conditional admission with a minimum APS of 30 based on Grade 11 results. Final admission is confirmed with an APS of at least 28 in the Grade 12 final results. Option: Heritage and Cultural Tourism. Careers: Travel, tourism, tourist guides, management, hospitality, marketing, journalism, government, education and/or work in the broader museum and heritage fields on a local, national and international level. Possible name change to: Bachelor of Social Science specialising in Heritage and Cultural Tourism"
         },
         {
             "course_name": "Bachelor of Arts specialising in Philosophy, Politics and Economics",
@@ -1145,9 +1194,19 @@
             "duration": "3",
             "aps": "32",
             "required_subjects": [
-                "English Home Language or English First Additional Language: 5. Applicants are considered for conditional admission with a minimum APS of 30 based on Grade 11 results. To retain admission, candidates must obtain an APS of at least 28 in the Grade final results."
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "English First Additional Language",
+                    "level": "5",
+                    "percentage": "60"
+                }
             ],
-            "rawRequirements": "English Home Language or English First Additional Language: 5. Applicants are considered for conditional admission with a minimum APS of 30 based on Grade 11 results. To retain admission, candidates must obtain an APS of at least 28 in the Grade final results."
+            "nonAcademicRequirements": [],
+            "rawRequirements": "Mathematics: 5, English Home Language or English First Additional Language: 5. Students who are interested in the Bachelor of Arts specialising in Philosophy, Politics and Economics programme, but do not comply with the 5 required in Mathematics, but have an APS of 32, a 4 in Mathematics and a 5 in English, may be admitted to another degree programme for the first year. If they register for STC 110 and STC 122 in their first year of study and pass both modules, they will be allowed to apply for an internal transfer to the BA(PPE) programme in their second year of study. Please note that students are required to pass STC 110 in order to continue with STC 122. Careers: Economic or political policy-making, journalism or diplomatic service"
         },
         {
             "course_name": "Bachelor of Political Science specialising in International Studies",
@@ -1155,9 +1214,14 @@
             "duration": "3",
             "aps": "30",
             "required_subjects": [
-                "English Home Language or English First Additional Language: 5. Applicants are considered for conditional admission with a minimum APS of 30 based on Grade 11 results. Final admission is confirmed with a minimum APS of 28 in the Grade 12 final results."
+                {
+                    "subject": "English First Additional Language",
+                    "level": "5",
+                    "percentage": "60"
+                }
             ],
-            "rawRequirements": "English Home Language or English First Additional Language: 5. Applicants are considered for conditional admission with a minimum APS of 30 based on Grade 11 results. Final admission is confirmed with a minimum APS of 28 in the Grade 12 final results."
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: 5. Applicants are considered for conditional admission with a minimum APS of 30 based on Grade 11 results. Final admission is confirmed with a minimum APS of 28 in the Grade 12 final results. Suggested second-choice programmes: Bachelor of Political Science specialising in Political Studies and Bachelor of Arts. Careers: International relations, diplomatic service, political consultation, conflict resolution, policy analysis, strategic intelligence, governance, international political economics and risk analysis"
         },
         {
             "course_name": "Bachelor of Political Science specialising in Political Studies",
@@ -1165,9 +1229,14 @@
             "duration": "3",
             "aps": "30",
             "required_subjects": [
-                "English Home Language or English First Additional Language: 5. Applicants are considered for conditional admission with a minimum APS of 30 based on Grade 11 results. Final admission is confirmed with a minimum APS of 28 in the Grade 12 final results."
+                {
+                    "subject": "English First Additional Language",
+                    "level": "5",
+                    "percentage": "60"
+                }
             ],
-            "rawRequirements": "English Home Language or English First Additional Language: 5. Applicants are considered for conditional admission with a minimum APS of 30 based on Grade 11 results. Final admission is confirmed with a minimum APS of 28 in the Grade 12 final results."
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: 5. Applicants are considered for conditional admission with a minimum APS of 30 based on Grade 11 results. Final admission is confirmed with a minimum APS of 28 in the Grade 12 final results. Suggested second-choice programmes: Bachelor of Political Science specialising in International Studies and Bachelor of Arts. Careers: Policy analysis and consultation, political analysis and communication, governance, conflict resolution, strategic intelligence, political development and mobilisation and risk analysis"
         },
         {
             "course_name": "Bachelor of Arts in Fine Arts",
@@ -1175,9 +1244,17 @@
             "duration": "4",
             "aps": "30",
             "required_subjects": [
-                "English Home Language or English First Additional Language: 5. Applicants are considered for conditional admission with a minimum APS of 30 based on Grade 11 results. To retain admission, candidates must obtain an APS of at least 28 in the Grade final results."
+                {
+                    "subject": "English First Additional Language",
+                    "level": "5",
+                    "percentage": "60"
+                }
             ],
-            "rawRequirements": "English Home Language or English First Additional Language: 5. Applicants are considered for conditional admission with a minimum APS of 30 based on Grade 11 results. To retain admission, candidates must obtain an APS of at least 28 in the Grade final results."
+            "nonAcademicRequirements": [
+                "Applicants must submit an A4 portfolio, which will be evaluated alongside a UP competency test that includes both practical and theoretical components",
+                "Successful applicants must achieve at least 60% in each of the following components: Conceptualisation test, Drawing, Interview, A4 Portfolio"
+            ],
+            "rawRequirements": "English Home Language or English First Additional Language: 5. Applicants are considered for conditional admission with a minimum APS of 30 based on Grade 11 results. Final admission is confirmed with a minimum APS of 28 in the Grade 12 final results. Admissions take place in July, September and on an ad-hoc basis. Applicants must submit an A4 portfolio, which will be evaluated alongside a UP competency test that includes both practical and theoretical components. Successful applicants must achieve at least 60% in each of the following components: Conceptualisation test, Drawing, Interview, A4 Portfolio. Careers: Gallery managers, art facilitators, art consultants/advisors, art educators, artists in the fine arts, artists in new media, artists in applied arts"
         },
         {
             "course_name": "Bachelor of Arts specialising in Visual Studies",
@@ -1185,9 +1262,14 @@
             "duration": "3",
             "aps": "30",
             "required_subjects": [
-                "English Home Language or English First Additional Language: 5. Applicants are considered for conditional admission with a minimum APS of 30 based on Grade 11 results. To retain admission, candidates must obtain an APS of at least 28 in the Grade final results."
+                {
+                    "subject": "English First Additional Language",
+                    "level": "5",
+                    "percentage": "60"
+                }
             ],
-            "rawRequirements": "English Home Language or English First Additional Language: 5. Applicants are considered for conditional admission with a minimum APS of 30 based on Grade 11 results. To retain admission, candidates must obtain an APS of at least 28 in the Grade final results."
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: 5. Applicants are considered for conditional admission with a minimum APS of 30 based on Grade 11 results. Final admission is confirmed with a minimum APS of 28 in the Grade 12 final results. Suggested second-choice programme: Bachelor of Arts. Careers: Art and film critics, visual culture specialists, art and culture educators, academics, art historians, curators, visual analysts, visual consultants, media and communication analysts, social media coordinators, gallery managers"
         },
         {
             "course_name": "Bachelor of Music",
@@ -1195,9 +1277,17 @@
             "duration": "4",
             "aps": "30",
             "required_subjects": [
-                "Music: 4 (50-59%) or Grade VII Practical and Grade V Theory (Unisa/Royal Schools/Trinity) or a comparable standard AND Practical audition and theoretical test passed with 60%. English Home Language or English First Additional Language: 5. The School of the Arts: Music selects candidates based on a practical singing or instrument performance of 15 minutes, as well as a theoretical test. Audition required: Video of a practical performance (with an achievement of at least 60%): A performance on the candidate's principal instrument. The performance should last about 15 minutes, and the programme must contain three works from different style periods (standard: at least Grade VII, Unisa/Royal Schools/Trinity practical music examinations); Online theoretical test (with an achievement of at least 60%): A written test that will assess the candidate's knowledge of elementary harmony (standard: at least Grade V, Unisa/Royal Schools/Trinity theory examinations). To retain final admission, you must obtain an APS of at least 28 in the Grade 12 final results. Applicants are considered for conditional admission with a minimum APS of 30 based on Grade 11 results. Admissions take place in July, September and on an ad-hoc basis."
+                {
+                    "subject": "English First Additional Language",
+                    "level": "5",
+                    "percentage": "60"
+                }
             ],
-            "rawRequirements": "Music: 4 (50-59%) or Grade VII Practical and Grade V Theory (Unisa/Royal Schools/Trinity) or a comparable standard AND Practical audition and theoretical test passed with 60%. English Home Language or English First Additional Language: 5. The School of the Arts: Music selects candidates based on a practical singing or instrument performance of 15 minutes, as well as a theoretical test. Audition required: Video of a practical performance (with an achievement of at least 60%): A performance on the candidate's principal instrument. The performance should last about 15 minutes, and the programme must contain three works from different style periods (standard: at least Grade VII, Unisa/Royal Schools/Trinity practical music examinations); Online theoretical test (with an achievement of at least 60%): A written test that will assess the candidate's knowledge of elementary harmony (standard: at least Grade V, Unisa/Royal Schools/Trinity theory examinations). To retain final admission, you must obtain an APS of at least 28 in the Grade 12 final results. Applicants are considered for conditional admission with a minimum APS of 30 based on Grade 11 results. Admissions take place in July, September and on an ad-hoc basis."
+            "nonAcademicRequirements": [
+                "Music: 4 (50-59%) or Grade VII Practical and Grade V Theory (Unisa/Royal Schools/Trinity) or a comparable standard AND Practical audition and theoretical test passed with 60%",
+                "Audition required: Video of a practical performance (with an achievement of at least 60%): A performance on the candidate's principal instrument"
+            ],
+            "rawRequirements": "Music: 4 (50-59%) or Grade VII Practical and Grade V Theory (Unisa/Royal Schools/Trinity) or a comparable standard AND Practical audition and theoretical test passed with 60%. English Home Language or English First Additional Language: 5. The School of the Arts: Music selects candidates based on a practical singing or instrument performance of 15 minutes, as well as a theoretical test. Audition required: Video of a practical performance (with an achievement of at least 60%): A performance on the candidate's principal instrument. The performance should last about 15 minutes, and the programme must contain three works from different style periods (standard: at least Grade VII, Unisa/Royal Schools/Trinity practical music examinations); Online theoretical test (with an achievement of at least 60%): A written test that will assess the candidate's knowledge of elementary harmony (standard: at least Grade V, Unisa/Royal Schools/Trinity theory examinations). To retain final admission, you must obtain an APS of at least 28 in the Grade 12 final results. Applicants are considered for conditional admission with a minimum APS of 30 based on Grade 11 results. Admissions take place in July, September and on an ad-hoc basis. Careers: Music teachers, music technicians, solo and/or chamber music performers, orchestral musicians and composers"
         },
         {
             "course_name": "Bachelor of Drama",
@@ -1205,12 +1295,17 @@
             "duration": "3",
             "aps": "30",
             "required_subjects": [
-                "English Home Language or English First Additional Language: 5. Applicants are considered for conditional admission with a minimum APS of 30 based on Grade 11 results. Final admission is confirmed with a minimum APS of 28 in the Grade 12 final results. Admissions take place in August and on an ad-hoc basis."
+                {
+                    "subject": "English First Additional Language",
+                    "level": "5",
+                    "percentage": "60"
+                }
             ],
-            "rawRequirements": "English Home Language or English First Additional Language: 5. Applicants are considered for conditional admission with a minimum APS of 30 based on Grade 11 results. Final admission is confirmed with a minimum APS of 28 in the Grade 12 final results. Admissions take place in August and on an ad-hoc basis."
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: 5. Applicants are considered for conditional admission with a minimum APS of 30 based on Grade 11 results. Final admission is confirmed with a minimum APS of 28 in the Grade 12 final results. Admissions take place in August and on an ad-hoc basis. Careers: Graduates become actors, physical theatre artists, theatre critics, radio and television presenters, directors, educational theatre practitioners, light and sound operators, voice artists, stage managers, performing arts administrators, documentary film-makers, digital media creators, playwrights, scriptwriters and researchers."
         }
     ],
-    "FACULTY OF LAW": [
+    "Faculty of Law": [
         {
             "course_name": "Bachelor of Laws",
             "course_code": "",
@@ -1218,11 +1313,13 @@
             "aps": "35",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "6",
-                    "percentage": ""
+                    "percentage": "70"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: 6 Also referred to as LLB. Careers: Refer to the infographics in this brochure. Candidates are urged to apply as early as possible from 1 April."
         },
         {
             "course_name": "Bachelor of Commerce specialising in Law",
@@ -1231,16 +1328,18 @@
             "aps": "32",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: 5, Mathematics: 5 Also referred to as BCom (Law). Careers: First step towards becoming attorneys, legal advisors, advocates, prosecutors, presiding officers (magistrates or judges) and academics in the legal field"
         },
         {
             "course_name": "Bachelor of Arts specialising in Law",
@@ -1249,14 +1348,16 @@
             "aps": "34",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: 5 Also referred to as BA (Law). Career: Lawyer (A Bachelor of Arts specialising in Law degree and a Bachelor of Laws degree are required.)"
         }
     ],
-    "FACULTY OF THEOLOGY & RELIGION": [
+    "Faculty of Theology and Religion": [
         {
             "course_name": "Bachelor of Theology",
             "course_code": "",
@@ -1264,11 +1365,13 @@
             "aps": "28",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "4",
-                    "percentage": ""
+                    "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: 4 Suggested second-choice programme: Diploma in Theology. Careers: Ministers, pastors, priests, preachers in certain denominations, missionaries and youth counsellors. Other possibilities include roles such as ethics consultants for businesses. Theological studies can be enriching for people in various other vocations. Prospective students interested in ordained ministry are encouraged to discuss their intentions to register for this programme with their church leadership."
         },
         {
             "course_name": "Bachelor of Divinity",
@@ -1277,11 +1380,13 @@
             "aps": "28",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "4",
-                    "percentage": ""
+                    "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: 4 Suggested second-choice programme: Bachelor of Theology. Careers: Ministers, pastors, priests, preachers in certain denominations, missionaries and youth counsellors. Other possibilities include roles such as ethics consultants for businesses. Theological studies can be enriching for people in various other vocations. Prospective students interested in ordained ministry are encouraged to discuss their intentions to register for this programme with their church leadership."
         },
         {
             "course_name": "Diploma in Theology",
@@ -1290,14 +1395,16 @@
             "aps": "24",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "4",
-                    "percentage": ""
+                    "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: 4 Suggested second-choice programme: Bachelor of Arts. Careers: Ministers, pastors, priests, lay preachers in certain denominations, missionaries and youth counsellors. Candidates should consult their church leadership on which programme would best suit their aims. The Diploma in Theology is intended for candidates who have completed the NSC/IEB (or equivalent), but without the required university admission."
         }
     ],
-    "FACULTY OF VETERINARY SCIENCE": [
+    "Faculty of Veterinary Science": [
         {
             "course_name": "Bachelor of Veterinary Science",
             "course_code": "",
@@ -1305,21 +1412,23 @@
             "aps": "35",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Physical Sciences",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: Level 5, Mathematics: Level 5, Physical Sciences: Level 5 Proposed second choice programmes for Bachelor of Veterinary Science are Bachelor of Science in Zoology and Bachelor of Science in Agriculture in Animal Science. These programmes are also recommended for applicants who intend to apply again for a transfer to the Bachelor of Veterinary Science programme in 2027 or later. Note: Students who intend to apply for admission to Bachelor of Veterinary Science may register for Bachelor of Science in Zoology or Bachelor of Science in Agriculture in Animal Science modules, including Medical Terminology (MTL 180). Careers: Veterinarians can work in private practice (small animals, farm animals, equine and wildlife), state veterinary services, diagnostic laboratories, veterinary public health, technical services, research and product development, etc."
         },
         {
             "course_name": "Bachelor of Veterinary Nursing",
@@ -1328,24 +1437,26 @@
             "aps": "28",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "4",
-                    "percentage": ""
+                    "percentage": "50"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "4",
-                    "percentage": ""
+                    "percentage": "50"
                 },
                 {
-                    "subject": "Physical Sciences or Life Sciences",
+                    "subject": "Life Sciences",
                     "level": "4",
-                    "percentage": ""
+                    "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: Level 4, Mathematics: Level 4, Physical Sciences or Life Sciences: Level 4 For advice on a second-choice programme for Bachelor of Veterinary Nursing, please consult a student advisor. Careers: Veterinary nurses are employed in veterinary clinics and hospitals, specialist veterinary facilities, the pharmaceutical industry, the animal food industry, animal welfare societies, zoological gardens, game parks, laboratory animal units, rehabilitation centres, research centres, etc."
         }
     ],
-    "FACULTY OF NATURAL & AGRICULTURAL SCIENCES": [
+    "Faculty of Natural and Agricultural Sciences": [
         {
             "course_name": "Bachelor of Science in Mathematical Statistics",
             "course_code": "",
@@ -1353,16 +1464,18 @@
             "aps": "34",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "6",
-                    "percentage": ""
+                    "percentage": "70"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: Level 5, Mathematics: Level 6 Suggested second-choice programmes: Bachelor of Science in Physics and the Bachelor of Education in Senior Phase and Further Education and Training Teaching [Grades 7 to 12] (with elective modules in Physical Sciences or Life Sciences)."
         },
         {
             "course_name": "Bachelor of Science in Plant Science",
@@ -1371,21 +1484,23 @@
             "aps": "32",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Physical Sciences",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: Level 5, Mathematics: Level 5, Physical Sciences: Level 5 Suggested second-choice programmes: Any of the programmes listed in the biological or agricultural and food sciences programmes."
         },
         {
             "course_name": "Bachelor of Science in Physics",
@@ -1394,21 +1509,23 @@
             "aps": "34",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Physical Sciences",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: Level 5, Mathematics: Level 5, Physical Sciences: Level 5 Suggested second-choice programmes: Bachelor of Science in Mathematics and Bachelor of Education in Senior Phase and Further Education and Training Teaching [Grades 7 to 12] (with elective modules in Physical Sciences or Life Sciences)."
         },
         {
             "course_name": "Bachelor of Science in Agriculture in Plant Pathology",
@@ -1417,21 +1534,23 @@
             "aps": "32",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Physical Sciences",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: Level 5, Mathematics: Level 5, Physical Sciences: Level 5 Suggested second-choice programmes: Any of the programmes listed in the biological or agricultural and food sciences programmes."
         },
         {
             "course_name": "Bachelor of Science in Genetics",
@@ -1440,21 +1559,23 @@
             "aps": "32",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Physical Sciences",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: Level 5, Mathematics: Level 5, Physical Sciences: Level 5 Suggested second-choice programmes: Any of the programmes listed in the biological sciences programmes."
         },
         {
             "course_name": "Bachelor of Science in Geology (Four-year programme)",
@@ -1463,21 +1584,23 @@
             "aps": "32",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
-                    "level": "5",
-                    "percentage": "8"
+                    "subject": "English First Additional Language",
+                    "level": "4",
+                    "percentage": "58"
                 },
                 {
                     "subject": "Mathematics",
-                    "level": "5",
-                    "percentage": "8"
+                    "level": "4",
+                    "percentage": "58"
                 },
                 {
                     "subject": "Physical Sciences",
-                    "level": "5",
-                    "percentage": "8"
+                    "level": "4",
+                    "percentage": "58"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: 58%, Mathematics: 58%, Physical Sciences: 58% Extended programme designed for students who, due to exceptional circumstances, may benefit from additional academic support."
         },
         {
             "course_name": "Bachelor of Science in Mathematics (Four-year programme)",
@@ -1486,20 +1609,18 @@
             "aps": "32",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
-                    "level": "5",
-                    "percentage": "8"
+                    "subject": "English First Additional Language",
+                    "level": "4",
+                    "percentage": "58"
                 },
                 {
                     "subject": "Mathematics",
-                    "level": "6",
-                    "percentage": "5"
-                },
-                {
-                    "subject": "Physical Sciences: N/A",
-                    "level": ""
+                    "level": "5",
+                    "percentage": "65"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: 58%, Mathematics: 65%, Physical Sciences: N/A Extended programme designed for students who, due to exceptional circumstances, may benefit from additional academic support."
         },
         {
             "course_name": "Bachelor of Science in Agriculture in Applied Plant and Soil Sciences",
@@ -1508,21 +1629,23 @@
             "aps": "32",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Physical Sciences",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: Level 5, Mathematics: Level 5, Physical Sciences: Level 5 Suggested second-choice programmes: Any of the programmes listed in the biological or agricultural and food sciences programmes."
         },
         {
             "course_name": "Bachelor of Science in Human Physiology (Four-year programme)",
@@ -1531,21 +1654,23 @@
             "aps": "30",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
-                    "level": "5",
-                    "percentage": "8"
+                    "subject": "English First Additional Language",
+                    "level": "4",
+                    "percentage": "58"
                 },
                 {
                     "subject": "Mathematics",
-                    "level": "5",
-                    "percentage": "8"
+                    "level": "4",
+                    "percentage": "58"
                 },
                 {
                     "subject": "Physical Sciences",
-                    "level": "5",
-                    "percentage": "8"
+                    "level": "4",
+                    "percentage": "58"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: 58%, Mathematics: 58%, Physical Sciences: 58% Extended programme designed for students who, due to exceptional circumstances, may benefit from additional academic support."
         },
         {
             "course_name": "Bachelor of Science in Meteorology",
@@ -1554,21 +1679,23 @@
             "aps": "34",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Physical Sciences",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: Level 5, Mathematics: Level 5, Physical Sciences: Level 5 Suggested second-choice programme: Bachelor of Science in Geography Option: Geography and Environmental Science."
         },
         {
             "course_name": "Bachelor of Consumer Science specialising in Food Management",
@@ -1577,16 +1704,18 @@
             "aps": "28",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "4",
-                    "percentage": ""
+                    "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: Level 5, Mathematics: Level 4 Suggested second-choice programme: Bachelor of Consumer Science specialising in Clothing Retail Management."
         },
         {
             "course_name": "Bachelor of Science in Meteorology (Four-year programme)",
@@ -1595,21 +1724,23 @@
             "aps": "32",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
-                    "level": "5",
-                    "percentage": "8"
+                    "subject": "English First Additional Language",
+                    "level": "4",
+                    "percentage": "58"
                 },
                 {
                     "subject": "Mathematics",
-                    "level": "5",
-                    "percentage": "8"
+                    "level": "4",
+                    "percentage": "58"
                 },
                 {
                     "subject": "Physical Sciences",
-                    "level": "5",
-                    "percentage": "8"
+                    "level": "4",
+                    "percentage": "58"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: 58%, Mathematics: 58%, Physical Sciences: 58% Extended programme designed for students who, due to exceptional circumstances, may benefit from additional academic support."
         },
         {
             "course_name": "Bachelor of Science in Geology",
@@ -1618,21 +1749,23 @@
             "aps": "34",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Physical Sciences",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: Level 5, Mathematics: Level 5, Physical Sciences: Level 5 Suggested second-choice programmes: Bachelor of Science in Environmental and Engineering Geology, Bachelor of Science in Physics and Bachelor of Science in Agriculture in Applied Plant and Soil Sciences."
         },
         {
             "course_name": "Bachelor of Science in Human Physiology",
@@ -1641,21 +1774,23 @@
             "aps": "32",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Physical Sciences",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: Level 5, Mathematics: Level 5, Physical Sciences: Level 5 Suggested second-choice programmes: Any of the programmes listed in the biological sciences programmes."
         },
         {
             "course_name": "Bachelor of Science in Actuarial and Financial Mathematics",
@@ -1664,16 +1799,18 @@
             "aps": "36",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "7",
-                    "percentage": ""
+                    "percentage": "80"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: Level 5, Mathematics: Level 7 Suggested second-choice programme: Bachelor of Science in Mathematical Statistics."
         },
         {
             "course_name": "Bachelor of Science in Food Science",
@@ -1682,21 +1819,23 @@
             "aps": "32",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Physical Sciences",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: Level 5, Mathematics: Level 5, Physical Sciences: Level 5 Suggested second-choice programmes: Bachelor of Science in Food Management Option: Nutritional Science."
         },
         {
             "course_name": "Bachelor of Science in Ecology",
@@ -1705,21 +1844,23 @@
             "aps": "32",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Physical Sciences",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: Level 5, Mathematics: Level 5, Physical Sciences: Level 5 Suggested second-choice programmes: Any of the programmes listed in the biological or agricultural and food sciences programmes."
         },
         {
             "course_name": "Bachelor of Science in Medical Sciences",
@@ -1728,21 +1869,23 @@
             "aps": "32",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Physical Sciences",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: Level 5, Mathematics: Level 5, Physical Sciences: Level 5 Suggested second-choice programmes: Any of the programmes listed in the biological sciences programmes."
         },
         {
             "course_name": "Bachelor of Science in Agriculture in Agricultural Economics in Agribusiness Management",
@@ -1751,21 +1894,23 @@
             "aps": "32",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Physical Sciences",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: Level 5, Mathematics: Level 5, Physical Sciences: Level 5 Suggested second-choice programme: Bachelor of Commerce specialising in Agribusiness Management."
         },
         {
             "course_name": "Bachelor of Science in Ecology (Four-year programme)",
@@ -1774,21 +1919,23 @@
             "aps": "30",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
-                    "level": "5",
-                    "percentage": "8"
+                    "subject": "English First Additional Language",
+                    "level": "4",
+                    "percentage": "58"
                 },
                 {
                     "subject": "Mathematics",
-                    "level": "5",
-                    "percentage": "8"
+                    "level": "4",
+                    "percentage": "58"
                 },
                 {
                     "subject": "Physical Sciences",
-                    "level": "5",
-                    "percentage": "8"
+                    "level": "4",
+                    "percentage": "58"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: 58%, Mathematics: 58%, Physical Sciences: 58% Extended programme designed for students who, due to exceptional circumstances, may benefit from additional academic support."
         },
         {
             "course_name": "Bachelor of Science in Biochemistry",
@@ -1797,21 +1944,23 @@
             "aps": "32",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Physical Sciences",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: Level 5, Mathematics: Level 5, Physical Sciences: Level 5 Suggested second-choice programmes: Any of the programmes listed in the biological or agricultural and food sciences programmes and Bachelor of Science in Chemistry."
         },
         {
             "course_name": "Bachelor of Science in Human Physiology, Genetics and Psychology",
@@ -1820,21 +1969,23 @@
             "aps": "32",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Physical Sciences",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: Level 5, Mathematics: Level 5, Physical Sciences: Level 5 Suggested second-choice programmes: Any of the programmes listed in the biological sciences programmes."
         },
         {
             "course_name": "Bachelor of Science in Agriculture in Applied Plant and Soil Sciences (Five-year programme)",
@@ -1843,21 +1994,23 @@
             "aps": "30",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
-                    "level": "5",
-                    "percentage": "8"
+                    "subject": "English First Additional Language",
+                    "level": "4",
+                    "percentage": "58"
                 },
                 {
                     "subject": "Mathematics",
-                    "level": "5",
-                    "percentage": "8"
+                    "level": "4",
+                    "percentage": "58"
                 },
                 {
                     "subject": "Physical Sciences",
-                    "level": "5",
-                    "percentage": "8"
+                    "level": "4",
+                    "percentage": "58"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: 58%, Mathematics: 58%, Physical Sciences: 58% Extended programme designed for students who, due to exceptional circumstances, may benefit from additional academic support."
         },
         {
             "course_name": "Bachelor of Consumer Science specialising in Clothing Retail Management",
@@ -1866,16 +2019,18 @@
             "aps": "28",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "4",
-                    "percentage": ""
+                    "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: Level 5, Mathematics: Level 4 Suggested second-choice programme: Bachelor of Consumer Science specialising in Food Management."
         },
         {
             "course_name": "Bachelor of Science in Applied Mathematics",
@@ -1884,16 +2039,18 @@
             "aps": "34",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "6",
-                    "percentage": ""
+                    "percentage": "70"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: Level 5, Mathematics: Level 6 Suggested second-choice programmes for Bachelor of Science in Applied Mathematics: Bachelor of Science in Mathematics and the Bachelor of Education in Senior Phase and Further Education and Training Teaching [Grades 7 to 12] (with elective modules in Physical Sciences or Life Sciences)."
         },
         {
             "course_name": "Bachelor of Science in Entomology",
@@ -1902,21 +2059,23 @@
             "aps": "32",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Physical Sciences",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: Level 5, Mathematics: Level 5, Physical Sciences: Level 5 Suggested second-choice programmes: Any of the programmes listed in the biological or agricultural and food sciences programmes."
         },
         {
             "course_name": "Bachelor of Science in Environmental and Engineering Geology",
@@ -1925,21 +2084,23 @@
             "aps": "34",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Physical Sciences",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: Level 5, Mathematics: Level 5, Physical Sciences: Level 5 Suggested second-choice programme: Bachelor of Science in Geology."
         },
         {
             "course_name": "Bachelor of Science in Geoinformatics (Four-year programme)",
@@ -1948,21 +2109,23 @@
             "aps": "32",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
-                    "level": "5",
-                    "percentage": "8"
+                    "subject": "English First Additional Language",
+                    "level": "4",
+                    "percentage": "58"
                 },
                 {
                     "subject": "Mathematics",
-                    "level": "5",
-                    "percentage": "8"
+                    "level": "4",
+                    "percentage": "58"
                 },
                 {
                     "subject": "Physical Sciences",
-                    "level": "5",
-                    "percentage": "8"
+                    "level": "4",
+                    "percentage": "58"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: 58%, Mathematics: 58%, Physical Sciences: 58% Extended programme designed for students who, due to exceptional circumstances, may benefit from additional academic support."
         },
         {
             "course_name": "Bachelor of Science in Geography Option: Geography and Environmental Science",
@@ -1971,21 +2134,23 @@
             "aps": "34",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Physical Sciences",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: Level 5, Mathematics: Level 5, Physical Sciences: Level 5 Suggested second-choice programme: Bachelor of Science in Meteorology."
         },
         {
             "course_name": "Bachelor of Science in Physics (Four-year programme)",
@@ -1994,21 +2159,23 @@
             "aps": "32",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
-                    "level": "5",
-                    "percentage": "8"
+                    "subject": "English First Additional Language",
+                    "level": "4",
+                    "percentage": "58"
                 },
                 {
                     "subject": "Mathematics",
-                    "level": "5",
-                    "percentage": "8"
+                    "level": "4",
+                    "percentage": "58"
                 },
                 {
                     "subject": "Physical Sciences",
-                    "level": "5",
-                    "percentage": "8"
+                    "level": "4",
+                    "percentage": "58"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: 58%, Mathematics: 58%, Physical Sciences: 58% Extended programme designed for students who, due to exceptional circumstances, may benefit from additional academic support."
         },
         {
             "course_name": "Bachelor of Science in Zoology",
@@ -2017,21 +2184,23 @@
             "aps": "32",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Physical Sciences",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: Level 5, Mathematics: Level 5, Physical Sciences: Level 5 Suggested second-choice programmes: Any of the programmes listed in the biological or agricultural and food sciences programmes."
         },
         {
             "course_name": "Bachelor of Science in Human Genetics",
@@ -2040,21 +2209,23 @@
             "aps": "32",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Physical Sciences",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: Level 5, Mathematics: Level 5, Physical Sciences: Level 5 Suggested second-choice programmes: Any of the programmes listed in the biological sciences programmes."
         },
         {
             "course_name": "Bachelor of Science in Biotechnology",
@@ -2063,21 +2234,23 @@
             "aps": "32",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Physical Sciences",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: Level 5, Mathematics: Level 5, Physical Sciences: Level 5 For advice on a second-choice programme, please consult a student advisor. To make an appointment, send an email to [email protected]."
         },
         {
             "course_name": "Bachelor of Science in Agriculture in Plant Pathology (Five-year programme)",
@@ -2086,21 +2259,23 @@
             "aps": "30",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
-                    "level": "5",
-                    "percentage": "8"
+                    "subject": "English First Additional Language",
+                    "level": "4",
+                    "percentage": "58"
                 },
                 {
                     "subject": "Mathematics",
-                    "level": "5",
-                    "percentage": "8"
+                    "level": "4",
+                    "percentage": "58"
                 },
                 {
                     "subject": "Physical Sciences",
-                    "level": "5",
-                    "percentage": "8"
+                    "level": "4",
+                    "percentage": "58"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: 58%, Mathematics: 58%, Physical Sciences: 58% Extended programme designed for students who, due to exceptional circumstances, may benefit from additional academic support."
         },
         {
             "course_name": "Bachelor of Science in Food Management Option: Culinary Science",
@@ -2109,21 +2284,23 @@
             "aps": "32",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Physical Sciences",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: Level 5, Mathematics: Level 5, Physical Sciences: Level 5 Suggested second-choice programmes: Bachelor of Science in Food Science and Bachelor of Science in Food Management Option: Nutritional Science."
         },
         {
             "course_name": "Bachelor of Science in Geoinformatics",
@@ -2132,21 +2309,23 @@
             "aps": "34",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Physical Sciences",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: Level 5, Mathematics: Level 5, Physical Sciences: Level 5 Suggested second-choice programme: Bachelor of Science in Geography Option: Geography and Environmental Science."
         },
         {
             "course_name": "Bachelor of Science in Chemistry",
@@ -2155,21 +2334,23 @@
             "aps": "34",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Physical Sciences",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: Level 5, Mathematics: Level 5, Physical Sciences: Level 5 Suggested second-choice programmes: Bachelor of Science in Biochemistry and the Bachelor of Education in Senior Phase and Further Education and Training Teaching [Grades 7 to 12] (with elective modules in Physical Sciences or Life Sciences)."
         },
         {
             "course_name": "Bachelor of Science in Food Management Option: Nutritional Science",
@@ -2178,21 +2359,23 @@
             "aps": "32",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Physical Sciences",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: Level 5, Mathematics: Level 5, Physical Sciences: Level 5 Interfaculty programme between the Faculty of Natural and Agricultural Sciences and the Faculty of Health Sciences. Suggested second-choice programmes: Bachelor of Science in Food Science, Bachelor of Science in Biochemistry and Bachelor of Science in Microbiology."
         },
         {
             "course_name": "Bachelor of Science in Mathematics",
@@ -2201,16 +2384,18 @@
             "aps": "34",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "6",
-                    "percentage": ""
+                    "percentage": "70"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: Level 5, Mathematics: Level 6 Suggested second-choice programme for Bachelor of Science in Mathematics: Bachelor of Science in Physics."
         },
         {
             "course_name": "Bachelor of Science in Agriculture in Animal Science",
@@ -2219,21 +2404,23 @@
             "aps": "32",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Physical Sciences",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: Level 5, Mathematics: Level 5, Physical Sciences: Level 5 Suggested second-choice programmes: Bachelor of Science in Zoology."
         },
         {
             "course_name": "Bachelor of Science in Chemistry (Four-year programme)",
@@ -2242,21 +2429,23 @@
             "aps": "32",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
-                    "level": "5",
-                    "percentage": "8"
+                    "subject": "English First Additional Language",
+                    "level": "4",
+                    "percentage": "58"
                 },
                 {
                     "subject": "Mathematics",
-                    "level": "5",
-                    "percentage": "8"
+                    "level": "4",
+                    "percentage": "58"
                 },
                 {
                     "subject": "Physical Sciences",
-                    "level": "5",
-                    "percentage": "8"
+                    "level": "4",
+                    "percentage": "58"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: 58%, Mathematics: 58%, Physical Sciences: 58% Extended programme designed for students who, due to exceptional circumstances, may benefit from additional academic support."
         },
         {
             "course_name": "Bachelor of Science in Microbiology",
@@ -2265,21 +2454,23 @@
             "aps": "32",
             "required_subjects": [
                 {
-                    "subject": "English Home Language or English First Additional Language",
+                    "subject": "English First Additional Language",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Mathematics",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 },
                 {
                     "subject": "Physical Sciences",
                     "level": "5",
-                    "percentage": ""
+                    "percentage": "60"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Home Language or English First Additional Language: Level 5, Mathematics: Level 5, Physical Sciences: Level 5 Suggested second-choice programmes: Any of the programmes listed in the biological or agricultural and food sciences programmes."
         }
     ]
 }

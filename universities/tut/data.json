@@ -1,1229 +1,469 @@
 {
-    "FACULTY OF SCIENCE": [
+    "Faculty of Science": [
         {
             "course_name": "BHSci (Medical Laboratory Science)",
             "course_code": "",
-            "duration": "4",
+            "duration": "",
             "aps": "24",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Physical Sciences or Technical Sciences",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Life Sciences",
-                    "level": "4",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 4), Physical Sciences or Technical Sciences (Level 4), Life Sciences (Level 4)"
         },
         {
             "course_name": "Dip (Geology)",
             "course_code": "",
-            "duration": "3",
+            "duration": "",
             "aps": "21",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Physical Sciences or Technical Sciences",
-                    "level": "4",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 4), Physical Sciences or Technical Sciences (Level 4)"
         },
         {
             "course_name": "Dip (Biotechnology)",
             "course_code": "",
-            "duration": "3",
+            "duration": "",
             "aps": "24",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Physical Sciences or Technical Sciences",
-                    "level": "3",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Life Sciences",
-                    "level": "4",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 4), Physical Sciences or Technical Sciences (Level 3), Life Sciences (Level 4)"
         },
         {
             "course_name": "Dip (Equine Science)",
             "course_code": "",
-            "duration": "3",
+            "duration": "",
             "aps": "19",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics",
-                    "level": "3",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Physical Science",
-                    "level": "3",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 3), Physical Science (Level 3)"
         },
         {
             "course_name": "Dip (Horticulture)",
             "course_code": "",
-            "duration": "3",
+            "duration": "",
             "aps": "25",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics or Mathematical Literacy (Level",
-                    "level": "3",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Life Sciences or Physical Sciences or Technical Sciences",
-                    "level": "3",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics or Mathematical Literacy (Level 3/4), Life Sciences or Physical Sciences or Technical Sciences (Level 3) APS is 25 with Mathematics or Technical Mathematics, or 26 with Mathematical Literacy."
         },
         {
             "course_name": "BEnvironmental Health",
             "course_code": "",
-            "duration": "4",
+            "duration": "",
             "aps": "24",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Physical Sciences or Technical Sciences",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Life Sciences",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Two other subjects",
-                    "level": "4",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 4), Physical Sciences or Technical Sciences (Level 4), Life Sciences (Level 4), Two other subjects (Level 4)"
         },
         {
             "course_name": "HCert (Resource and Waste Management)",
             "course_code": "",
-            "duration": "1",
+            "duration": "",
             "aps": "18",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "3",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics (Level 3) or Mathematical Literacy",
-                    "level": "6",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English (Level 3), Mathematics or Technical Mathematics (Level 3) or Mathematical Literacy (Level 6) APS is 18 with Mathematics or Technical Mathematics, or 21 with Mathematical Literacy."
         },
         {
             "course_name": "BRad (Diagnostic) / Bachelor of Radiography in Diagnostics",
             "course_code": "",
-            "duration": "4",
+            "duration": "",
             "aps": "24",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Physical Sciences or Technical Sciences",
-                    "level": "4",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 4), Physical Sciences or Technical Sciences (Level 4)"
         },
         {
             "course_name": "HCert (Dental Assisting)",
             "course_code": "",
-            "duration": "1",
+            "duration": "",
             "aps": "20",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics (Level 3) or Mathematical Literacy",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Any other additional subjects",
-                    "level": "3",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English (Level 4), Mathematics (Level 3) or Mathematical Literacy (Level 4), Any other additional subjects (Level 3)"
         },
         {
             "course_name": "Dip (Fire Technology)",
             "course_code": "",
-            "duration": "3",
+            "duration": "",
             "aps": "",
-            "required_subjects": [
-                {
-                    "subject": "A National Senior Certificate with a bachelor's degree or a diploma endorsement",
-                    "level": "",
-                    "percentage": ""
-                },
-                {
-                    "subject": "an equivalent qualification",
-                    "level": "",
-                    "percentage": ""
-                },
-                {
-                    "subject": "three years' relevant work experience",
-                    "level": "",
-                    "percentage": ""
-                },
-                {
-                    "subject": "HAZMAT Awareness",
-                    "level": "",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Fire Fighter I",
-                    "level": "",
-                    "percentage": ""
-                },
-                {
-                    "subject": "HAZMAT Operational",
-                    "level": "",
-                    "percentage": ""
-                },
-                {
-                    "subject": "and Fire Fighter II certificates",
-                    "level": "",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Applicants must submit proof of employment in the form of an official letter from the employer",
-                    "level": "",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [
+                "A National Senior Certificate with a bachelor's degree or a diploma endorsement, or an equivalent qualification and three years' relevant work experience, HAZMAT Awareness, Fire Fighter I, HAZMAT Operational, and Fire Fighter II certificates",
+                "Applicants must submit proof of employment in the form of an official letter from the employer",
+                "APS not applicable; selection is based on specific qualifications and work experience"
+            ],
+            "rawRequirements": "A National Senior Certificate with a bachelor's degree or a diploma endorsement, or an equivalent qualification and three years' relevant work experience, HAZMAT Awareness, Fire Fighter I, HAZMAT Operational, and Fire Fighter II certificates. Applicants must submit proof of employment in the form of an official letter from the employer. Only offered to Fire and Rescue Services personnel. APS not applicable; selection is based on specific qualifications and work experience."
         },
         {
             "course_name": "Dip (Analytical Chemistry)",
             "course_code": "",
-            "duration": "3",
+            "duration": "",
             "aps": "21",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Physical Sciences or Technical Sciences",
-                    "level": "4",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 4), Physical Sciences or Technical Sciences (Level 4)"
         },
         {
             "course_name": "Dip (Kinesiology and Coaching Science)",
             "course_code": "",
-            "duration": "3",
+            "duration": "",
             "aps": "24",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "3",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics or Mathematical Literacy (Level",
-                    "level": "3",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Life Sciences",
-                    "level": "3",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English (Level 3), Mathematics or Technical Mathematics or Mathematical Literacy (Level 3/4), Life Sciences (Level 3)"
         },
         {
             "course_name": "BHSci (Clinical Technology)",
             "course_code": "",
-            "duration": "4",
+            "duration": "",
             "aps": "24",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Physical Sciences or Technical Sciences",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Life Sciences",
-                    "level": "4",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 4), Physical Sciences or Technical Sciences (Level 4), Life Sciences (Level 4)"
         },
         {
             "course_name": "BHSci (Medical Orthotics and Prosthetics)",
             "course_code": "",
-            "duration": "4",
+            "duration": "",
             "aps": "24",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Life Sciences",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Physical Sciences or Technical Sciences",
-                    "level": "4",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 4), Life Sciences (Level 4), Physical Sciences or Technical Sciences (Level 4)"
         },
         {
             "course_name": "Dip (Food Technology)",
             "course_code": "",
-            "duration": "3",
+            "duration": "",
             "aps": "24",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Physical Sciences or Technical Sciences",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Life Sciences",
-                    "level": "3",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 4), Physical Sciences or Technical Sciences (Level 4), Life Sciences (Level 3)"
         },
         {
             "course_name": "HCert (Water Treatment)",
             "course_code": "",
-            "duration": "1",
+            "duration": "",
             "aps": "18",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "3",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics (Level 3) or Mathematical Literacy",
-                    "level": "6",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Physical Sciences or Technical Sciences",
-                    "level": "3",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English (Level 3), Mathematics or Technical Mathematics (Level 3) or Mathematical Literacy (Level 6), Physical Sciences or Technical Sciences (Level 3) APS is 18 with Mathematics or Technical Mathematics, or 21 with Mathematical Literacy."
         },
         {
             "course_name": "BSc (Industrial Chemistry)",
             "course_code": "",
-            "duration": "4",
+            "duration": "",
             "aps": "24",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "5",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Physical Sciences",
-                    "level": "5",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English (Level 4), Mathematics (Level 5), Physical Sciences (Level 5)"
         },
         {
             "course_name": "BHSci (Biokinetics)",
             "course_code": "",
-            "duration": "4",
+            "duration": "",
             "aps": "24",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Physical Sciences or Technical Science",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Life Sciences",
-                    "level": "4",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 4), Physical Sciences or Technical Science (Level 4), Life Sciences (Level 4)"
         },
         {
             "course_name": "Dip (Somatic Therapy)",
             "course_code": "",
-            "duration": "3",
+            "duration": "",
             "aps": "22",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics (Level 4) or Mathematical Literacy",
-                    "level": "5",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Life Sciences",
-                    "level": "4",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 4) or Mathematical Literacy (Level 5), Life Sciences (Level 4) APS is 22 with Mathematics or Technical Sciences, or 23 with Mathematical Literacy."
         },
         {
             "course_name": "Dip (Nature Conservation)",
             "course_code": "",
-            "duration": "3",
+            "duration": "",
             "aps": "24",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics or Mathematical Literacy (Level",
-                    "level": "3",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics or Mathematical Literacy (Level 3/4) APS is 24 with Mathematics or Technical Mathematics, or 25 with Mathematical Literacy."
         },
         {
             "course_name": "Dip (Crop Production)",
             "course_code": "",
-            "duration": "3",
+            "duration": "",
             "aps": "19",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics (Level 3) or Mathematical Literacy",
-                    "level": "4",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 3) or Mathematical Literacy (Level 4) APS is 19 with Mathematics or Technical Mathematics, or 20 with Mathematical Literacy."
         },
         {
             "course_name": "BHSci (Veterinary Technology)",
             "course_code": "",
-            "duration": "4",
+            "duration": "",
             "aps": "24",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Physical Sciences or Technical Sciences",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Life Sciences or Agricultural Sciences",
-                    "level": "4",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 4), Physical Sciences or Technical Sciences (Level 4), Life Sciences or Agricultural Sciences (Level 4)"
         },
         {
             "course_name": "Dip (Environmental Sciences)",
             "course_code": "",
-            "duration": "3",
+            "duration": "",
             "aps": "24",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Physical Sciences or Technical Sciences",
-                    "level": "4",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 4), Physical Sciences or Technical Sciences (Level 4)"
         },
         {
             "course_name": "Dip (Wildlife Management)",
             "course_code": "",
-            "duration": "3",
+            "duration": "",
             "aps": "24",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics or Mathematical Literacy (Level",
-                    "level": "3",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics or Mathematical Literacy (Level 3/4) APS is 24 with Mathematics or Technical Mathematics, or 25 with Mathematical Literacy."
         },
         {
             "course_name": "BNursing",
             "course_code": "",
-            "duration": "4",
+            "duration": "",
             "aps": "27",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Life Sciences",
-                    "level": "4",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 4), Life Sciences (Level 4)"
         },
         {
             "course_name": "Dip (Animal Sciences)",
             "course_code": "",
-            "duration": "3",
+            "duration": "",
             "aps": "19",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics",
-                    "level": "3",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Physical Science",
-                    "level": "3",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 3), Physical Science (Level 3)"
         },
         {
             "course_name": "Dip (Industrial Physics)",
             "course_code": "",
-            "duration": "3",
+            "duration": "",
             "aps": "21",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Physical Sciences or Technical Sciences",
-                    "level": "4",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 4), Physical Sciences or Technical Sciences (Level 4)"
         },
         {
             "course_name": "BPharm / Bachelor of Pharmacy",
             "course_code": "",
-            "duration": "4",
+            "duration": "",
             "aps": "24",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Physical Sciences or Technical Sciences",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Life Sciences",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Two other subjects",
-                    "level": "4",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 4), Physical Sciences or Technical Sciences (Level 4), Life Sciences (Level 4), Two other subjects (Level 4)"
         },
         {
             "course_name": "Dip (Water Science and Technology)",
             "course_code": "",
-            "duration": "3",
+            "duration": "",
             "aps": "21",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Physical Sciences or Technical Sciences",
-                    "level": "4",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 4), Physical Sciences or Technical Sciences (Level 4)"
         },
         {
             "course_name": "Dip (Landscape Technology)",
             "course_code": "",
-            "duration": "3",
+            "duration": "",
             "aps": "25",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics or Mathematical Literacy (Level",
-                    "level": "3",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Life Sciences or Physical Sciences or Technical Sciences",
-                    "level": "3",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics or Mathematical Literacy (Level 3/4), Life Sciences or Physical Sciences or Technical Sciences (Level 3) APS is 25 with Mathematics or Technical Mathematics, or 26 with Mathematical Literacy."
         }
     ],
-    "FACULTY OF ENGINEERING & THE BUILT ENVIRONMENT": [
+    "FACULTY OF ENGINEERING AND THE BUILT ENVIRONMENT": [
         {
             "course_name": "HCert (Mechanical Engineering)",
             "course_code": "",
             "duration": "1",
             "aps": "20",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Physical Sciences or Technical Sciences",
-                    "level": "3",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 4), Physical Sciences or Technical Sciences (Level 3)"
         },
         {
             "course_name": "Dip (Building Science)",
             "course_code": "",
             "duration": "3",
             "aps": "26",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics",
-                    "level": "3",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Physical Sciences or Technical Sciences",
-                    "level": "3",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 3), Physical Sciences or Technical Sciences (Level 3)"
         },
         {
             "course_name": "BEngTech (Mechatronics Engineering)",
             "course_code": "",
             "duration": "3",
             "aps": "28",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics",
-                    "level": "5",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Physical Sciences or Technical Sciences",
-                    "level": "5",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 5), Physical Sciences or Technical Sciences (Level 5)"
         },
         {
             "course_name": "HCert (Construction Engineering: Water and Waste)",
             "course_code": "",
             "duration": "1",
             "aps": "20",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Physical Sciences or Technical Sciences",
-                    "level": "3",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 4), Physical Sciences or Technical Sciences (Level 3)"
         },
         {
             "course_name": "BEngTech (Industrial Engineering)",
             "course_code": "",
             "duration": "3",
             "aps": "28",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics",
-                    "level": "5",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Physical Sciences or Technical Sciences",
-                    "level": "5",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 5), Physical Sciences or Technical Sciences (Level 5)"
         },
         {
             "course_name": "BEngTech (Metallurgical Engineering)",
             "course_code": "",
             "duration": "3",
             "aps": "28",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics",
-                    "level": "5",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Physical Sciences or Technical Sciences",
-                    "level": "5",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 5), Physical Sciences or Technical Sciences (Level 5)"
         },
         {
             "course_name": "BEng (Materials Engineering) (Polymer Technology)",
             "course_code": "",
             "duration": "3",
             "aps": "28",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics",
-                    "level": "5",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Physical Sciences or Technical Sciences",
-                    "level": "5",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 5), Physical Sciences or Technical Sciences (Level 5)"
         },
         {
             "course_name": "Dip (Industrial Design)",
             "course_code": "",
             "duration": "3",
             "aps": "21",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics (Level 3) or Mathematical Literacy",
-                    "level": "4",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 3) or Mathematical Literacy (Level 4)"
         },
         {
             "course_name": "BArch/Bachelor of Architecture",
             "course_code": "",
             "duration": "4",
             "aps": "25",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics or Mathematical Literacy",
-                    "level": "4",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics or Mathematical Literacy (Level 4)"
         },
         {
             "course_name": "BEngTech (Chemical Engineering)",
             "course_code": "",
             "duration": "3",
             "aps": "28",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics",
-                    "level": "5",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Physical Sciences or Technical Sciences",
-                    "level": "5",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 5), Physical Sciences or Technical Sciences (Level 5)"
         },
         {
             "course_name": "HCert (Industrial Engineering)",
             "course_code": "",
             "duration": "1",
             "aps": "20",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Physical Sciences or Technical Sciences",
-                    "level": "3",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 4), Physical Sciences or Technical Sciences (Level 3)"
         },
         {
             "course_name": "BEngTech (Civil Engineering)",
             "course_code": "",
             "duration": "3",
             "aps": "30",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics",
-                    "level": "5",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Physical Sciences or Technical Sciences",
-                    "level": "5",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 5), Physical Sciences or Technical Sciences (Level 5)"
         },
         {
             "course_name": "Dip (Civil Engineering)",
             "course_code": "",
             "duration": "3",
             "aps": "26",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Physical Sciences or Technical Sciences",
-                    "level": "4",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 4), Physical Sciences or Technical Sciences (Level 4)"
         },
         {
             "course_name": "BEngTech (Mechanical Engineering)",
             "course_code": "",
             "duration": "3",
             "aps": "28",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics",
-                    "level": "5",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Physical Sciences or Technical Sciences",
-                    "level": "5",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 5), Physical Sciences or Technical Sciences (Level 5)"
         },
         {
             "course_name": "Dip (Electrical Engineering)",
             "course_code": "",
             "duration": "3",
             "aps": "26",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Physical Sciences or Technical Sciences",
-                    "level": "4",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 4), Physical Sciences or Technical Sciences (Level 4) Also offered at eMalahleni Campus."
         },
         {
             "course_name": "BEngTech (Electrical Engineering)",
             "course_code": "",
             "duration": "3",
             "aps": "30",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics",
-                    "level": "5",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Physical Sciences or Technical Sciences",
-                    "level": "5",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Any three additional subjects",
-                    "level": "4",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 5), Physical Sciences or Technical Sciences (Level 5), Any three additional subjects (Level 4) Also offered at eMalahleni Campus."
         },
         {
             "course_name": "BArch/Bachelor of Architecture (Extended)",
             "course_code": "",
             "duration": "5",
             "aps": "25",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics or Mathematical Literacy",
-                    "level": "4",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics or Mathematical Literacy (Level 4)"
         },
         {
             "course_name": "HCert (Electrical Engineering)",
             "course_code": "",
             "duration": "1",
             "aps": "20",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Physical Sciences or Technical Sciences",
-                    "level": "3",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 4), Physical Sciences or Technical Sciences (Level 3) Also offered at eMalahleni Campus."
         },
         {
             "course_name": "Dip (Geomatics)",
             "course_code": "",
             "duration": "3",
             "aps": "23",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Physical Sciences or Technical Sciences",
-                    "level": "3",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 4), Physical Sciences or Technical Sciences (Level 3)"
         },
         {
             "course_name": "HCert (Construction Engineering: Material Test)",
             "course_code": "",
             "duration": "1",
             "aps": "20",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Physical Sciences or Technical Sciences",
-                    "level": "3",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 4), Physical Sciences or Technical Sciences (Level 3)"
         },
         {
             "course_name": "BGeomatics",
             "course_code": "",
             "duration": "3",
             "aps": "25",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics",
-                    "level": "5",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Physical Sciences or Technical Sciences",
-                    "level": "4",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 5), Physical Sciences or Technical Sciences (Level 4)"
         }
     ],
     "FACULTY OF HUMANITIES": [
@@ -1232,138 +472,64 @@
             "course_code": "",
             "duration": "3",
             "aps": "24",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Level 4"
         },
         {
             "course_name": "BEd (Senior Phase and Further Education and Training Teaching) (Specialisation in Physical Education)",
             "course_code": "",
             "duration": "4",
             "aps": "24",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics or Mathematical Literacy",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Life Sciences",
-                    "level": "4",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Level 4, Mathematics or Technical Mathematics or Mathematical Literacy Level 4, Life Sciences Level 4"
         },
         {
             "course_name": "Dip (Public Affairs) (Admin of State)",
             "course_code": "",
             "duration": "3",
             "aps": "20",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "3",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Mathematical Literacy",
-                    "level": "3",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Level 3, Mathematics or Mathematical Literacy Level 3"
         },
         {
             "course_name": "Dip (Traffic Safety and Municipal Police Management)",
             "course_code": "",
             "duration": "3",
             "aps": "",
-            "required_subjects": [
-                {
-                    "subject": "FOR APPLICANTS WHO ARE EMPLOYED IN A LAW ENFORCEMENT DEPARTMENT: A Senior Certificate or a National Senior Certificate with a bachelor's degree or a diploma endorsement",
-                    "level": "",
-                    "percentage": ""
-                },
-                {
-                    "subject": "and a relevant NQF Level 5 or 6 qualification in the law enforcement environment",
-                    "level": "",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Applicants are also required to have at least five (5) years of confirmed working experience as a law enforcement official",
-                    "level": "",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Proof of employment (in the form of an official letter from the HR division of the department) should be submitted with the application",
-                    "level": "",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [
+                "Applicants are also required to have at least five (5) years of confirmed working experience as a law enforcement official",
+                "Proof of employment (in the form of an official letter from the HR division of the department) should be submitted with the application",
+                "Applicants must have at least five (5) years of confirmed working experience as a law enforcement official",
+                "Proof of employment (in the form of an official letter from the HR division of the department) should be submitted with the application"
+            ],
+            "rawRequirements": "FOR APPLICANTS WHO ARE EMPLOYED IN A LAW ENFORCEMENT DEPARTMENT: A Senior Certificate or a National Senior Certificate with a bachelor's degree or a diploma endorsement, and a relevant NQF Level 5 or 6 qualification in the law enforcement environment. Applicants are also required to have at least five (5) years of confirmed working experience as a law enforcement official. Proof of employment (in the form of an official letter from the HR division of the department) should be submitted with the application. No matric APS calculation. Selection is based on employment and prior qualifications. Applicants must have at least five (5) years of confirmed working experience as a law enforcement official. Proof of employment (in the form of an official letter from the HR division of the department) should be submitted with the application."
         },
         {
             "course_name": "Dip (Adult and Community Education and Training) (Specialisation in Civil Technology)",
             "course_code": "",
             "duration": "3",
             "aps": "22",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Engineering Graphics Design or Mathematics or Technical Mathematics",
-                    "level": "3",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Civil Technology or Physical Science or Technical Science",
-                    "level": "3",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Additional language",
-                    "level": "3",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Level 4, Engineering Graphics Design or Mathematics or Technical Mathematics Level 3, Civil Technology or Physical Science or Technical Science Level 3, Additional language Level 3"
         },
         {
             "course_name": "Dip (Policing)",
             "course_code": "",
             "duration": "3",
             "aps": "",
-            "required_subjects": [
-                {
-                    "subject": "FOR APPLICANTS WHO ARE EMPLOYED IN A LAW ENFORCEMENT DEPARTMENT: A Senior Certificate or a National Senior Certificate with a bachelor's degree or a diploma endorsement",
-                    "level": "",
-                    "percentage": ""
-                },
-                {
-                    "subject": "and a relevant NQF Level 5 or 6 qualification in the law enforcement environment",
-                    "level": "",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Applicants are also required to have at least five (5) years of confirmed working experience as a law enforcement official",
-                    "level": "",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Proof of employment (in the form of an official letter from the HR division of the department) should be submitted with the application",
-                    "level": "",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [
+                "Applicants are also required to have at least five (5) years of confirmed working experience as a law enforcement official",
+                "Proof of employment (in the form of an official letter from the HR division of the department) should be submitted with the application",
+                "Applicants must have at least five (5) years of confirmed working experience as a law enforcement official",
+                "Proof of employment (in the form of an official letter from the HR division of the department) should be submitted with the application"
+            ],
+            "rawRequirements": "FOR APPLICANTS WHO ARE EMPLOYED IN A LAW ENFORCEMENT DEPARTMENT: A Senior Certificate or a National Senior Certificate with a bachelor's degree or a diploma endorsement, and a relevant NQF Level 5 or 6 qualification in the law enforcement environment. Applicants are also required to have at least five (5) years of confirmed working experience as a law enforcement official. Proof of employment (in the form of an official letter from the HR division of the department) should be submitted with the application. No matric APS calculation. Selection is based on employment and prior qualifications. Applicants must have at least five (5) years of confirmed working experience as a law enforcement official. Proof of employment (in the form of an official letter from the HR division of the department) should be submitted with the application."
         },
         {
             "course_name": "BEd (Intermediate Phase Teaching)",
@@ -1372,399 +538,157 @@
             "aps": "25",
             "required_subjects": [
                 {
-                    "subject": "English",
+                    "subject": "One of the following combinations",
                     "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Any other home language offered in the programme",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics Level 4 or Mathematical Literacy",
-                    "level": "5",
-                    "percentage": ""
-                },
-                {
-                    "subject": "One of the following combinations: Life Sciences",
-                    "level": "",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Physical Science Level 4 or History",
-                    "level": "",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Geography",
-                    "level": "4",
-                    "percentage": ""
+                    "percentage": "50"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Level 4, Any other home language offered in the programme Level 4, Mathematics Level 4 or Mathematical Literacy Level 5, One of the following combinations: Life Sciences and Physical Science Level 4 or History and Geography Level 4"
         },
         {
             "course_name": "BEd (Senior Phase and Further Education and Training Teaching) (Specialisation in Technology)",
             "course_code": "",
             "duration": "4",
             "aps": "24",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics and/or Civil Technology (Civil Service/Construction/Woodworking) and/or Electrical Technology (Digital Systems/Electronics/Power Systems) and/or Mechanical Technology (Automotive/Fitting",
-                    "level": "",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Machining/Welding",
-                    "level": "",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Metal Work) and/or Engineering Graphics",
-                    "level": "",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Design and/or Physical Sciences or Technical Sciences",
-                    "level": "4",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Level 4, Mathematics or Technical Mathematics and/or Civil Technology (Civil Service/Construction/Woodworking) and/or Electrical Technology (Digital Systems/Electronics/Power Systems) and/or Mechanical Technology (Automotive/Fitting and Machining/Welding and Metal Work) and/or Engineering Graphics and Design and/or Physical Sciences or Technical Sciences Level 4"
         },
         {
             "course_name": "BEd (Senior Phase and Further Education and Training Teaching) (Specialisation in Consumer Sciences)",
             "course_code": "",
             "duration": "4",
             "aps": "24",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics or Mathematical Literacy",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Consumer Studies or Hospitality Studies or Tourism",
-                    "level": "4",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Level 4, Mathematics or Technical Mathematics or Mathematical Literacy Level 4, Consumer Studies or Hospitality Studies or Tourism Level 4"
         },
         {
             "course_name": "Dip (Language Practice)",
             "course_code": "",
             "duration": "3",
             "aps": "20",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Any other official South African language offered in the programme",
-                    "level": "5",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Level 4, Any other official South African language offered in the programme Level 5"
         },
         {
             "course_name": "BEd (Senior Phase and Further Education and Training Teaching) (Specialisation in Mathematics)",
             "course_code": "",
             "duration": "4",
             "aps": "24",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Life Sciences Level 4 or Mathematics",
-                    "level": "",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Physical Sciences",
-                    "level": "4",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Level 4, Mathematics and Life Sciences Level 4 or Mathematics and Physical Sciences Level 4"
         },
         {
             "course_name": "Dip (Law)",
             "course_code": "",
             "duration": "3",
             "aps": "20",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Level 4"
         },
         {
             "course_name": "Dip (Correctional and Rehabilitation Studies)",
             "course_code": "",
             "duration": "3",
             "aps": "20",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "3",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Mathematical Literacy",
-                    "level": "3",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Level 3, Mathematics or Mathematical Literacy Level 3"
         },
         {
             "course_name": "BEd (Senior Phase and Further Education and Training Teaching) (Specialisation in Agriculture)",
             "course_code": "",
             "duration": "4",
             "aps": "24",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics or Mathematical Literacy",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Agricultural Sciences or Life Sciences",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Agricultural Technology or Physical Sciences or Technical Sciences",
-                    "level": "4",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Level 4, Mathematics or Technical Mathematics or Mathematical Literacy Level 4, Agricultural Sciences or Life Sciences Level 4, Agricultural Technology or Physical Sciences or Technical Sciences Level 4"
         },
         {
             "course_name": "BEd (Senior Phase and Further Education and Training Teaching) (Specialisation in Economic and Management Sciences)",
             "course_code": "",
             "duration": "4",
             "aps": "24",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics or Mathematical Literacy",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Accounting or Business Studies or Economics",
-                    "level": "4",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Level 4, Mathematics or Technical Mathematics or Mathematical Literacy Level 4, Accounting or Business Studies or Economics Level 4"
         },
         {
             "course_name": "Dip (Adult and Community Education and Training) (Specialisation in Electrical and Mechanical)",
             "course_code": "",
             "duration": "3",
             "aps": "22",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics",
-                    "level": "3",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Physical Science or Technical Science",
-                    "level": "3",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Additional language",
-                    "level": "3",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Level 4, Mathematics or Technical Mathematics Level 3, Physical Science or Technical Science Level 3, Additional language Level 3"
         },
         {
             "course_name": "Dip (Public Affairs) (Local Government)",
             "course_code": "",
             "duration": "3",
             "aps": "20",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "3",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Mathematical Literacy",
-                    "level": "3",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Level 3, Mathematics or Mathematical Literacy Level 3"
         },
         {
             "course_name": "BEd (Senior Phase and Further Education and Training Teaching) (Specialisation in Sciences)",
             "course_code": "",
             "duration": "4",
             "aps": "24",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Life Sciences or Physical Sciences",
-                    "level": "4",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Level 4, Mathematics Level 4, Life Sciences or Physical Sciences Level 4"
         },
         {
             "course_name": "BEd (Foundation Phase Teaching)",
             "course_code": "",
             "duration": "4",
             "aps": "25",
-            "required_subjects": [
-                {
-                    "subject": "Home language offered in the programme",
-                    "level": "5",
-                    "percentage": ""
-                },
-                {
-                    "subject": "First additional language",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics Level 4 or Mathematical Literacy",
-                    "level": "5",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "Home language offered in the programme Level 5, First additional language Level 4, Mathematics Level 4 or Mathematical Literacy Level 5"
         },
         {
             "course_name": "BEd (Senior Phase and Further Education and Training Teaching) (Specialisation in Information Technology)",
             "course_code": "",
             "duration": "4",
             "aps": "24",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics or Information Technology",
-                    "level": "4",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Level 4, Mathematics or Technical Mathematics or Information Technology Level 4"
         },
         {
             "course_name": "Dip (Legal Support)",
             "course_code": "",
             "duration": "3",
             "aps": "20",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Any other additional language",
-                    "level": "3",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Level 4, Any other additional language Level 3"
         },
         {
             "course_name": "Dip (Adult and Community Education and Training) (Specialisation in Consumer Sciences)",
             "course_code": "",
             "duration": "3",
             "aps": "22",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics or Mathematical Literacy",
-                    "level": "3",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Additional language",
-                    "level": "3",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Level 4, Mathematics or Technical Mathematics or Mathematical Literacy Level 3, Additional language Level 3"
         },
         {
             "course_name": "Dip (Integrated Communication)",
             "course_code": "",
             "duration": "3",
             "aps": "20",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics or Engineering Mathematics N3",
-                    "level": "",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematical Literacy",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Preference will be given to applicants with a score of 5 or more for English",
-                    "level": "",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English Level 4, Mathematics or Technical Mathematics or Engineering Mathematics N3, or Mathematical Literacy Level 4. Preference will be given to applicants with a score of 5 or more for English. APS of 20 with Mathematics or Technical Mathematics or Engineering Mathematics N3. APS of 21 with Mathematical Literacy. Preference will be given to applicants with a score of 5 or more for English."
         }
     ],
     "FACULTY OF MANAGEMENT SCIENCES": [
@@ -1777,14 +701,28 @@
                 {
                     "subject": "English",
                     "level": "4",
-                    "percentage": ""
+                    "percentage": "50"
                 },
-                {
-                    "subject": "Mathematics or Technical Mathematics or Mathematical Literacy",
-                    "level": "3",
-                    "percentage": ""
-                }
-            ]
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English: 4, Mathematics or Technical Mathematics or Mathematical Literacy: 3. Minimum APS: 24. Recommended subjects: Accounting, Business Studies and Economics. Closing date for applications: 30/9."
         },
         {
             "course_name": "Dip (Food Operations Management)",
@@ -1795,14 +733,28 @@
                 {
                     "subject": "English",
                     "level": "3",
-                    "percentage": ""
+                    "percentage": "40"
                 },
-                {
-                    "subject": "Mathematics or Technical Mathematics or Mathematical Literacy",
-                    "level": "3",
-                    "percentage": ""
-                }
-            ]
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English: 3, Mathematics or Technical Mathematics or Mathematical Literacy: 3. Minimum APS: 24. No recommended subjects listed. Closing date for applications: 30/9."
         },
         {
             "course_name": "Dip (Marketing)",
@@ -1813,14 +765,28 @@
                 {
                     "subject": "English",
                     "level": "4",
-                    "percentage": ""
+                    "percentage": "50"
                 },
-                {
-                    "subject": "Mathematics or Technical Mathematics or Mathematical Literacy",
-                    "level": "3",
-                    "percentage": ""
-                }
-            ]
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English: 4, Mathematics or Technical Mathematics or Mathematical Literacy: 3. Minimum APS: 24. Also offered at Mbombela (M) campus. Recommended subjects: Accounting, Business Studies and Economics. Closing date for applications: 30/9."
         },
         {
             "course_name": "Dip (Operations Management)",
@@ -1831,14 +797,28 @@
                 {
                     "subject": "English",
                     "level": "3",
-                    "percentage": ""
+                    "percentage": "40"
                 },
-                {
-                    "subject": "Mathematics or Technical Mathematics or Mathematical Literacy",
-                    "level": "3",
-                    "percentage": ""
-                }
-            ]
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English: 3, Mathematics or Technical Mathematics or Mathematical Literacy: 3. Minimum APS: 24. No recommended subjects listed. Closing date for applications: 30/9."
         },
         {
             "course_name": "Dip (Entrepreneurship)",
@@ -1849,14 +829,28 @@
                 {
                     "subject": "English",
                     "level": "4",
-                    "percentage": ""
+                    "percentage": "50"
                 },
-                {
-                    "subject": "Mathematics or Technical Mathematics or Mathematical Literacy",
-                    "level": "3",
-                    "percentage": ""
-                }
-            ]
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English: 4, Mathematics or Technical Mathematics or Mathematical Literacy: 3. Minimum APS: 24. Also offered at eMalahleni (E) and Polokwane (Po) campuses. Recommended subjects: Commercial subjects. Closing date for applications: 30/9."
         },
         {
             "course_name": "Dip (Tourism Management)",
@@ -1867,14 +861,28 @@
                 {
                     "subject": "English",
                     "level": "4",
-                    "percentage": ""
+                    "percentage": "50"
                 },
-                {
-                    "subject": "Mathematics or Technical Mathematics or Mathematical Literacy",
-                    "level": "3",
-                    "percentage": ""
-                }
-            ]
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English: 4, Mathematics or Technical Mathematics or Mathematical Literacy: 3. Minimum APS: 24. Recommended subjects: Business Studies, Geography, Hospitality Studies and Travel and Tourism. Closing date for applications: 30/9."
         },
         {
             "course_name": "Dip (Contact Centre Management)",
@@ -1885,14 +893,28 @@
                 {
                     "subject": "English",
                     "level": "4",
-                    "percentage": ""
+                    "percentage": "50"
                 },
-                {
-                    "subject": "Mathematics or Technical Mathematics or Mathematical Literacy",
-                    "level": "3",
-                    "percentage": ""
-                }
-            ]
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English: 4, Mathematics or Technical Mathematics or Mathematical Literacy: 3. Minimum APS: 24. No recommended subjects listed. Closing date for applications: 30/9."
         },
         {
             "course_name": "HCert (Contact Centre Management) (Online presentation)",
@@ -1903,9 +925,11 @@
                 {
                     "subject": "English",
                     "level": "3",
-                    "percentage": ""
+                    "percentage": "40"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English: 3. Minimum APS: 20. This programme is presented online. No recommended subjects listed. Closing date for applications: 30/9."
         },
         {
             "course_name": "HCert (Administrative Information Management) (Online presentation)",
@@ -1916,9 +940,11 @@
                 {
                     "subject": "English",
                     "level": "3",
-                    "percentage": ""
+                    "percentage": "40"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English: 3. Minimum APS: 20. This programme is presented online. No recommended subjects listed. Closing date for applications: 30/9."
         },
         {
             "course_name": "Dip (Ecotourism Management) (Only Mbombela Campus)",
@@ -1929,14 +955,28 @@
                 {
                     "subject": "English",
                     "level": "4",
-                    "percentage": ""
+                    "percentage": "50"
                 },
-                {
-                    "subject": "Mathematics or Technical Mathematics or Mathematical Literacy",
-                    "level": "3",
-                    "percentage": ""
-                }
-            ]
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English: 4, Mathematics or Technical Mathematics or Mathematical Literacy: 3. Minimum APS: 24. Recommended subjects: Business Studies, Geography, Hospitality Studies, Life Sciences and Tourism. Closing date for applications: 30/9."
         },
         {
             "course_name": "Dip (Human Resource Management)",
@@ -1947,14 +987,28 @@
                 {
                     "subject": "English",
                     "level": "4",
-                    "percentage": ""
+                    "percentage": "50"
                 },
-                {
-                    "subject": "Mathematics or Technical Mathematics or Mathematical Literacy",
-                    "level": "3",
-                    "percentage": ""
-                }
-            ]
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English: 4, Mathematics or Technical Mathematics or Mathematical Literacy: 3. Minimum APS: 24. Also offered at eMalahleni (E) and Polokwane (Po) campuses. No recommended subjects listed. Closing date for applications: 30/9."
         },
         {
             "course_name": "Dip (Credit Management)",
@@ -1965,19 +1019,33 @@
                 {
                     "subject": "English",
                     "level": "4",
-                    "percentage": ""
+                    "percentage": "50"
                 },
-                {
-                    "subject": "Mathematics or Technical Mathematics or Mathematical Literacy",
-                    "level": "3",
-                    "percentage": ""
-                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
                 {
                     "subject": "Accounting",
                     "level": "3",
-                    "percentage": ""
+                    "percentage": "40"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English: 4, Mathematics or Technical Mathematics or Mathematical Literacy: 3, Accounting: 3. Minimum APS: 24. Recommended subjects: Mathematics and Commercial subjects. Closing date for applications: 30/9."
         },
         {
             "course_name": "Dip (Retail Business Management)",
@@ -1988,14 +1056,28 @@
                 {
                     "subject": "English",
                     "level": "4",
-                    "percentage": ""
+                    "percentage": "50"
                 },
-                {
-                    "subject": "Mathematics or Technical Mathematics or Mathematical Literacy",
-                    "level": "3",
-                    "percentage": ""
-                }
-            ]
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English: 4, Mathematics or Technical Mathematics or Mathematical Literacy: 3. Minimum APS: 24. Also offered as an Online (O) programme. No recommended subjects listed. Closing date for applications: 30/9."
         },
         {
             "course_name": "Dip (Administrative Information Management)",
@@ -2006,14 +1088,28 @@
                 {
                     "subject": "English",
                     "level": "4",
-                    "percentage": ""
+                    "percentage": "50"
                 },
-                {
-                    "subject": "Mathematics or Technical Mathematics or Mathematical Literacy",
-                    "level": "3",
-                    "percentage": ""
-                }
-            ]
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English: 4, Mathematics or Technical Mathematics or Mathematical Literacy: 3. Minimum APS: 24. Also offered at eMalahleni (E) and Polokwane (Po) campuses. No recommended subjects listed. Closing date for applications: 30/9."
         },
         {
             "course_name": "Dip (Supply Chain Management)",
@@ -2024,14 +1120,28 @@
                 {
                     "subject": "English",
                     "level": "4",
-                    "percentage": ""
+                    "percentage": "50"
                 },
-                {
-                    "subject": "Mathematics or Technical Mathematics or Mathematical Literacy",
-                    "level": "3",
-                    "percentage": ""
-                }
-            ]
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English: 4, Mathematics or Technical Mathematics or Mathematical Literacy: 3. Minimum APS: 24. Recommended subjects: Commercial subjects. Closing date for applications: 30/9."
         },
         {
             "course_name": "Dip (Event Management)",
@@ -2042,14 +1152,28 @@
                 {
                     "subject": "English",
                     "level": "4",
-                    "percentage": ""
+                    "percentage": "50"
                 },
-                {
-                    "subject": "Mathematics or Technical Mathematics or Mathematical Literacy",
-                    "level": "3",
-                    "percentage": ""
-                }
-            ]
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English: 4, Mathematics or Technical Mathematics or Mathematical Literacy: 3. Minimum APS: 24. Recommended subjects: Business Studies, Hospitality Studies and Tourism. Closing date for applications: 30/9."
         },
         {
             "course_name": "Dip (Casino Resort Management)",
@@ -2060,14 +1184,28 @@
                 {
                     "subject": "English",
                     "level": "4",
-                    "percentage": ""
+                    "percentage": "50"
                 },
-                {
-                    "subject": "Mathematics or Technical Mathematics or Mathematical Literacy",
-                    "level": "3",
-                    "percentage": ""
-                }
-            ]
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English: 4, Mathematics or Technical Mathematics or Mathematical Literacy: 3. Minimum APS: 24. Recommended subjects: Business Studies, Geography, Hospitality Studies, and Tourism. Closing date for applications: 30/9."
         },
         {
             "course_name": "Dip (Hospitality Management)",
@@ -2078,14 +1216,28 @@
                 {
                     "subject": "English",
                     "level": "3",
-                    "percentage": ""
+                    "percentage": "40"
                 },
-                {
-                    "subject": "Mathematics or Technical Mathematics or Mathematical Literacy",
-                    "level": "3",
-                    "percentage": ""
-                }
-            ]
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English: 3, Mathematics or Technical Mathematics or Mathematical Literacy: 3. Minimum APS: 24. No recommended subjects listed. Closing date for applications: 30/9."
         },
         {
             "course_name": "Dip (Adventure Tourism Management) (Only Mbombela Campus)",
@@ -2096,14 +1248,28 @@
                 {
                     "subject": "English",
                     "level": "4",
-                    "percentage": ""
+                    "percentage": "50"
                 },
-                {
-                    "subject": "Mathematics or Technical Mathematics or Mathematical Literacy",
-                    "level": "3",
-                    "percentage": ""
-                }
-            ]
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English: 4, Mathematics or Technical Mathematics or Mathematical Literacy: 3. Minimum APS: 24. Recommended subjects: Business Studies, Geography and Tourism Studies. Closing date for applications: 30/9."
         },
         {
             "course_name": "Dip (Work Study)",
@@ -2114,14 +1280,28 @@
                 {
                     "subject": "English",
                     "level": "3",
-                    "percentage": ""
+                    "percentage": "40"
                 },
-                {
-                    "subject": "Mathematics or Technical Mathematics or Mathematical Literacy",
-                    "level": "3",
-                    "percentage": ""
-                }
-            ]
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English: 3, Mathematics or Technical Mathematics or Mathematical Literacy: 3. Minimum APS: 24. No recommended subjects listed. Closing date for applications: 30/9."
         }
     ],
     "FACULTY OF ICT": [
@@ -2130,263 +1310,93 @@
             "course_code": "",
             "duration": "3",
             "aps": "26",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics",
-                    "level": "5",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematical Literacy",
-                    "level": "7",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Information Technology",
-                    "level": "",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "Compulsory Subjects: English (Level 4), Mathematics or Technical Mathematics (Level 5), Mathematical Literacy (Level 7). A minimum APS of 26 (with Mathematics or Technical Mathematics) or 28 (with Mathematical Literacy) is required. Recommended Subject: Information Technology. Minimum APS of 26 if Mathematics or Technical Mathematics is taken. Minimum APS of 28 if Mathematical Literacy is taken."
         },
         {
             "course_name": "Dip (Computer Systems Engineering)",
             "course_code": "",
             "duration": "3",
             "aps": "26",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics",
-                    "level": "5",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Physical Sciences or Technical Sciences",
-                    "level": "4",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "Compulsory Subjects: English (Level 4), Mathematics or Technical Mathematics (Level 5), Physical Sciences or Technical Sciences (Level 4). A minimum APS of 26 is required."
         },
         {
             "course_name": "Dip (Computer Systems Engineering) (Extended)",
             "course_code": "",
             "duration": "4",
             "aps": "23",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "3",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Physical Sciences or Technical Sciences",
-                    "level": "3",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "Compulsory Subjects: English (Level 3), Mathematics or Technical Mathematics (Level 4), Physical Sciences or Technical Sciences (Level 3). A minimum APS of 23 is required."
         },
         {
             "course_name": "Dip (Computer Science) (Extended)",
             "course_code": "",
             "duration": "4",
             "aps": "23",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "3",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematical Literacy",
-                    "level": "6",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Information Technology",
-                    "level": "",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "Compulsory Subjects: English (Level 3), Mathematics or Technical Mathematics (Level 4), Mathematical Literacy (Level 6). A minimum APS of 23 (with Mathematics or Technical Mathematics) or 25 (with Mathematical Literacy) is required. Recommended Subject: Information Technology. Minimum APS of 23 if Mathematics or Technical Mathematics is taken. Minimum APS of 25 if Mathematical Literacy is taken."
         },
         {
             "course_name": "Dip (Computer Science)",
             "course_code": "",
             "duration": "3",
             "aps": "26",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics",
-                    "level": "5",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematical Literacy",
-                    "level": "7",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Information Technology",
-                    "level": "",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "Compulsory Subjects: English (Level 4), Mathematics or Technical Mathematics (Level 5), Mathematical Literacy (Level 7). A minimum APS of 26 (with Mathematics or Technical Mathematics) or 28 (with Mathematical Literacy) is required. Recommended Subject: Information Technology. Minimum APS of 26 if Mathematics or Technical Mathematics is taken. Minimum APS of 28 if Mathematical Literacy is taken."
         },
         {
             "course_name": "Dip (Information Technology) (Extended)",
             "course_code": "",
             "duration": "4",
             "aps": "23",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "3",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematical Literacy",
-                    "level": "6",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Physical Science or Technical Science",
-                    "level": "3",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "Compulsory Subjects: English (Level 3), Mathematics or Technical Mathematics (Level 4), Mathematical Literacy (Level 6), Physical Science or Technical Science (Level 3). A minimum APS of 23 (with Mathematics or Technical Mathematics) or 25 (with Mathematical Literacy) is required. Minimum APS of 23 if Mathematics or Technical Mathematics is taken. Minimum APS of 25 if Mathematical Literacy is taken."
         },
         {
             "course_name": "Dip (Information Technology)",
             "course_code": "",
             "duration": "3",
             "aps": "26",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics",
-                    "level": "5",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematical Literacy",
-                    "level": "7",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Physical Science or Technical Science",
-                    "level": "3",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "Compulsory Subjects: English (Level 4), Mathematics or Technical Mathematics (Level 5), Mathematical Literacy (Level 7), Physical Science or Technical Science (Level 3). A minimum APS of 26 (with Mathematics or Technical Mathematics) or 28 (with Mathematical Literacy) is required. Minimum APS of 26 if Mathematics or Technical Mathematics is taken. Minimum APS of 28 if Mathematical Literacy is taken."
         },
         {
             "course_name": "Dip (Informatics) (Extended)",
             "course_code": "",
             "duration": "4",
             "aps": "23",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "3",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematical Literacy",
-                    "level": "6",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "Compulsory Subjects: English (Level 3), Mathematics or Technical Mathematics (Level 4), Mathematical Literacy (Level 6). A minimum APS of 23 (with Mathematics or Technical Mathematics) or 25 (with Mathematical Literacy) is required. Minimum APS of 23 if Mathematics or Technical Mathematics is taken. Minimum APS of 25 if Mathematical Literacy is taken."
         },
         {
             "course_name": "Dip (Informatics)",
             "course_code": "",
             "duration": "3",
             "aps": "26",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics",
-                    "level": "5",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematical Literacy",
-                    "level": "7",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "Compulsory Subjects: English (Level 4), Mathematics or Technical Mathematics (Level 5), Mathematical Literacy (Level 7). A minimum APS of 26 (with Mathematics or Technical Mathematics) or 28 (with Mathematical Literacy) is required. Minimum APS of 26 if Mathematics or Technical Mathematics is taken. Minimum APS of 28 if Mathematical Literacy is taken."
         },
         {
             "course_name": "Dip (Multimedia Computing) (Extended)",
             "course_code": "",
             "duration": "4",
             "aps": "23",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "3",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematical Literacy",
-                    "level": "6",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Information Technology",
-                    "level": "",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "Compulsory Subjects: English (Level 3), Mathematics or Technical Mathematics (Level 4), Mathematical Literacy (Level 6). A minimum APS of 23 (with Mathematics or Technical Mathematics) or 25 (with Mathematical Literacy) is required. Recommended Subject: Information Technology. Minimum APS of 23 if Mathematics or Technical Mathematics is taken. Minimum APS of 25 if Mathematical Literacy is taken."
         }
     ],
-    "FACULTY OF ARTS & DESIGN": [
+    "FACULTY OF ARTS AND DESIGN": [
         {
             "course_name": "Dip (Fine and Applied Arts)",
             "course_code": "",
@@ -2394,11 +1404,13 @@
             "aps": "20",
             "required_subjects": [
                 {
-                    "subject": "English",
-                    "level": "3",
-                    "percentage": ""
+                    "subject": "Application closing date",
+                    "level": "7",
+                    "percentage": "80"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "Compulsory subjects: English (Minimum Admission Level 3) Possible further studies: AdvDip, PGDip, MArt and Design, and DArt and Design: Fine and Applied Arts. Possible careers: Product developer in glass/ceramics/fibre; Designer in glass/ceramics/fibre; Crafter in glass/ceramics/fibre; Painter; Sculptor; Installation artist; Printmaker; Ceramist; Fibre artist; Glass artist; Muralist; Museum/gallery guide; Museum/gallery curator; Illustrator. Application closing date: 31/7."
         },
         {
             "course_name": "Dip (Performing Arts) (Dance)",
@@ -2407,11 +1419,13 @@
             "aps": "20",
             "required_subjects": [
                 {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
+                    "subject": "Application closing date",
+                    "level": "7",
+                    "percentage": "80"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "Compulsory subjects: English (Minimum Admission Level 4) Possible further studies: AdvDip, PGDip, MPerforming Arts, and DPerforming Arts. Possible careers: Choreographer; Creative entrepreneur; Dancer; Dance captain; Performing Arts maker; Performing Arts reviewer; Theatre maker. Application closing date: 31/7."
         },
         {
             "course_name": "Dip (Fashion Design and Technology)",
@@ -2420,11 +1434,13 @@
             "aps": "20",
             "required_subjects": [
                 {
-                    "subject": "English",
-                    "level": "3",
-                    "percentage": ""
+                    "subject": "Application closing date",
+                    "level": "7",
+                    "percentage": "80"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "Compulsory subjects: English (Minimum Admission Level 3) Possible further studies: AdvDip, PGDip, MArt and Design, and DArt and Design: Fashion Design and Technology. Possible careers: Fashion designer; Digital & Manual pattern cutter; Digital & Manual pattern grader; Manual and digital pattern making; Garment technologist; Wardrobe assistant; Visual retail merchandiser; Fashion retail merchandiser; Fashion retail buyer; Fashion entrepreneur. Application closing date: 31/7."
         },
         {
             "course_name": "Dip (Performing Arts) (Technical Theatre and Design)",
@@ -2433,11 +1449,13 @@
             "aps": "20",
             "required_subjects": [
                 {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
+                    "subject": "Application closing date",
+                    "level": "7",
+                    "percentage": "80"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "Compulsory subjects: English (Minimum Admission Level 4) Possible further studies: AdvDip, PGDip, MPerforming Arts, and DPerforming Arts. Possible careers: Actor; Applied Theatre practitioner; Creative entrepreneur; Director; Lighting/sound operator; Media performer (radio and television); Musical Theatre performer; Performing Arts maker; Performing Arts reviewer; Performing Arts technician; Physical Theatre practitioner; Production manager; Scriptwriter; Stage manager; Stage technical crew; Theatre maker; Theatre technician; Voice-over artist. Application closing date: 31/7."
         },
         {
             "course_name": "Dip (Jewellery Design and Manufacture)",
@@ -2446,11 +1464,13 @@
             "aps": "20",
             "required_subjects": [
                 {
-                    "subject": "English",
-                    "level": "3",
-                    "percentage": ""
+                    "subject": "Application closing date",
+                    "level": "7",
+                    "percentage": "80"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "Compulsory subjects: English (Minimum Admission Level 3) Possible further studies: AdvDip, PGDip, MArt and Design, and DArt and Design: Jewellery Design and Manufacture. Possible careers: CAD designer; Advanced bench worker; Product developer; Setter; CAM practitioner; 3D wax printer technician; Artist jeweller; Restorer; Jewellery retailer; Product representative; Caster; Wax carver; Jewellery renderer; Model maker. Application closing date: 31/7."
         },
         {
             "course_name": "Dip (Performing Arts) (Opera)",
@@ -2459,11 +1479,13 @@
             "aps": "20",
             "required_subjects": [
                 {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
+                    "subject": "Application closing date",
+                    "level": "7",
+                    "percentage": "80"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "Compulsory subjects: English (Minimum Admission Level 4) Possible further studies: AdvDip, PGDip, MPerforming Arts, and DPerforming Arts. Possible careers: Choral conductor; Chorus member; Composer; Creative entrepreneur; Film-score composer; Jazz musician; Jingle writer; Music producer; Opera singer; Performing Arts maker; Performing Arts reviewer; Theatre maker. Application closing date: 31/7."
         },
         {
             "course_name": "Dip (Performing Arts) (Jazz Music)",
@@ -2472,11 +1494,13 @@
             "aps": "20",
             "required_subjects": [
                 {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
+                    "subject": "Application closing date",
+                    "level": "7",
+                    "percentage": "80"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "Compulsory subjects: English (Minimum Admission Level 4) Possible further studies: AdvDip, PGDip, MPerforming Arts, and DPerforming Arts. Possible careers: Choral conductor; Chorus member; Composer; Creative entrepreneur; Film-score composer; Jazz musician; Jingle writer; Music producer; Opera singer; Performing Arts maker; Performing Arts reviewer; Theatre maker. Application closing date: 31/7."
         },
         {
             "course_name": "Dip (Interior Design)",
@@ -2485,36 +1509,13 @@
             "aps": "22",
             "required_subjects": [
                 {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Civil Technology",
-                    "level": "",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Design Studies",
-                    "level": "",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Engineering Graphics",
-                    "level": "",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Design",
-                    "level": "",
-                    "percentage": ""
-                },
-                {
-                    "subject": "and Visual Arts",
-                    "level": "",
-                    "percentage": ""
+                    "subject": "Application closing date",
+                    "level": "7",
+                    "percentage": "80"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "Compulsory subjects: English (Minimum Admission Level 4). Recommended subjects: Civil Technology, Design Studies, Engineering Graphics and Design, and Visual Arts. Possible further studies: AdvDip, PGDip, MArt and Design, and DArt and Design: Interior Design. Possible careers: Residential design; Office design; Community and education design; Healthcare design; Architectural and interior design consultancies; Interior stylist; Project manager; Shopfitter draughtsman; Independent interior design practice. Application closing date: 31/7."
         },
         {
             "course_name": "Dip (Performing Arts) (Theatre Arts and Performance)",
@@ -2523,11 +1524,13 @@
             "aps": "20",
             "required_subjects": [
                 {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
+                    "subject": "Application closing date",
+                    "level": "7",
+                    "percentage": "80"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "Compulsory subjects: English (Minimum Admission Level 4) Possible further studies: AdvDip, PGDip, MPerforming Arts, and DPerforming Arts. Possible careers: Actor; Applied Theatre practitioner; Creative entrepreneur; Director; Lighting/sound operator; Media performer (radio and television); Musical Theatre performer; Performing Arts maker; Performing Arts reviewer; Performing Arts technician; Physical Theatre practitioner; Production manager; Scriptwriter; Stage manager; Stage technical crew; Theatre maker; Theatre technician; Voice-over artist. Application closing date: 31/7."
         },
         {
             "course_name": "HCert (Music)",
@@ -2536,11 +1539,13 @@
             "aps": "18",
             "required_subjects": [
                 {
-                    "subject": "English",
-                    "level": "3",
-                    "percentage": ""
+                    "subject": "Application closing date",
+                    "level": "7",
+                    "percentage": "80"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "Compulsory subjects: English (Minimum Admission Level 3) Possible further studies: Dip (Performing Arts). Possible careers: Jazz Musician, Music Producer, Opera Singer. Application closing date: 31/7."
         },
         {
             "course_name": "Dip (Commercial Photography)",
@@ -2549,11 +1554,13 @@
             "aps": "22",
             "required_subjects": [
                 {
-                    "subject": "English",
-                    "level": "3",
-                    "percentage": ""
+                    "subject": "Application closing date",
+                    "level": "7",
+                    "percentage": "80"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "Compulsory subjects: English (Minimum Admission Level 3) Possible further studies: AdvDip, PGDip, MArt and Design, and DArt and Design: Commercial Photography. Possible careers: Photographer employed by an organisation or doing freelance work: portraiture, advertising, fashion, press, editorial, industrial, architecture, fine art. Application closing date: 31/7."
         },
         {
             "course_name": "Dip (Motion Picture Production)",
@@ -2562,11 +1569,13 @@
             "aps": "22",
             "required_subjects": [
                 {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
+                    "subject": "Application closing date",
+                    "level": "7",
+                    "percentage": "80"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "Compulsory subjects: English (Minimum Admission Level 4) Possible further studies: AdvDip, PGDip, MMotion Picture Production, and DMotion Picture Production. Possible careers: Film producer; Film director; Scriptwriter; VFX editor; Camera operator; Location manager; Production assistant; Broadcast journalist; Production manager; Assistant director; Film editor; Cinematographer; Lighting technician; Programme researcher; Sound technician; Production coordinator. Application closing date: 31/7."
         },
         {
             "course_name": "Dip (Integrated Communication Design)",
@@ -2575,214 +1584,90 @@
             "aps": "24",
             "required_subjects": [
                 {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
+                    "subject": "Application closing date",
+                    "level": "7",
+                    "percentage": "80"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "Compulsory subjects: English (Minimum Admission Level 4) Possible further studies: AdvDip, PGDip, MArt and Design, and DArt and Design: Integrated Communication Design. Possible careers: Design artist in the public and private sectors, e.g. layout artist, visualiser, illustrator, package designer. Producer, creative director, art director, technical director, games designer, interface designer and interactive writer. Application closing date: 31/7."
         }
     ],
-    "FACULTY OF ECONOMICS & FINANCE": [
+    "FACULTY OF ECONOMICS AND FINANCE": [
         {
             "course_name": "Dip (Financial Management)",
             "course_code": "",
-            "duration": "3",
+            "duration": "",
             "aps": "22",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Accounting or Mathematics or Technical Mathematics",
-                    "level": "3",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematical Literacy",
-                    "level": "5",
-                    "percentage": ""
-                },
-                {
-                    "subject": "24 with Mathematical Literacy",
-                    "level": "",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English minimum level 4; Accounting or Mathematics or Technical Mathematics minimum level 3; or Mathematical Literacy minimum level 5. APS is 22 with Accounting or Mathematics or Technical Mathematics, or 24 with Mathematical Literacy. Closing dates for applications: 30/9. The APS requirement is 22 with Accounting or Mathematics or Technical Mathematics, or 24 with Mathematical Literacy. Other campuses where this programme is offered include M and Po."
         },
         {
             "course_name": "Dip (Accounting)",
             "course_code": "",
-            "duration": "3",
+            "duration": "",
             "aps": "22",
             "required_subjects": [
                 {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Accounting or Mathematics or Technical Mathematics",
-                    "level": "3",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematical Literacy",
-                    "level": "5",
-                    "percentage": ""
-                },
-                {
-                    "subject": "24 with Mathematical Literacy",
-                    "level": "",
-                    "percentage": ""
+                    "subject": "Closing dates for applications",
+                    "level": "6",
+                    "percentage": "70"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English minimum level 4; Accounting or Mathematics or Technical Mathematics minimum level 3; or Mathematical Literacy minimum level 5. APS is 22 with Accounting or Mathematics or Technical Mathematics, or 24 with Mathematical Literacy. Closing dates for applications: 15/6; 31/7; 30/9. The APS requirement is 22 with Accounting or Mathematics or Technical Mathematics, or 24 with Mathematical Literacy. Other campuses where this programme is offered include M and Po."
         },
         {
             "course_name": "Dip (Public Finance)",
             "course_code": "",
-            "duration": "3",
+            "duration": "",
             "aps": "22",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Accounting or Mathematics or Technical Mathematics",
-                    "level": "3",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematical Literacy",
-                    "level": "5",
-                    "percentage": ""
-                },
-                {
-                    "subject": "23 with Accounting",
-                    "level": "",
-                    "percentage": ""
-                },
-                {
-                    "subject": "24 with Mathematical Literacy",
-                    "level": "",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English minimum level 4; Accounting or Mathematics or Technical Mathematics minimum level 3; or Mathematical Literacy minimum level 5. APS is 22 with Mathematics or Technical Mathematics, or 23 with Accounting, or 24 with Mathematical Literacy. Closing dates for applications: 30/9. The APS requirement is 22 with Mathematics or Technical Mathematics, or 23 with Accounting, or 24 with Mathematical Literacy. Other campuses where this programme is offered include M and Po."
         },
         {
             "course_name": "Dip (Internal Auditing)",
             "course_code": "",
-            "duration": "3",
+            "duration": "",
             "aps": "22",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Accounting or Mathematics or Technical Mathematics",
-                    "level": "3",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematical Literacy",
-                    "level": "5",
-                    "percentage": ""
-                },
-                {
-                    "subject": "24 with Mathematical Literacy",
-                    "level": "",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English minimum level 4; Accounting or Mathematics or Technical Mathematics minimum level 3; or Mathematical Literacy minimum level 5. APS is 22 with Accounting or Mathematics or Technical Mathematics, or 24 with Mathematical Literacy. Closing dates for applications: 30/9. The APS requirement is 22 with Accounting or Mathematics or Technical Mathematics, or 24 with Mathematical Literacy. Other campuses where this programme is offered include M and Po."
         },
         {
             "course_name": "Dip (Financial Planning)",
             "course_code": "",
-            "duration": "3",
+            "duration": "",
             "aps": "22",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Accounting or Mathematics or Technical Mathematics",
-                    "level": "3",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematical Literacy",
-                    "level": "5",
-                    "percentage": ""
-                },
-                {
-                    "subject": "24 with Mathematical Literacy",
-                    "level": "",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English minimum level 4; Accounting or Mathematics or Technical Mathematics minimum level 3; or Mathematical Literacy minimum level 5. APS is 22 with Accounting or Mathematics or Technical Mathematics, or 24 with Mathematical Literacy. Closing dates for applications: 30/9. The APS requirement is 22 with Accounting or Mathematics or Technical Mathematics, or 24 with Mathematical Literacy."
         },
         {
             "course_name": "Dip (Economics)",
             "course_code": "",
-            "duration": "3",
+            "duration": "",
             "aps": "22",
             "required_subjects": [
                 {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics",
-                    "level": "3",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematical Literacy",
-                    "level": "6",
-                    "percentage": ""
-                },
-                {
-                    "subject": "24 with Mathematical Literacy",
-                    "level": "",
-                    "percentage": ""
+                    "subject": "Closing date for applications",
+                    "level": "7",
+                    "percentage": "80"
                 }
-            ]
+            ],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English minimum level 4; Mathematics or Technical Mathematics minimum level 3; or Mathematical Literacy minimum level 6. APS is 22 with Mathematics or Technical Mathematics, or 24 with Mathematical Literacy. Closing date for applications: 31/7. The APS requirement is 22 with Mathematics or Technical Mathematics, or 24 with Mathematical Literacy."
         },
         {
             "course_name": "HCert (Accounting)",
             "course_code": "",
-            "duration": "1",
+            "duration": "",
             "aps": "22",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematics or Technical Mathematics",
-                    "level": "3",
-                    "percentage": ""
-                },
-                {
-                    "subject": "Mathematical Literacy",
-                    "level": "4",
-                    "percentage": ""
-                },
-                {
-                    "subject": "23 with Mathematical Literacy",
-                    "level": "",
-                    "percentage": ""
-                }
-            ]
+            "required_subjects": [],
+            "nonAcademicRequirements": [],
+            "rawRequirements": "English minimum level 4; Mathematics or Technical Mathematics minimum level 3; or Mathematical Literacy minimum level 4. APS is 22 with Mathematics or Technical Mathematics, or 23 with Mathematical Literacy. Closing dates for applications: 30/9. The APS requirement is 22 with Mathematics or Technical Mathematics, or 23 with Mathematical Literacy."
         }
     ]
 }
