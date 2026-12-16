@@ -10,8 +10,8 @@
 <body>
 
     <div class="hero-header fade-in">
-        <h1 style="font-size: 2em; margin-bottom: 15px;">University of the Witwatersrand (Wits)</h1>
-        <a href="index.html" class="btn btn-outline" style="font-size: 0.9em; padding: 8px 16px;">
+        <h1 style="font-size: 1.3rem; margin-bottom: 8px;">University of the Witwatersrand (Wits)</h1>
+        <a href="index.html" class="btn btn-outline" style="font-size: 0.82rem; padding: 6px 12px;">
             <svg class="icon" viewBox="0 0 24 24"><path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/></svg>
             Back to Dashboard
         </a>
@@ -96,7 +96,7 @@
                     <span style="display:block; color:#888; font-size:0.8em; text-transform:uppercase; letter-spacing:1px;">Your Profile</span>
                     <span style="font-size:1.5em; font-weight:bold; color:var(--primary-accent)">APS: ${userAps} <span style="color:#666; font-size:0.8em; font-weight:normal;">|</span> FPS: ${userFps}</span>
                 </div>
-                <div style="color: #aaa; font-size: 0.9em; flex: 1; text-align: right; min-width: 250px;">
+                <div style="color: var(--muted-text); font-size: 0.85rem; flex: 1; text-align: right; min-width: 220px;">
                     ${subStrings}
                 </div>
             `;
@@ -165,17 +165,17 @@
                     if (s.percentage) reqStr += ` <span style="color:var(--primary-accent)">(${s.percentage})</span>`;
                     return `<div style="background:rgba(255,255,255,0.05); padding:8px 12px; border-radius:4px; margin-bottom:5px;">${reqStr}</div>`;
                 }).filter(str => str !== '').join('');
-                reqsHtml = subs ? `<div style="margin: 15px 0;">${subs}</div>` : '<p style="color:#aaa;">None specified.</p>';
+                reqsHtml = subs ? `<div style="margin: 10px 0;">${subs}</div>` : '<p style="color:var(--muted-text);">None specified.</p>';
             } else {
-                reqsHtml = `<p style="color:#aaa;">None specified.</p>`;
+                reqsHtml = `<p style="color:var(--muted-text);">None specified.</p>`;
             }
 
             let scoreHtml = [];
-            if (course.aps) scoreHtml.push(`<div class="stat-box" style="padding:10px;"><span class="stat-label">APS</span><span style="font-size:1.5em; font-weight:bold; color:#fff;">${course.aps}</span></div>`);
-            if (course.aps_range) scoreHtml.push(`<div class="stat-box" style="padding:10px;"><span class="stat-label">APS Range</span><span style="font-size:1.5em; font-weight:bold; color:#fff;">${course.aps_range}</span></div>`);
-            if (course.fps) scoreHtml.push(`<div class="stat-box" style="padding:10px;"><span class="stat-label">FPS</span><span style="font-size:1.5em; font-weight:bold; color:#fff;">${course.fps}</span></div>`);
+            if (course.aps) scoreHtml.push(`<div class="stat-box" style="padding:8px;"><span class="stat-label">APS</span><span style="font-size:1.25rem; font-weight:bold; color:var(--text-color);">${course.aps}</span></div>`);
+            if (course.aps_range) scoreHtml.push(`<div class="stat-box" style="padding:8px;"><span class="stat-label">APS Range</span><span style="font-size:1.25rem; font-weight:bold; color:var(--text-color);">${course.aps_range}</span></div>`);
+            if (course.fps) scoreHtml.push(`<div class="stat-box" style="padding:8px;"><span class="stat-label">FPS</span><span style="font-size:1.25rem; font-weight:bold; color:var(--text-color);">${course.fps}</span></div>`);
 
-            let detailsHtml = scoreHtml.length > 0 ? scoreHtml.join('') : '<div class="stat-box" style="padding:10px;"><span class="stat-label">APS</span><span style="font-size:1.5em; font-weight:bold; color:#fff;">N/A</span></div>';
+            let detailsHtml = scoreHtml.length > 0 ? scoreHtml.join('') : '<div class="stat-box" style="padding:8px;"><span class="stat-label">APS</span><span style="font-size:1.25rem; font-weight:bold; color:var(--text-color);">N/A</span></div>';
 
             let nonAcademicHtml = '';
             if (course.nonAcademicRequirements && course.nonAcademicRequirements.length > 0) {
@@ -183,7 +183,7 @@
                 nonAcademicHtml = `
                     <div style="margin-top: 20px; padding: 15px; background: rgba(255,255,255,0.05); border-left: 4px solid #ffaa00; border-radius: 4px;">
                         <h4 style="color:#ffaa00; margin-top:0; margin-bottom:10px; text-transform:uppercase; font-size:0.9em; letter-spacing:1px;">Additional Admission Requirements</h4>
-                        <ul style="color:#ccc; margin-bottom:0; padding-left:20px; font-size:0.95em;">
+                        <ul style="color:var(--muted-text); margin-bottom:0; padding-left:18px; font-size:0.88rem;">
                             ${naList}
                         </ul>
                     </div>
@@ -200,7 +200,7 @@
                     <div style="color:var(--primary-accent); font-size:0.9em; text-transform:uppercase; letter-spacing:1px; margin-bottom:5px;">
                         ${course.facultyName || 'Course Detail'} ${extraInfo}
                     </div>
-                    <h2 style="margin-top:0; font-size:1.8em; color:#fff;">${course.course_name}</h2>
+                    <h2 style="margin-top:0; font-size:1.2rem; color:var(--text-color);">${course.course_name}</h2>
 
                     <div style="display:flex; gap:15px; margin: 20px 0;">
                         ${detailsHtml}
@@ -255,7 +255,7 @@
                 resultBox.innerHTML = `
                     <div style="text-transform: uppercase; letter-spacing: 1px; color: #888; font-size:0.9em;">Likelihood of Acceptance</div>
                     <div style="font-size: 4em; font-weight: bold; color: ${colorClass}; line-height:1; margin: 15px 0;">${result.likelihood}%</div>
-                    <div style="font-size: 1.1em; color: #ccc; margin-bottom: 25px;">${result.reason}</div>
+                    <div style="font-size: 0.95rem; color: var(--muted-text); margin-bottom: 16px;">${result.reason}</div>
                     <button class="btn btn-outline" onclick="openBreakdownModal()">
                         <svg class="icon" viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM9 17H7v-7h2v7zm4 0h-2V7h2v10zm4 0h-2v-4h2v4z"/></svg>
                         View Detailed Breakdown
