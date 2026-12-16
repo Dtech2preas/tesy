@@ -1,12 +1,13 @@
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
-import UJModule from './module.js';
+import UJModule from '../../../universities/uj/module.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
+const rootDir = path.resolve(__dirname, '../../..');
 
-const dataPath = path.join(__dirname, 'data.json');
+const dataPath = path.join(rootDir, 'universities', 'uj', 'data.json');
 const data = JSON.parse(fs.readFileSync(dataPath, 'utf8'));
 
 const moduleInstance = new UJModule('uj');

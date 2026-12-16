@@ -364,7 +364,10 @@ template = r"""<!DOCTYPE html>
 </html>
 """
 
+ROOT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
 for uni in universities:
-    with open(uni['html'], 'w') as f:
+    out_path = os.path.join(ROOT_DIR, uni['html'])
+    with open(out_path, 'w') as f:
         f.write(template.format(uni_name=uni['name'], uni_id=uni['id']))
     print(f"Generated {uni['html']}")

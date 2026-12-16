@@ -1,7 +1,11 @@
 import json
+import os
+
+ROOT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DATA_PATH = os.path.join(ROOT_DIR, 'universities', 'stellenbosch', 'data.json')
 
 def fix_data():
-    with open('universities/stellenbosch/data.json', 'r') as f:
+    with open(DATA_PATH, 'r') as f:
         data = json.load(f)
 
     for faculty, courses in data.items():
@@ -36,7 +40,7 @@ def fix_data():
                                 else:
                                     break
 
-    with open('universities/stellenbosch/data.json', 'w') as f:
+    with open(DATA_PATH, 'w') as f:
         json.dump(data, f, indent=4)
 
 if __name__ == '__main__':

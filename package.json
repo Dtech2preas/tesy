@@ -7,7 +7,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node scripts/scrapers/common/run_uni_test.mjs --all",
+    "validate": "python3 scripts/scrapers/common/schema_validator.py"
   },
   "repository": {
     "type": "git",
@@ -16,7 +17,7 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs",
+  "type": "module",
   "bugs": {
     "url": "https://github.com/Dtech2preas/tesy/issues"
   },

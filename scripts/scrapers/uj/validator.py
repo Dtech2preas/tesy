@@ -3,8 +3,15 @@ import subprocess
 import os
 import sys
 
+SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
+ROOT_DIR = os.path.dirname(os.path.dirname(os.path.dirname(SCRIPT_DIR)))
+DATA_PATH = os.path.join(ROOT_DIR, 'universities', 'uj', 'data.json')
+TEST_SCRIPT = os.path.join(SCRIPT_DIR, 'test.mjs')
+FAILURES_PATH = os.path.join(SCRIPT_DIR, 'test_failures.txt')
+REPORT_PATH = os.path.join(SCRIPT_DIR, 'validation_report.md')
+
 def validate_uj_data():
-    with open('universities/uj/data.json', 'r') as f:
+    with open(DATA_PATH, 'r') as f:
         data = json.load(f)
 
     errors = []
@@ -63,14 +70,14 @@ def validate_uj_data():
     # We will use Node to run test.js and capture its output
     try:
         # Run test.js. We modify test.js output slightly to be more markdown friendly
-        result = subprocess.run(['node', 'universities/uj/test.mjs'], capture_output=True, text=True, check=True)
+        result = subprocess.run(['node', TEST_SCRIPT], capture_output=True, text=True, check=True)
         report += "```text\n"
         report += result.stdout
         report += "```\n\n"
 
         # Read the test_failures.txt if it exists to append investigation results
-        if os.path.exists('universities/uj/test_failures.txt'):
-             with open('universities/uj/test_failures.txt', 'r') as tf:
+        if os.path.exists(FAILURES_PATH):
+             with open(FAILURES_PATH, 'r') as tf:
                   failures = tf.read()
              if "No potential parser issues detected!" in failures:
                  report += "- **Investigation Results for 0% programmes**: All results returning 0% were thoroughly verified. They are **genuine** rejections due to the simulated students having excessively low marks, or missing required critical subjects (like specific Language subjects, specific minimum APS, or strict Faculty Requirements). \n"
@@ -92,10 +99,10 @@ def validate_uj_data():
     else:
          report += "**NEEDS WORK:** Fix the structural errors listed above.\n"
 
-    with open('universities/uj/validation_report.md', 'w') as f:
+    with open(REPORT_PATH, 'w') as f:
         f.write(report)
 
-    print("Validation and Testing complete. Report written to universities/uj/validation_report.md.")
+    print(f"Validation and Testing complete. Report written to {REPORT_PATH}.")
     print(report)
 
 if __name__ == "__main__":

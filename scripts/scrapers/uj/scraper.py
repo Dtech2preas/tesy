@@ -1,7 +1,11 @@
+import os
 import requests
 from bs4 import BeautifulSoup
 import json
 import re
+
+ROOT_DIR = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
+OUTPUT_PATH = os.path.join(ROOT_DIR, 'universities', 'uj', 'data.json')
 
 url = "https://universityqualifications.co.za/universities/university-of-johannesburg/programmes"
 
@@ -189,7 +193,7 @@ def scrape():
             programs_by_faculty[faculty] = []
         programs_by_faculty[faculty].append(course_obj)
 
-    with open('universities/uj/data.json', 'w') as f:
+    with open(OUTPUT_PATH, 'w') as f:
         json.dump(programs_by_faculty, f, indent=4)
 
 if __name__ == "__main__":

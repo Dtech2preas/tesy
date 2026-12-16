@@ -40,7 +40,7 @@ dependencies {
     implementation 'androidx.webkit:webkit:1.9.0'
 }
 
-task copyWebAssets(type: Copy) {
+task copyWebAssets(type: Sync) {
     description = 'Copies web files into Android assets directory for offline use'
 
     // The source directory is the root of the project
@@ -52,20 +52,30 @@ task copyWebAssets(type: Copy) {
     // Copy everything necessary for the web application
     include '**/*'
 
-    // Exclude Android source files, build folders, and python scripts
+    // Exclude Android source files, build folders, docs, and maintenance scripts
     exclude 'app/**'
     exclude '.git/**'
     exclude '.github/**'
+    exclude '.jules/**'
     exclude 'gradle/**'
     exclude 'build/**'
     exclude 'node_modules/**'
+    exclude 'scripts/**'
+    exclude 'docs/**'
     exclude '**/*.py'
     exclude '**/*.md'
+    exclude '**/*.txt'
+    exclude '**/*.mjs'
     exclude '**/test_*.js'
     exclude 'build.gradle'
     exclude 'settings.gradle'
     exclude 'gradle.properties'
     exclude 'gradlew*'
+    exclude 'package.json'
+    exclude 'package-lock.json'
+    exclude 'CNAME'
+    exclude '.gitignore'
+    exclude 'sw.js'
 }
 
 // Ensure assets are copied before the build process tries to package them

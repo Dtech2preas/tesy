@@ -1,4 +1,8 @@
 import json
+import os
+
+ROOT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DATA_PATH = os.path.join(ROOT_DIR, 'universities', 'stellenbosch', 'data.json')
 
 def is_garbage(s):
     s = s.lower()
@@ -13,7 +17,7 @@ def is_garbage(s):
     return False
 
 def check_empty_levels():
-    with open('universities/stellenbosch/data.json', 'r') as f:
+    with open(DATA_PATH, 'r') as f:
         data = json.load(f)
 
     empty_levels = []
