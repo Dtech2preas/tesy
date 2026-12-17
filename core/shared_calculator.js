@@ -190,7 +190,7 @@ export function calculateStandardLikelihood(course, userMarks, userAps, userFps,
     }
 
     if (minScore !== null) {
-        if (minScore > 42) {
+        if (minScore >= 55) {
             const nonLo = userMarks.filter(m => {
                 const s = m.subject.toLowerCase();
                 return s !== 'life orientation' && s !== 'lo';
@@ -201,7 +201,7 @@ export function calculateStandardLikelihood(course, userMarks, userAps, userFps,
             maxSpread = 25.0;
             scoreName = "NSC Average";
         } else {
-            userScore = Math.min(userAps, 42);
+            userScore = Math.min(userAps, 56);
             maxSpread = 10.0;
             scoreName = "APS";
         }
