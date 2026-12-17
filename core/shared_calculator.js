@@ -108,12 +108,16 @@ export function calculateStandardLikelihood(course, userMarks, userAps, userFps,
             if (bestMatchedMark) {
                 passedOr = true;
                 usedSubjects.add(bestMatchedMark.subject);
+                const passedMin = group.some(s => {
+                    const m = getMinForRequirement(s);
+                    return m === 0 || bestMatchedMark.percentage >= m;
+                });
                 breakdown.push({
                     requirement: group.map(s => typeof s === 'object' ? (s.subject || s) : s).join(' OR '),
                     requiredMark: group.map(s => getMinForRequirement(s) + '%').join(' OR '),
                     userSubject: bestMatchedMark.subject,
                     userMark: bestMatchedMark.percentage + '%',
-                    status: "Pass"
+                    status: passedMin ? "Pass" : "Borderline"
                 });
             }
 
@@ -186,14 +190,26 @@ export function calculateStandardLikelihood(course, userMarks, userAps, userFps,
     }
 
     if (minScore !== null) {
-        userScore = Math.min(userAps, 42);
-        maxSpread = 12.0;
-        scoreName = "APS";
+        if (minScore > 42) {
+            const nonLo = userMarks.filter(m => {
+                const s = m.subject.toLowerCase();
+                return s !== 'life orientation' && s !== 'lo';
+            });
+            userScore = nonLo.length > 0
+                ? Math.round(nonLo.reduce((sum, m) => sum + m.percentage, 0) / nonLo.length)
+                : 0;
+            maxSpread = 25.0;
+            scoreName = "NSC Average";
+        } else {
+            userScore = Math.min(userAps, 42);
+            maxSpread = 10.0;
+            scoreName = "APS";
+        }
         breakdown.push({
-            requirement: "APS",
+            requirement: scoreName,
             requiredMark: minScore,
-            userSubject: "Total APS",
-            userMark: userScore,
+            userSubject: scoreName === "NSC Average" ? "Your NSC Average" : "Total APS",
+            userMark: scoreName === "NSC Average" ? `${userScore}%` : userScore,
             status: userScore >= minScore ? "Pass" : "Fail"
         });
     } else if (course.fps !== undefined) {
@@ -228,9 +244,17 @@ export function calculateStandardLikelihood(course, userMarks, userAps, userFps,
         let avgSubjectScore = 100;
         let subjectScores = [];
 
+        const scoreSubject = (pct, minPct) => {
+            if (minPct <= 0) return 100;
+            if (pct >= minPct) {
+                return Math.max(55, Math.min(100, 55 + ((pct - minPct) / Math.max(1, 100 - minPct)) * 45));
+            }
+            return Math.max(10, 55 - (minPct - pct) * 3);
+        };
+
         if (course._mergedGroups && course._mergedGroups.length > 0) {
             for (let group of course._mergedGroups) {
-                let bestExcess = 0;
+                let bestScore = 0;
                 let hasMinRequirement = false;
 
                 for (let subj of group) {
@@ -241,29 +265,19 @@ export function calculateStandardLikelihood(course, userMarks, userAps, userFps,
                     if (minPct > 0) hasMinRequirement = true;
 
                     if (matchedUserMark !== null && minPct > 0) {
-                        const excess = ((matchedUserMark.percentage - minPct) / (100 - minPct)) * 100;
-                        bestExcess = Math.max(bestExcess, Math.max(0, Math.min(100, excess)));
+                        bestScore = Math.max(bestScore, scoreSubject(matchedUserMark.percentage, minPct));
                     } else if (matchedUserMark !== null && minPct === 0) {
-                        bestExcess = 100;
+                        bestScore = 100;
                     }
                 }
-                if (hasMinRequirement) {
-                    subjectScores.push(bestExcess);
-                } else {
-                    subjectScores.push(100);
-                }
+                subjectScores.push(hasMinRequirement ? bestScore : 100);
             }
         }
 
         if (course._additionalRequirementsCalculated && course._additionalRequirementsCalculated.length > 0) {
             for (let addReq of course._additionalRequirementsCalculated) {
                 const minPct = getMinForRequirement(addReq.req);
-                if (minPct > 0) {
-                    const excess = ((addReq.mark.percentage - minPct) / (100 - minPct)) * 100;
-                    subjectScores.push(Math.max(0, Math.min(100, excess)));
-                } else {
-                    subjectScores.push(100);
-                }
+                subjectScores.push(scoreSubject(addReq.mark.percentage, minPct));
             }
         }
 
@@ -271,18 +285,28 @@ export function calculateStandardLikelihood(course, userMarks, userAps, userFps,
             avgSubjectScore = subjectScores.reduce((a, b) => a + b, 0) / subjectScores.length;
         }
 
-        likelihood = Math.round(0.6 * avgSubjectScore + 0.4 * strength);
+        likelihood = Math.round(0.55 * avgSubjectScore + 0.45 * strength);
         likelihood = Math.max(10, Math.min(100, likelihood));
 
         if (userScore < minScore) {
             const diff = minScore - userScore;
-            reason = `Slightly below minimum ${scoreName} (by ${diff} points) – low but possible chance`;
+            const maxGrace = scoreName === "FPS" ? 60 : scoreName === "NSC Average" ? 10 : 4;
+            if (diff > maxGrace) {
+                return {
+                    likelihood: 0,
+                    status: "ineligible",
+                    reason: `Below minimum ${scoreName} (needed ${minScore}, have ${userScore})`,
+                    breakdown: breakdown
+                };
+            }
+            likelihood = Math.max(10, Math.min(35, likelihood));
+            reason = `Slightly below minimum ${scoreName} (by ${diff} points) – borderline chance`;
         } else {
-            if (likelihood < 35) {
+            if (likelihood < 50) {
                 reason = "Meets minimum but borderline – low but possible chance";
-            } else if (likelihood < 50) {
+            } else if (likelihood < 65) {
                 reason = "Meets minimum – decent chance";
-            } else if (likelihood < 70) {
+            } else if (likelihood < 80) {
                 reason = "Good match – solid chance";
             } else {
                 reason = "Strong match – very competitive chance";
