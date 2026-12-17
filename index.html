@@ -112,7 +112,20 @@
             <div class="loader-text">Analyzing universities...</div>
         </div>
 
-        <div id="recommendations-container" style="margin-top:20px;" class="pdf-export-container"></div>
+        <div id="rec-filters" class="rec-filters hidden">
+            <input type="text" id="rec-search-input" class="floating-input" placeholder="Filter by course or faculty..." oninput="renderRecommendations()">
+            <select id="rec-uni-filter" class="floating-input" onchange="renderRecommendations()">
+                <option value="">All Universities</option>
+            </select>
+            <select id="rec-min-filter" class="floating-input" onchange="renderRecommendations()">
+                <option value="50">All (50%+)</option>
+                <option value="60" selected>Good (60%+)</option>
+                <option value="80">Strong (80%+)</option>
+                <option value="100">100% Only</option>
+            </select>
+        </div>
+
+        <div id="recommendations-container" style="margin-top:14px;" class="pdf-export-container"></div>
     </div>
 
     <!-- What-If Calculator Section -->
@@ -493,16 +506,31 @@
             if(!isOpen) content.classList.add('open');
         }
 
+        let allRecommendedCourses = [];
+        let pinnedCourses = [];
+
+        function formatCourseReqsSummary(reqs) {
+            if (!Array.isArray(reqs) || reqs.length === 0) return 'None specified';
+            return reqs.slice(0, 4).map(item => {
+                if (Array.isArray(item)) {
+                    return item.map(s => `${s.subject || s}${s.level ? ' L' + s.level : ''}`).join(' / ');
+                }
+                return `${item.subject || item}${item.level ? ' L' + item.level : ''}`;
+            }).join(', ') + (reqs.length > 4 ? '…' : '');
+        }
+
         window.recommendCourses = async function() {
             const btn = document.getElementById('recommend-btn');
             const loader = document.getElementById('rec-loading');
+            const filtersEl = document.getElementById('rec-filters');
             const container = document.getElementById('recommendations-container');
 
             btn.style.display = 'none';
             loader.classList.remove('hidden');
+            filtersEl.classList.add('hidden');
             container.innerHTML = '';
 
-            let allEvaluatedCourses = [];
+            allRecommendedCourses = [];
             const userMarks = JSON.parse(localStorage.getItem('userMarks') || '[]');
             const userAps = parseInt(localStorage.getItem('userAps') || '0', 10);
             const userFps = parseInt(localStorage.getItem('userFps') || '0', 10);
@@ -512,12 +540,18 @@
                     const uniEngine = await UniversityLoader.load(uni.id);
                     const courses = uniEngine.getCourses();
 
-                    courses.forEach(course => {
+                    courses.forEach((course, idx) => {
                         let result = uniEngine.calculateEligibility(course, userMarks, userAps, userFps);
-                        if (result.likelihood >= 60) {
-                            allEvaluatedCourses.push({
+                        if (result.likelihood >= 50) {
+                            allRecommendedCourses.push({
+                                id: `${uni.id}::${idx}`,
                                 course_name: course.course_name,
+                                uni_id: uni.id,
                                 uni_name: uni.name,
+                                faculty: course.facultyName || 'General',
+                                aps: course.aps || course.fps || course.aps_range || 'N/A',
+                                duration: course.duration ? `${course.duration} yrs` : '-',
+                                req_summary: formatCourseReqsSummary(course.required_subjects),
                                 likelihood: result.likelihood,
                                 reason: result.reason
                             });
@@ -528,20 +562,48 @@
                 }
             }
 
-            allEvaluatedCourses.sort((a, b) => b.likelihood - a.likelihood);
+            allRecommendedCourses.sort((a, b) => b.likelihood - a.likelihood);
 
-            let tier100 = allEvaluatedCourses.filter(c => c.likelihood === 100).slice(0, 15);
-            let tier80 = allEvaluatedCourses.filter(c => c.likelihood >= 80 && c.likelihood < 100).slice(0, 15);
-            let tier60 = allEvaluatedCourses.filter(c => c.likelihood >= 60 && c.likelihood < 80).slice(0, 15);
+            const uniSelect = document.getElementById('rec-uni-filter');
+            const uniqueUnis = [...new Set(allRecommendedCourses.map(c => c.uni_name))].sort();
+            uniSelect.innerHTML = '<option value="">All Universities</option>' +
+                uniqueUnis.map(u => `<option value="${u}">${u}</option>`).join('');
 
             loader.classList.add('hidden');
             btn.style.display = 'block';
             btn.textContent = "Refresh Recommendations";
 
-            if (tier100.length === 0 && tier80.length === 0 && tier60.length === 0) {
-                container.innerHTML = '<p style="text-align:center; color:#888;">No highly recommended courses found based on your current marks.</p>';
+            if (allRecommendedCourses.length === 0) {
+                container.innerHTML = '<p style="text-align:center; color:var(--muted-text);">No recommended courses found based on your current marks.</p>';
                 return;
             }
+
+            filtersEl.classList.remove('hidden');
+            window.renderRecommendations();
+        }
+
+        window.renderRecommendations = function() {
+            const container = document.getElementById('recommendations-container');
+            const q = (document.getElementById('rec-search-input')?.value || '').trim().toLowerCase();
+            const uniFilter = document.getElementById('rec-uni-filter')?.value || '';
+            const minScore = parseInt(document.getElementById('rec-min-filter')?.value || '60', 10);
+
+            const filtered = allRecommendedCourses.filter(c => {
+                if (c.likelihood < minScore) return false;
+                if (uniFilter && c.uni_name !== uniFilter) return false;
+                if (q && !c.course_name.toLowerCase().includes(q) && !c.faculty.toLowerCase().includes(q) && !c.uni_name.toLowerCase().includes(q)) return false;
+                return true;
+            });
+
+            if (filtered.length === 0) {
+                container.innerHTML = '<p style="text-align:center; color:var(--muted-text);">No courses match your current filters.</p>';
+                return;
+            }
+
+            let tier100 = filtered.filter(c => c.likelihood === 100).slice(0, 15);
+            let tier80 = filtered.filter(c => c.likelihood >= 80 && c.likelihood < 100).slice(0, 15);
+            let tier60 = filtered.filter(c => c.likelihood >= 60 && c.likelihood < 80).slice(0, 15);
+            let tier50 = minScore <= 50 ? filtered.filter(c => c.likelihood >= 50 && c.likelihood < 60).slice(0, 15) : [];
 
             let finalHtml = '';
 
@@ -557,13 +619,19 @@
                 `;
 
                 courses.forEach(c => {
+                    const isPinned = pinnedCourses.some(p => p.id === c.id);
                     html += `
                         <div class="rec-card fade-in">
                             <div class="rec-info">
                                 <h4>${c.course_name}</h4>
                                 <p>${c.uni_name} • ${c.reason}</p>
                             </div>
-                            <div class="rec-badge ${badgeClass}">${c.likelihood}% Match</div>
+                            <div class="rec-actions">
+                                <button type="button" class="btn-compare ${isPinned ? 'pinned' : ''}" onclick="toggleCompareCourse('${c.id}')">
+                                    ${isPinned ? '✓ Pinned' : '+ Compare'}
+                                </button>
+                                <div class="rec-badge ${badgeClass}">${c.likelihood}% Match</div>
+                            </div>
                         </div>
                     `;
                 });
@@ -575,15 +643,99 @@
             finalHtml += renderTier('Excellent Match (100%)', tier100, 'badge-100', true);
             finalHtml += renderTier('Very Good Match (80% - 99%)', tier80, 'badge-high', tier100.length === 0);
             finalHtml += renderTier('Good Match (60% - 79%)', tier60, 'badge-med', tier100.length === 0 && tier80.length === 0);
+            if (tier50.length > 0) {
+                finalHtml += renderTier('Decent Match (50% - 59%)', tier50, 'badge-med', tier100.length === 0 && tier80.length === 0 && tier60.length === 0);
+            }
 
             finalHtml += `
-                <button class="btn btn-primary btn-block" style="margin-top: 20px;" onclick="downloadPDF('recommendations-container', 'DTECH_Course_Recommendations.pdf', 'Course Recommendations')">
+                <button class="btn btn-primary btn-block" style="margin-top: 16px;" onclick="downloadPDF('recommendations-container', 'DTECH_Course_Recommendations.pdf', 'Course Recommendations')">
                     <svg class="icon" viewBox="0 0 24 24"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
                     Download Results as PDF
                 </button>
             `;
 
             container.innerHTML = finalHtml;
+        }
+
+        function updateCompareBar() {
+            const bar = document.getElementById('compare-bar');
+            const countEl = document.getElementById('compare-count');
+            if (pinnedCourses.length === 0) {
+                bar.classList.add('hidden');
+            } else {
+                bar.classList.remove('hidden');
+                countEl.textContent = `${pinnedCourses.length}/3 courses pinned`;
+            }
+        }
+
+        window.toggleCompareCourse = function(id) {
+            const existingIdx = pinnedCourses.findIndex(c => c.id === id);
+            if (existingIdx >= 0) {
+                pinnedCourses.splice(existingIdx, 1);
+            } else {
+                if (pinnedCourses.length >= 3) {
+                    alert('You can compare up to 3 courses at a time.');
+                    return;
+                }
+                const course = allRecommendedCourses.find(c => c.id === id);
+                if (course) pinnedCourses.push(course);
+            }
+            updateCompareBar();
+            window.renderRecommendations();
+        }
+
+        window.clearCompare = function() {
+            pinnedCourses = [];
+            updateCompareBar();
+            window.renderRecommendations();
+        }
+
+        window.openCompareModal = function() {
+            if (pinnedCourses.length === 0) return;
+            const body = document.getElementById('compare-modal-body');
+            body.innerHTML = `
+                <div class="compare-table-wrap">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Course</th>
+                                ${pinnedCourses.map(c => `<th>${c.course_name}</th>`).join('')}
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>University</strong></td>
+                                ${pinnedCourses.map(c => `<td>${c.uni_name}</td>`).join('')}
+                            </tr>
+                            <tr>
+                                <td><strong>Faculty</strong></td>
+                                ${pinnedCourses.map(c => `<td>${c.faculty}</td>`).join('')}
+                            </tr>
+                            <tr>
+                                <td><strong>Min APS / FPS</strong></td>
+                                ${pinnedCourses.map(c => `<td>${c.aps}</td>`).join('')}
+                            </tr>
+                            <tr>
+                                <td><strong>Duration</strong></td>
+                                ${pinnedCourses.map(c => `<td>${c.duration}</td>`).join('')}
+                            </tr>
+                            <tr>
+                                <td><strong>Key Subjects</strong></td>
+                                ${pinnedCourses.map(c => `<td>${c.req_summary}</td>`).join('')}
+                            </tr>
+                            <tr>
+                                <td><strong>Likelihood</strong></td>
+                                ${pinnedCourses.map(c => `<td><strong>${c.likelihood}%</strong> (${c.reason})</td>`).join('')}
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            `;
+            document.getElementById('compare-modal').style.display = 'flex';
+        }
+
+        window.closeCompareModal = function() {
+            document.getElementById('compare-modal').style.display = 'none';
         }
 
         let currentWhatIfUniEngine = null;
@@ -674,5 +826,18 @@
 
         window.onload = loadInitialSubjects;
     </script>
+    <div id="compare-bar" class="compare-bar hidden">
+        <span id="compare-count">0/3 courses pinned</span>
+        <button type="button" class="btn btn-primary" style="padding: 6px 12px; font-size: 0.8rem;" onclick="openCompareModal()">Compare Now</button>
+        <button type="button" class="btn-compare" onclick="clearCompare()">Clear</button>
+    </div>
+
+    <div id="compare-modal" class="modal-overlay" onclick="if(event.target === this) closeCompareModal()">
+        <div class="modal-content" style="max-width: 860px;">
+            <button class="modal-close" onclick="closeCompareModal()">&times;</button>
+            <h2 class="card-title" style="margin-top:0;">Compare Courses</h2>
+            <div id="compare-modal-body"></div>
+        </div>
+    </div>
 </body>
 </html>
