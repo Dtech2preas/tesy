@@ -5,7 +5,42 @@
             "course_code": "",
             "duration": "",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Life Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 4), Physical Sciences or Technical Sciences (Level 4), Life Sciences (Level 4)"
         },
@@ -14,7 +49,37 @@
             "course_code": "",
             "duration": "",
             "aps": "21",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 4), Physical Sciences or Technical Sciences (Level 4)"
         },
@@ -23,7 +88,42 @@
             "course_code": "",
             "duration": "",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Sciences",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                {
+                    "subject": "Life Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 4), Physical Sciences or Technical Sciences (Level 3), Life Sciences (Level 4)"
         },
@@ -32,7 +132,30 @@
             "course_code": "",
             "duration": "",
             "aps": "19",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                {
+                    "subject": "Physical Sciences",
+                    "level": "3",
+                    "percentage": "40"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 3), Physical Science (Level 3)"
         },
@@ -41,7 +164,47 @@
             "course_code": "",
             "duration": "",
             "aps": "25",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Life Sciences",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Sciences",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics or Mathematical Literacy (Level 3/4), Life Sciences or Physical Sciences or Technical Sciences (Level 3) APS is 25 with Mathematics or Technical Mathematics, or 26 with Mathematical Literacy."
         },
@@ -50,7 +213,42 @@
             "course_code": "",
             "duration": "",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Life Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 4), Physical Sciences or Technical Sciences (Level 4), Life Sciences (Level 4), Two other subjects (Level 4)"
         },
@@ -59,7 +257,30 @@
             "course_code": "",
             "duration": "",
             "aps": "18",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "3",
+                    "percentage": "40"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                {
+                    "subject": "Mathematical Literacy",
+                    "level": "6",
+                    "percentage": "70"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English (Level 3), Mathematics or Technical Mathematics (Level 3) or Mathematical Literacy (Level 6) APS is 18 with Mathematics or Technical Mathematics, or 21 with Mathematical Literacy."
         },
@@ -68,7 +289,37 @@
             "course_code": "",
             "duration": "",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 4), Physical Sciences or Technical Sciences (Level 4)"
         },
@@ -77,7 +328,23 @@
             "course_code": "",
             "duration": "",
             "aps": "20",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "3",
+                    "percentage": "40"
+                },
+                {
+                    "subject": "Mathematical Literacy",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English (Level 4), Mathematics (Level 3) or Mathematical Literacy (Level 4), Any other additional subjects (Level 3)"
         },
@@ -99,7 +366,37 @@
             "course_code": "",
             "duration": "",
             "aps": "21",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 4), Physical Sciences or Technical Sciences (Level 4)"
         },
@@ -108,7 +405,35 @@
             "course_code": "",
             "duration": "",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "3",
+                    "percentage": "40"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                {
+                    "subject": "Life Sciences",
+                    "level": "3",
+                    "percentage": "40"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English (Level 3), Mathematics or Technical Mathematics or Mathematical Literacy (Level 3/4), Life Sciences (Level 3)"
         },
@@ -117,7 +442,42 @@
             "course_code": "",
             "duration": "",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Life Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 4), Physical Sciences or Technical Sciences (Level 4), Life Sciences (Level 4)"
         },
@@ -126,7 +486,42 @@
             "course_code": "",
             "duration": "",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Life Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 4), Life Sciences (Level 4), Physical Sciences or Technical Sciences (Level 4)"
         },
@@ -135,7 +530,42 @@
             "course_code": "",
             "duration": "",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Life Sciences",
+                    "level": "3",
+                    "percentage": "40"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 4), Physical Sciences or Technical Sciences (Level 4), Life Sciences (Level 3)"
         },
@@ -144,7 +574,42 @@
             "course_code": "",
             "duration": "",
             "aps": "18",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "3",
+                    "percentage": "40"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                {
+                    "subject": "Mathematical Literacy",
+                    "level": "6",
+                    "percentage": "70"
+                },
+                [
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Sciences",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English (Level 3), Mathematics or Technical Mathematics (Level 3) or Mathematical Literacy (Level 6), Physical Sciences or Technical Sciences (Level 3) APS is 18 with Mathematics or Technical Mathematics, or 21 with Mathematical Literacy."
         },
@@ -153,7 +618,23 @@
             "course_code": "",
             "duration": "",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "5",
+                    "percentage": "60"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English (Level 4), Mathematics (Level 5), Physical Sciences (Level 5)"
         },
@@ -162,7 +643,35 @@
             "course_code": "",
             "duration": "",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 4), Physical Sciences or Technical Science (Level 4), Life Sciences (Level 4)"
         },
@@ -171,7 +680,35 @@
             "course_code": "",
             "duration": "",
             "aps": "22",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Mathematical Literacy",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Life Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 4) or Mathematical Literacy (Level 5), Life Sciences (Level 4) APS is 22 with Mathematics or Technical Sciences, or 23 with Mathematical Literacy."
         },
@@ -180,7 +717,30 @@
             "course_code": "",
             "duration": "",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics or Mathematical Literacy (Level 3/4) APS is 24 with Mathematics or Technical Mathematics, or 25 with Mathematical Literacy."
         },
@@ -189,7 +749,30 @@
             "course_code": "",
             "duration": "",
             "aps": "19",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                {
+                    "subject": "Mathematical Literacy",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 3) or Mathematical Literacy (Level 4) APS is 19 with Mathematics or Technical Mathematics, or 20 with Mathematical Literacy."
         },
@@ -198,7 +781,49 @@
             "course_code": "",
             "duration": "",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Life Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Agricultural Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 4), Physical Sciences or Technical Sciences (Level 4), Life Sciences or Agricultural Sciences (Level 4)"
         },
@@ -207,7 +832,37 @@
             "course_code": "",
             "duration": "",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 4), Physical Sciences or Technical Sciences (Level 4)"
         },
@@ -216,7 +871,30 @@
             "course_code": "",
             "duration": "",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics or Mathematical Literacy (Level 3/4) APS is 24 with Mathematics or Technical Mathematics, or 25 with Mathematical Literacy."
         },
@@ -225,7 +903,30 @@
             "course_code": "",
             "duration": "",
             "aps": "27",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Life Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 4), Life Sciences (Level 4)"
         },
@@ -234,7 +935,30 @@
             "course_code": "",
             "duration": "",
             "aps": "19",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                {
+                    "subject": "Physical Sciences",
+                    "level": "3",
+                    "percentage": "40"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 3), Physical Science (Level 3)"
         },
@@ -243,7 +967,37 @@
             "course_code": "",
             "duration": "",
             "aps": "21",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 4), Physical Sciences or Technical Sciences (Level 4)"
         },
@@ -252,7 +1006,42 @@
             "course_code": "",
             "duration": "",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Life Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 4), Physical Sciences or Technical Sciences (Level 4), Life Sciences (Level 4), Two other subjects (Level 4)"
         },
@@ -261,7 +1050,37 @@
             "course_code": "",
             "duration": "",
             "aps": "21",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 4), Physical Sciences or Technical Sciences (Level 4)"
         },
@@ -270,7 +1089,47 @@
             "course_code": "",
             "duration": "",
             "aps": "25",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Life Sciences",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Sciences",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics or Mathematical Literacy (Level 3/4), Life Sciences or Physical Sciences or Technical Sciences (Level 3) APS is 25 with Mathematics or Technical Mathematics, or 26 with Mathematical Literacy."
         }
@@ -281,7 +1140,37 @@
             "course_code": "",
             "duration": "1",
             "aps": "20",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Sciences",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 4), Physical Sciences or Technical Sciences (Level 3)"
         },
@@ -290,7 +1179,37 @@
             "course_code": "",
             "duration": "3",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Sciences",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 3), Physical Sciences or Technical Sciences (Level 3)"
         },
@@ -299,7 +1218,37 @@
             "course_code": "",
             "duration": "3",
             "aps": "28",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Technical Sciences",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 5), Physical Sciences or Technical Sciences (Level 5)"
         },
@@ -308,7 +1257,37 @@
             "course_code": "",
             "duration": "1",
             "aps": "20",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Sciences",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 4), Physical Sciences or Technical Sciences (Level 3)"
         },
@@ -317,7 +1296,37 @@
             "course_code": "",
             "duration": "3",
             "aps": "28",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Technical Sciences",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 5), Physical Sciences or Technical Sciences (Level 5)"
         },
@@ -326,7 +1335,37 @@
             "course_code": "",
             "duration": "3",
             "aps": "28",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Technical Sciences",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 5), Physical Sciences or Technical Sciences (Level 5)"
         },
@@ -335,7 +1374,37 @@
             "course_code": "",
             "duration": "3",
             "aps": "28",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Technical Sciences",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 5), Physical Sciences or Technical Sciences (Level 5)"
         },
@@ -344,7 +1413,30 @@
             "course_code": "",
             "duration": "3",
             "aps": "21",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                {
+                    "subject": "Mathematical Literacy",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 3) or Mathematical Literacy (Level 4)"
         },
@@ -353,7 +1445,30 @@
             "course_code": "",
             "duration": "4",
             "aps": "25",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics or Mathematical Literacy (Level 4)"
         },
@@ -362,7 +1477,37 @@
             "course_code": "",
             "duration": "3",
             "aps": "28",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Technical Sciences",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 5), Physical Sciences or Technical Sciences (Level 5)"
         },
@@ -371,7 +1516,37 @@
             "course_code": "",
             "duration": "1",
             "aps": "20",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Sciences",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 4), Physical Sciences or Technical Sciences (Level 3)"
         },
@@ -380,7 +1555,37 @@
             "course_code": "",
             "duration": "3",
             "aps": "30",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Technical Sciences",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 5), Physical Sciences or Technical Sciences (Level 5)"
         },
@@ -389,7 +1594,37 @@
             "course_code": "",
             "duration": "3",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 4), Physical Sciences or Technical Sciences (Level 4)"
         },
@@ -398,7 +1633,37 @@
             "course_code": "",
             "duration": "3",
             "aps": "28",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Technical Sciences",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 5), Physical Sciences or Technical Sciences (Level 5)"
         },
@@ -407,7 +1672,37 @@
             "course_code": "",
             "duration": "3",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 4), Physical Sciences or Technical Sciences (Level 4) Also offered at eMalahleni Campus."
         },
@@ -416,7 +1711,37 @@
             "course_code": "",
             "duration": "3",
             "aps": "30",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Technical Sciences",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 5), Physical Sciences or Technical Sciences (Level 5), Any three additional subjects (Level 4) Also offered at eMalahleni Campus."
         },
@@ -425,7 +1750,30 @@
             "course_code": "",
             "duration": "5",
             "aps": "25",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics or Mathematical Literacy (Level 4)"
         },
@@ -434,7 +1782,37 @@
             "course_code": "",
             "duration": "1",
             "aps": "20",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Sciences",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 4), Physical Sciences or Technical Sciences (Level 3) Also offered at eMalahleni Campus."
         },
@@ -443,7 +1821,37 @@
             "course_code": "",
             "duration": "3",
             "aps": "23",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Sciences",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 4), Physical Sciences or Technical Sciences (Level 3)"
         },
@@ -452,7 +1860,37 @@
             "course_code": "",
             "duration": "1",
             "aps": "20",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Sciences",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 4), Physical Sciences or Technical Sciences (Level 3)"
         },
@@ -461,7 +1899,37 @@
             "course_code": "",
             "duration": "3",
             "aps": "25",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English (Level 4), Mathematics or Technical Mathematics (Level 5), Physical Sciences or Technical Sciences (Level 4)"
         }
@@ -472,7 +1940,13 @@
             "course_code": "",
             "duration": "3",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English Level 4"
         },
@@ -481,7 +1955,35 @@
             "course_code": "",
             "duration": "4",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Life Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English Level 4, Mathematics or Technical Mathematics or Mathematical Literacy Level 4, Life Sciences Level 4"
         },
@@ -490,7 +1992,25 @@
             "course_code": "",
             "duration": "3",
             "aps": "20",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "3",
+                    "percentage": "40"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English Level 3, Mathematics or Mathematical Literacy Level 3"
         },
@@ -513,7 +2033,42 @@
             "course_code": "",
             "duration": "3",
             "aps": "22",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Engineering Graphics and Design",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Civil Technology",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English Level 4, Engineering Graphics Design or Mathematics or Technical Mathematics Level 3, Civil Technology or Physical Science or Technical Science Level 3, Additional language Level 3"
         },
@@ -551,7 +2106,25 @@
             "course_code": "",
             "duration": "4",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English Level 4, Mathematics or Technical Mathematics and/or Civil Technology (Civil Service/Construction/Woodworking) and/or Electrical Technology (Digital Systems/Electronics/Power Systems) and/or Mechanical Technology (Automotive/Fitting and Machining/Welding and Metal Work) and/or Engineering Graphics and Design and/or Physical Sciences or Technical Sciences Level 4"
         },
@@ -560,7 +2133,47 @@
             "course_code": "",
             "duration": "4",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Consumer Studies",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Hospitality Studies",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Tourism",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English Level 4, Mathematics or Technical Mathematics or Mathematical Literacy Level 4, Consumer Studies or Hospitality Studies or Tourism Level 4"
         },
@@ -569,7 +2182,13 @@
             "course_code": "",
             "duration": "3",
             "aps": "20",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English Level 4, Any other official South African language offered in the programme Level 5"
         },
@@ -578,7 +2197,13 @@
             "course_code": "",
             "duration": "4",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English Level 4, Mathematics and Life Sciences Level 4 or Mathematics and Physical Sciences Level 4"
         },
@@ -587,7 +2212,13 @@
             "course_code": "",
             "duration": "3",
             "aps": "20",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English Level 4"
         },
@@ -596,7 +2227,25 @@
             "course_code": "",
             "duration": "3",
             "aps": "20",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "3",
+                    "percentage": "40"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English Level 3, Mathematics or Mathematical Literacy Level 3"
         },
@@ -605,7 +2254,54 @@
             "course_code": "",
             "duration": "4",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Agricultural Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Life Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English Level 4, Mathematics or Technical Mathematics or Mathematical Literacy Level 4, Agricultural Sciences or Life Sciences Level 4, Agricultural Technology or Physical Sciences or Technical Sciences Level 4"
         },
@@ -614,7 +2310,47 @@
             "course_code": "",
             "duration": "4",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Accounting",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Business Studies",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Economics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English Level 4, Mathematics or Technical Mathematics or Mathematical Literacy Level 4, Accounting or Business Studies or Economics Level 4"
         },
@@ -623,7 +2359,30 @@
             "course_code": "",
             "duration": "3",
             "aps": "22",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                {
+                    "subject": "Physical Sciences",
+                    "level": "3",
+                    "percentage": "40"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English Level 4, Mathematics or Technical Mathematics Level 3, Physical Science or Technical Science Level 3, Additional language Level 3"
         },
@@ -632,7 +2391,25 @@
             "course_code": "",
             "duration": "3",
             "aps": "20",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "3",
+                    "percentage": "40"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English Level 3, Mathematics or Mathematical Literacy Level 3"
         },
@@ -641,7 +2418,30 @@
             "course_code": "",
             "duration": "4",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Life Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English Level 4, Mathematics Level 4, Life Sciences or Physical Sciences Level 4"
         },
@@ -650,7 +2450,18 @@
             "course_code": "",
             "duration": "4",
             "aps": "25",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematical Literacy",
+                    "level": "5",
+                    "percentage": "60"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Home language offered in the programme Level 5, First additional language Level 4, Mathematics Level 4 or Mathematical Literacy Level 5"
         },
@@ -659,7 +2470,30 @@
             "course_code": "",
             "duration": "4",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Information Technology",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English Level 4, Mathematics or Technical Mathematics or Information Technology Level 4"
         },
@@ -668,7 +2502,13 @@
             "course_code": "",
             "duration": "3",
             "aps": "20",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English Level 4, Any other additional language Level 3"
         },
@@ -677,7 +2517,30 @@
             "course_code": "",
             "duration": "3",
             "aps": "22",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English Level 4, Mathematics or Technical Mathematics or Mathematical Literacy Level 3, Additional language Level 3"
         },
@@ -686,7 +2549,18 @@
             "course_code": "",
             "duration": "3",
             "aps": "20",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematical Literacy",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English Level 4, Mathematics or Technical Mathematics or Engineering Mathematics N3, or Mathematical Literacy Level 4. Preference will be given to applicants with a score of 5 or more for English. APS of 20 with Mathematics or Technical Mathematics or Engineering Mathematics N3. APS of 21 with Mathematical Literacy. Preference will be given to applicants with a score of 5 or more for English."
         }
@@ -1310,7 +3184,30 @@
             "course_code": "",
             "duration": "3",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Mathematical Literacy",
+                    "level": "7",
+                    "percentage": "80"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Compulsory Subjects: English (Level 4), Mathematics or Technical Mathematics (Level 5), Mathematical Literacy (Level 7). A minimum APS of 26 (with Mathematics or Technical Mathematics) or 28 (with Mathematical Literacy) is required. Recommended Subject: Information Technology. Minimum APS of 26 if Mathematics or Technical Mathematics is taken. Minimum APS of 28 if Mathematical Literacy is taken."
         },
@@ -1319,7 +3216,37 @@
             "course_code": "",
             "duration": "3",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Compulsory Subjects: English (Level 4), Mathematics or Technical Mathematics (Level 5), Physical Sciences or Technical Sciences (Level 4). A minimum APS of 26 is required."
         },
@@ -1328,7 +3255,37 @@
             "course_code": "",
             "duration": "4",
             "aps": "23",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "3",
+                    "percentage": "40"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Sciences",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Compulsory Subjects: English (Level 3), Mathematics or Technical Mathematics (Level 4), Physical Sciences or Technical Sciences (Level 3). A minimum APS of 23 is required."
         },
@@ -1337,7 +3294,30 @@
             "course_code": "",
             "duration": "4",
             "aps": "23",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "3",
+                    "percentage": "40"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Mathematical Literacy",
+                    "level": "6",
+                    "percentage": "70"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Compulsory Subjects: English (Level 3), Mathematics or Technical Mathematics (Level 4), Mathematical Literacy (Level 6). A minimum APS of 23 (with Mathematics or Technical Mathematics) or 25 (with Mathematical Literacy) is required. Recommended Subject: Information Technology. Minimum APS of 23 if Mathematics or Technical Mathematics is taken. Minimum APS of 25 if Mathematical Literacy is taken."
         },
@@ -1346,7 +3326,30 @@
             "course_code": "",
             "duration": "3",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Mathematical Literacy",
+                    "level": "7",
+                    "percentage": "80"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Compulsory Subjects: English (Level 4), Mathematics or Technical Mathematics (Level 5), Mathematical Literacy (Level 7). A minimum APS of 26 (with Mathematics or Technical Mathematics) or 28 (with Mathematical Literacy) is required. Recommended Subject: Information Technology. Minimum APS of 26 if Mathematics or Technical Mathematics is taken. Minimum APS of 28 if Mathematical Literacy is taken."
         },
@@ -1355,7 +3358,35 @@
             "course_code": "",
             "duration": "4",
             "aps": "23",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "3",
+                    "percentage": "40"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Mathematical Literacy",
+                    "level": "6",
+                    "percentage": "70"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "3",
+                    "percentage": "40"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Compulsory Subjects: English (Level 3), Mathematics or Technical Mathematics (Level 4), Mathematical Literacy (Level 6), Physical Science or Technical Science (Level 3). A minimum APS of 23 (with Mathematics or Technical Mathematics) or 25 (with Mathematical Literacy) is required. Minimum APS of 23 if Mathematics or Technical Mathematics is taken. Minimum APS of 25 if Mathematical Literacy is taken."
         },
@@ -1364,7 +3395,35 @@
             "course_code": "",
             "duration": "3",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Mathematical Literacy",
+                    "level": "7",
+                    "percentage": "80"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "3",
+                    "percentage": "40"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Compulsory Subjects: English (Level 4), Mathematics or Technical Mathematics (Level 5), Mathematical Literacy (Level 7), Physical Science or Technical Science (Level 3). A minimum APS of 26 (with Mathematics or Technical Mathematics) or 28 (with Mathematical Literacy) is required. Minimum APS of 26 if Mathematics or Technical Mathematics is taken. Minimum APS of 28 if Mathematical Literacy is taken."
         },
@@ -1373,7 +3432,30 @@
             "course_code": "",
             "duration": "4",
             "aps": "23",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "3",
+                    "percentage": "40"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Mathematical Literacy",
+                    "level": "6",
+                    "percentage": "70"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Compulsory Subjects: English (Level 3), Mathematics or Technical Mathematics (Level 4), Mathematical Literacy (Level 6). A minimum APS of 23 (with Mathematics or Technical Mathematics) or 25 (with Mathematical Literacy) is required. Minimum APS of 23 if Mathematics or Technical Mathematics is taken. Minimum APS of 25 if Mathematical Literacy is taken."
         },
@@ -1382,7 +3464,30 @@
             "course_code": "",
             "duration": "3",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Mathematical Literacy",
+                    "level": "7",
+                    "percentage": "80"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Compulsory Subjects: English (Level 4), Mathematics or Technical Mathematics (Level 5), Mathematical Literacy (Level 7). A minimum APS of 26 (with Mathematics or Technical Mathematics) or 28 (with Mathematical Literacy) is required. Minimum APS of 26 if Mathematics or Technical Mathematics is taken. Minimum APS of 28 if Mathematical Literacy is taken."
         },
@@ -1391,7 +3496,30 @@
             "course_code": "",
             "duration": "4",
             "aps": "23",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "3",
+                    "percentage": "40"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Mathematical Literacy",
+                    "level": "6",
+                    "percentage": "70"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Compulsory Subjects: English (Level 3), Mathematics or Technical Mathematics (Level 4), Mathematical Literacy (Level 6). A minimum APS of 23 (with Mathematics or Technical Mathematics) or 25 (with Mathematical Literacy) is required. Recommended Subject: Information Technology. Minimum APS of 23 if Mathematics or Technical Mathematics is taken. Minimum APS of 25 if Mathematical Literacy is taken."
         }
@@ -1599,7 +3727,35 @@
             "course_code": "",
             "duration": "",
             "aps": "22",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Accounting",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                {
+                    "subject": "Mathematical Literacy",
+                    "level": "5",
+                    "percentage": "60"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English minimum level 4; Accounting or Mathematics or Technical Mathematics minimum level 3; or Mathematical Literacy minimum level 5. APS is 22 with Accounting or Mathematics or Technical Mathematics, or 24 with Mathematical Literacy. Closing dates for applications: 30/9. The APS requirement is 22 with Accounting or Mathematics or Technical Mathematics, or 24 with Mathematical Literacy. Other campuses where this programme is offered include M and Po."
         },
@@ -1623,7 +3779,35 @@
             "course_code": "",
             "duration": "",
             "aps": "22",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Accounting",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                {
+                    "subject": "Mathematical Literacy",
+                    "level": "5",
+                    "percentage": "60"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English minimum level 4; Accounting or Mathematics or Technical Mathematics minimum level 3; or Mathematical Literacy minimum level 5. APS is 22 with Mathematics or Technical Mathematics, or 23 with Accounting, or 24 with Mathematical Literacy. Closing dates for applications: 30/9. The APS requirement is 22 with Mathematics or Technical Mathematics, or 23 with Accounting, or 24 with Mathematical Literacy. Other campuses where this programme is offered include M and Po."
         },
@@ -1632,7 +3816,35 @@
             "course_code": "",
             "duration": "",
             "aps": "22",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Accounting",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                {
+                    "subject": "Mathematical Literacy",
+                    "level": "5",
+                    "percentage": "60"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English minimum level 4; Accounting or Mathematics or Technical Mathematics minimum level 3; or Mathematical Literacy minimum level 5. APS is 22 with Accounting or Mathematics or Technical Mathematics, or 24 with Mathematical Literacy. Closing dates for applications: 30/9. The APS requirement is 22 with Accounting or Mathematics or Technical Mathematics, or 24 with Mathematical Literacy. Other campuses where this programme is offered include M and Po."
         },
@@ -1641,7 +3853,35 @@
             "course_code": "",
             "duration": "",
             "aps": "22",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Accounting",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                {
+                    "subject": "Mathematical Literacy",
+                    "level": "5",
+                    "percentage": "60"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English minimum level 4; Accounting or Mathematics or Technical Mathematics minimum level 3; or Mathematical Literacy minimum level 5. APS is 22 with Accounting or Mathematics or Technical Mathematics, or 24 with Mathematical Literacy. Closing dates for applications: 30/9. The APS requirement is 22 with Accounting or Mathematics or Technical Mathematics, or 24 with Mathematical Literacy."
         },
@@ -1665,7 +3905,30 @@
             "course_code": "",
             "duration": "",
             "aps": "22",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                {
+                    "subject": "Mathematical Literacy",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English minimum level 4; Mathematics or Technical Mathematics minimum level 3; or Mathematical Literacy minimum level 4. APS is 22 with Mathematics or Technical Mathematics, or 23 with Mathematical Literacy. Closing dates for applications: 30/9. The APS requirement is 22 with Mathematics or Technical Mathematics, or 23 with Mathematical Literacy."
         }
