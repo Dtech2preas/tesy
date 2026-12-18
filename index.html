@@ -790,15 +790,18 @@
 
             if(!currentWhatIfUniEngine) return;
             const result = currentWhatIfUniEngine.calculateEligibility(course, userMarks, userAps, userFps);
+            const manualReview = result.status === 'manual-review';
+            const stellenboschMarksCheck = uniId === 'stellenbosch' && course.source_url;
+            const matchSummary = manualReview ? '<strong>Confirm with the university</strong>'
+                : stellenboschMarksCheck ? `<strong>${result.status === 'eligible' ? 'Meets published marks' : 'Published marks not met'}</strong>`
+                : `<strong>Current Match:</strong> <span class="rec-badge ${result.likelihood >= 80 ? 'badge-high' : result.likelihood >= 60 ? 'badge-med' : 'badge-low'}">${result.likelihood}%</span>`;
 
             let html = `
                 <div class="rec-card fade-in" style="flex-direction:column; align-items:flex-start;">
                     <h3 style="margin-top:0; color:var(--primary-accent);">${course.course_name}</h3>
-                    <div style="margin-bottom:10px;">
-                        <strong>Current Match:</strong> <span class="rec-badge ${result.likelihood >= 80 ? 'badge-high' : result.likelihood >= 60 ? 'badge-med' : 'badge-low'}">${result.likelihood}%</span>
-                    </div>
+                    <div style="margin-bottom:10px;">${matchSummary}</div>
                     <p style="margin-bottom:15px; color: var(--text-color);"><strong>Analysis:</strong> ${result.reason}</p>
-                    <p style="margin:0; font-size:0.9em; color: #666;"><em>To improve your chances, focus on increasing marks in any specifically required subjects mentioned above, or boost your overall APS/FPS.</em></p>
+                    ${stellenboschMarksCheck ? '<a href="stellenbosch.html">View Stellenbosch requirements and sources</a>' : manualReview ? '' : '<p style="margin:0; font-size:0.9em; color: #666;"><em>To improve your chances, focus on increasing marks in any specifically required subjects mentioned above, or boost your overall APS/FPS.</em></p>'}
                 </div>
                 <button class="btn btn-primary btn-block" style="margin-top: 15px;" onclick="downloadPDF('what-if-result', 'DTECH_WhatIf_Analysis.pdf', 'What-If Analysis')">
                     <svg class="icon" viewBox="0 0 24 24"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>

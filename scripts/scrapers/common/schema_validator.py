@@ -40,16 +40,20 @@ def validate_university(uni_id: str) -> dict:
                 errors.append(f"{faculty}[{idx}]: missing course_name")
 
             has_score = any(
-                course.get(k) for k in ("aps", "fps", "aps_range", "min_aps", "bands", "aps_by_subject")
+                course.get(k) for k in ("aps", "fps", "aps_range", "min_aps", "bands", "aps_by_subject", "nsc_average")
             )
             if not has_score:
                 missing_score += 1
 
             reqs = course.get("required_subjects")
-            if not reqs:
+            routes = course.get("requirement_routes", [])
+            if not reqs and not routes and not course.get("min_subjects"):
                 missing_reqs += 1
-            elif isinstance(reqs, list):
-                for r in reqs:
+            subject_groups = [reqs] + [route.get("subjects") for route in routes]
+            for group in subject_groups:
+                if not isinstance(group, list):
+                    continue
+                for r in group:
                     items = r if isinstance(r, list) else [r]
                     for item in items:
                         if isinstance(item, dict):

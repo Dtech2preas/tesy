@@ -70,7 +70,7 @@
 
         async function init() {
             const marksStr = localStorage.getItem('userMarks');
-            if (!marksStr) {
+            if (!marksStr && uniId !== 'stellenbosch') {
                 document.getElementById('selected-course-container').innerHTML = `
                     <div class="card" style="text-align:center; border-color:var(--error-color);">
                         <h3 style="color:var(--error-color)">No subjects found</h3>
@@ -81,8 +81,12 @@
                 return;
             }
 
-            userMarks = JSON.parse(marksStr);
+            userMarks = JSON.parse(marksStr || '[]');
             userAps = parseInt(localStorage.getItem('userAps') || '0', 10);
+            if ('stellenbosch' === 'univen') {
+                const { calculateUnivenAps } = await import('./universities/univen/module.js');
+                userAps = calculateUnivenAps(userMarks);
+            }
             userFps = parseInt(localStorage.getItem('userFps') || '0', 10);
 
             let subStrings = userMarks.filter(m => m.subject.toLowerCase() !== 'life orientation' && m.subject.toLowerCase() !== 'lo')
@@ -90,11 +94,11 @@
                                       .join(' &bull; ');
 
             let infoDiv = document.getElementById('user-info');
-            infoDiv.classList.remove('hidden');
+            if (userMarks.length) infoDiv.classList.remove('hidden');
             infoDiv.innerHTML = `
                 <div>
                     <span style="display:block; color:#888; font-size:0.8em; text-transform:uppercase; letter-spacing:1px;">Your Profile</span>
-                    <span style="font-size:1.5em; font-weight:bold; color:var(--primary-accent)">APS: ${userAps} <span style="color:#666; font-size:0.8em; font-weight:normal;">|</span> FPS: ${userFps}</span>
+                    <span style="font-size:1.5em; font-weight:bold; color:var(--primary-accent)">${'stellenbosch' === 'univen' ? `UNIVEN APS: ${userAps.toFixed(1)}` : `APS: ${userAps}`} <span style="color:#666; font-size:0.8em; font-weight:normal;">|</span> FPS: ${userFps}</span>
                 </div>
                 <div style="color: var(--muted-text); font-size: 0.85rem; flex: 1; text-align: right; min-width: 220px;">
                     ${subStrings}
@@ -156,36 +160,55 @@
         function renderCourseCard(course) {
             const container = document.getElementById('selected-course-container');
 
+            const describeGroup = group => (Array.isArray(group) ? group : [group]).filter(s => s.subject).map(s => {
+                if (uniId === 'stellenbosch' && course.source_url) {
+                    const range = s.below_percentage === undefined ? '' : ` to below ${s.below_percentage}%`;
+                    return `${s.subject} ${s.percentage}%${range}`;
+                }
+                const level = s.level && s.level !== 'Unspecified' ? ` (Level ${s.level})` : '';
+                const percentage = s.percentage ? ` (${String(s.percentage).replace(/%$/, '')}%)` : '';
+                return `${s.subject}${level}${percentage}`;
+            }).join(' OR ');
+
             let reqsHtml = '';
             if (course.required_subjects && course.required_subjects.length > 0) {
                 let subs = course.required_subjects.map(group => {
-                    const reqStr = (Array.isArray(group) ? group : [group]).filter(s => s.subject).map(s => {
-                        const level = s.level && s.level !== 'Unspecified' ? ` (Level ${s.level})` : '';
-                        const percentage = s.percentage ? ` (${String(s.percentage).replace(/%$/, '')}%)` : '';
-                        return `${s.subject}${level}${percentage}`;
-                    }).join(' OR ');
+                    const reqStr = describeGroup(group);
                     if (!reqStr) return '';
                     return `<div style="background:rgba(255,255,255,0.05); padding:8px 12px; border-radius:4px; margin-bottom:5px;">${reqStr}</div>`;
                 }).filter(str => str !== '').join('');
                 reqsHtml = subs ? `<div style="margin: 10px 0;">${subs}</div>` : '<p style="color:var(--muted-text);">None specified.</p>';
-            } else {
+            } else if (!course.requirement_routes && !course.min_subjects) {
                 reqsHtml = `<p style="color:var(--muted-text);">None specified.</p>`;
             }
+            if (course.requirement_routes) {
+                const routes = course.requirement_routes.map(route => `<li><strong>${route.label}</strong><ul>${route.subjects.map(group => `<li>${describeGroup(group)}</li>`).join('')}</ul></li>`).join('');
+                reqsHtml += `<p>Meet all requirements in one of the following routes:</p><ul>${routes}</ul>`;
+            }
+            if (course.min_subjects) {
+                const { count, percentage, subjects } = course.min_subjects;
+                reqsHtml += `<p>${count} subjects at ${percentage}% each${subjects ? ` from: ${subjects.join(', ')}` : ', excluding Life Orientation'}.</p>`;
+            }
 
-            if (course.subject_choices) {
-                const { count, subjects, level } = course.subject_choices;
-                reqsHtml += `<div style="margin:10px 0;">${count} ${subjects ? `of: ${subjects.join(', ')}` : 'additional content subjects'} (Level ${level} each)</div>`;
+            const subjectChoices = course.subject_choices || [];
+            for (const { count, subjects, level, percentage } of Array.isArray(subjectChoices) ? subjectChoices : [subjectChoices]) {
+                const minimum = 'stellenbosch' === 'univen' ? `${percentage}%` : `Level ${level}`;
+                reqsHtml += `<div style="margin:10px 0;">${count} ${subjects ? `of: ${subjects.join(', ')}` : ('stellenbosch' === 'univen' ? 'recognised subjects' : 'additional content subjects')} (${minimum} each)</div>`;
             }
 
             let scoreHtml = [];
             for (const [subject, aps] of Object.entries(course.aps_by_subject || {})) {
                 scoreHtml.push(`<div class="stat-box" style="padding:8px;"><span class="stat-label">APS with ${subject}</span><strong>${aps}</strong></div>`);
             }
-            if (course.aps) scoreHtml.push(`<div class="stat-box" style="padding:8px;"><span class="stat-label">APS</span><span style="font-size:1.25rem; font-weight:bold; color:var(--text-color);">${course.aps}</span></div>`);
+            if (course.aps && ('stellenbosch' !== 'univen' || !course.aps_range)) scoreHtml.push(`<div class="stat-box" style="padding:8px;"><span class="stat-label">${'stellenbosch' === 'univen' ? 'Minimum UNIVEN APS' : 'APS'}</span><span style="font-size:1.25rem; font-weight:bold; color:var(--text-color);">${course.aps}</span></div>`);
             if (course.aps_range) scoreHtml.push(`<div class="stat-box" style="padding:8px;"><span class="stat-label">APS Range</span><span style="font-size:1.25rem; font-weight:bold; color:var(--text-color);">${course.aps_range}</span></div>`);
             if (course.fps) scoreHtml.push(`<div class="stat-box" style="padding:8px;"><span class="stat-label">FPS</span><span style="font-size:1.25rem; font-weight:bold; color:var(--text-color);">${course.fps}</span></div>`);
+            if (course.nsc_average !== undefined) {
+                const range = course.nsc_average_below === undefined ? '' : ` to below ${course.nsc_average_below}%`;
+                scoreHtml.push(`<div class="stat-box" style="padding:8px;"><span class="stat-label">NSC average (excluding Life Orientation)</span><strong>${course.nsc_average}%${range}</strong></div>`);
+            }
 
-            let detailsHtml = scoreHtml.length > 0 ? scoreHtml.join('') : '<div class="stat-box" style="padding:8px;"><span class="stat-label">APS</span><span style="font-size:1.25rem; font-weight:bold; color:var(--text-color);">N/A</span></div>';
+            let detailsHtml = scoreHtml.length > 0 || uniId === 'stellenbosch' ? scoreHtml.join('') : '<div class="stat-box" style="padding:8px;"><span class="stat-label">APS</span><span style="font-size:1.25rem; font-weight:bold; color:var(--text-color);">N/A</span></div>';
 
             let nonAcademicHtml = '';
             if (course.nonAcademicRequirements && course.nonAcademicRequirements.length > 0) {
@@ -204,7 +227,16 @@
             let extraInfo = '';
             if (course.duration) extraInfo += ` • ${course.duration} years`;
             if (course.course_code) extraInfo += ` • Code: ${course.course_code}`;
-            if (course.source_page && 'stellenbosch' === 'ump') extraInfo += ` • <a href="https://d1yqwmn8pjyrsu.cloudfront.net/pdf-prospectus/University-Of-Mpumalanga-(UMP)-Prospectus-2026.pdf#page=${course.source_page}">2026 prospectus listing, PDF p. ${course.source_page}</a>`;
+            if ('stellenbosch' === 'ump') {
+                if (course.source_page) extraInfo += ` • <a href="https://www.ump.ac.za/getattachment/Study-with-us/Application-Process/Online-Applications/Undergraduate-Programmes.pdf.aspx?lang=en-US#page=${course.source_page}">Official UMP prospectus, p. ${course.source_page}</a>`;
+                if (course.source_url) extraInfo += ` • <a href="${course.source_url}">Official UMP programme page</a>`;
+            }
+            if ('stellenbosch' === 'univen' && course.source_url) extraInfo += ` • <a href="${course.source_url}">Official 2027 prospectus, PDF p. ${course.source_page}</a>`;
+            if (uniId === 'stellenbosch' && course.source_url) {
+                const sourceLabel = course.source_url.includes('yearbook') ? 'Official 2027 yearbook' : 'Official 2027 prospectus';
+                extraInfo += ` • <a href="${course.source_url}">${sourceLabel}</a>`;
+                if (course.supplementary_source_url) extraInfo += ` • <a href="${course.supplementary_source_url}">Faculty admission guidance</a>`;
+            }
 
             const notesHtml = course.admission_notes?.length
                 ? `<h4>Admission notes</h4><ul>${course.admission_notes.map(note => `<li>${note}</li>`).join('')}</ul>` : '';
@@ -225,10 +257,14 @@
                     ${reqsHtml}
                     ${notesHtml}
                     ${ncvHtml}
+                    ${'stellenbosch' === 'univen' ? `${nonAcademicHtml}<p>UNIVEN also checks the NSC endorsement and general admission requirements in the prospectus.</p>` : ''}
+                    ${uniId === 'stellenbosch' ? `${nonAcademicHtml}<p>Stellenbosch also checks the relevant NSC endorsement and applies faculty selection criteria.</p>` : ''}
 
                     <div id="check-instruction" style="margin-top: 20px; padding: 15px; background: rgba(255,255,255,0.05); border: 1px solid var(--primary-accent); border-radius: 4px; text-align: center;">
+                        ${course.manual_review ? `<h4>Confirm with the university</h4><p>${course.manual_review}</p>` : !userMarks.length && uniId === 'stellenbosch' ? `<a href="index.html">Enter your marks to check the published minimums</a>` : `
                         <h4 style="color:var(--primary-accent); margin-top:0; margin-bottom:10px; text-transform:uppercase; font-size:1em; letter-spacing:1px;">Calculate My Eligibility</h4>
                         <button id="calculate-btn" class="btn btn-primary" style="margin-top:15px; margin-left:auto; margin-right:auto;" onclick="window.runEligibilityCheck()">Calculate Results</button>
+                        `}
                     </div>
 
                     <div id="check-loader" class="hidden">
@@ -245,6 +281,7 @@
 
         window.runEligibilityCheck = function() {
             if (!currentSelectedCourse || !uniEngine) return;
+            const course = currentSelectedCourse;
 
             const instruction = document.getElementById('check-instruction');
             const loader = document.getElementById('check-loader');
@@ -257,6 +294,7 @@
             if (loader) loader.classList.remove('hidden');
 
             setTimeout(() => {
+                if (course !== currentSelectedCourse || !resultBox.isConnected) return;
                 let result = uniEngine.calculateEligibility(currentSelectedCourse, userMarks, userAps, userFps);
                 window.currentBreakdownData = result.breakdown;
 
@@ -269,9 +307,12 @@
                 else if(likelihoodClass === 'likelihood-med') colorClass = '#ffaa00';
                 else colorClass = 'var(--error-color)';
 
+                const heading = uniId === 'stellenbosch' && currentSelectedCourse.source_url
+                    ? `<div style="font-weight:bold; color:${result.status === 'eligible' ? 'var(--success-color)' : 'var(--error-color)'}; margin:15px 0;">${result.status === 'eligible' ? 'Meets published marks' : 'Published marks not met'}</div>`
+                    : `<div style="text-transform: uppercase; letter-spacing: 1px; color: #888; font-size:0.9em;">Likelihood of Acceptance</div>
+                       <div style="font-size: 4em; font-weight: bold; color: ${colorClass}; line-height:1; margin: 15px 0;">${result.likelihood}%</div>`;
                 resultBox.innerHTML = `
-                    <div style="text-transform: uppercase; letter-spacing: 1px; color: #888; font-size:0.9em;">Likelihood of Acceptance</div>
-                    <div style="font-size: 4em; font-weight: bold; color: ${colorClass}; line-height:1; margin: 15px 0;">${result.likelihood}%</div>
+                    ${heading}
                     <div style="font-size: 0.95rem; color: var(--muted-text); margin-bottom: 16px;">${result.reason}</div>
                     <button class="btn btn-outline" onclick="openBreakdownModal()">
                         <svg class="icon" viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM9 17H7v-7h2v7zm4 0h-2V7h2v10zm4 0h-2v-4h2v4z"/></svg>

@@ -91,7 +91,7 @@ template = r"""<!DOCTYPE html>
 
         async function init() {{
             const marksStr = localStorage.getItem('userMarks');
-            if (!marksStr) {{
+            if (!marksStr && uniId !== 'stellenbosch') {{
                 document.getElementById('selected-course-container').innerHTML = `
                     <div class="card" style="text-align:center; border-color:var(--error-color);">
                         <h3 style="color:var(--error-color)">No subjects found</h3>
@@ -102,7 +102,7 @@ template = r"""<!DOCTYPE html>
                 return;
             }}
 
-            userMarks = JSON.parse(marksStr);
+            userMarks = JSON.parse(marksStr || '[]');
             userAps = parseInt(localStorage.getItem('userAps') || '0', 10);
             if ('{uni_id}' === 'univen') {{
                 const {{ calculateUnivenAps }} = await import('./universities/univen/module.js');
@@ -115,7 +115,7 @@ template = r"""<!DOCTYPE html>
                                       .join(' &bull; ');
 
             let infoDiv = document.getElementById('user-info');
-            infoDiv.classList.remove('hidden');
+            if (userMarks.length) infoDiv.classList.remove('hidden');
             infoDiv.innerHTML = `
                 <div>
                     <span style="display:block; color:#888; font-size:0.8em; text-transform:uppercase; letter-spacing:1px;">Your Profile</span>
@@ -181,20 +181,34 @@ template = r"""<!DOCTYPE html>
         function renderCourseCard(course) {{
             const container = document.getElementById('selected-course-container');
 
+            const describeGroup = group => (Array.isArray(group) ? group : [group]).filter(s => s.subject).map(s => {{
+                if (uniId === 'stellenbosch' && course.source_url) {{
+                    const range = s.below_percentage === undefined ? '' : ` to below ${{s.below_percentage}}%`;
+                    return `${{s.subject}} ${{s.percentage}}%${{range}}`;
+                }}
+                const level = s.level && s.level !== 'Unspecified' ? ` (Level ${{s.level}})` : '';
+                const percentage = s.percentage ? ` (${{String(s.percentage).replace(/%$/, '')}}%)` : '';
+                return `${{s.subject}}${{level}}${{percentage}}`;
+            }}).join(' OR ');
+
             let reqsHtml = '';
             if (course.required_subjects && course.required_subjects.length > 0) {{
                 let subs = course.required_subjects.map(group => {{
-                    const reqStr = (Array.isArray(group) ? group : [group]).filter(s => s.subject).map(s => {{
-                        const level = s.level && s.level !== 'Unspecified' ? ` (Level ${{s.level}})` : '';
-                        const percentage = s.percentage ? ` (${{String(s.percentage).replace(/%$/, '')}}%)` : '';
-                        return `${{s.subject}}${{level}}${{percentage}}`;
-                    }}).join(' OR ');
+                    const reqStr = describeGroup(group);
                     if (!reqStr) return '';
                     return `<div style="background:rgba(255,255,255,0.05); padding:8px 12px; border-radius:4px; margin-bottom:5px;">${{reqStr}}</div>`;
                 }}).filter(str => str !== '').join('');
                 reqsHtml = subs ? `<div style="margin: 10px 0;">${{subs}}</div>` : '<p style="color:var(--muted-text);">None specified.</p>';
-            }} else {{
+            }} else if (!course.requirement_routes && !course.min_subjects) {{
                 reqsHtml = `<p style="color:var(--muted-text);">None specified.</p>`;
+            }}
+            if (course.requirement_routes) {{
+                const routes = course.requirement_routes.map(route => `<li><strong>${{route.label}}</strong><ul>${{route.subjects.map(group => `<li>${{describeGroup(group)}}</li>`).join('')}}</ul></li>`).join('');
+                reqsHtml += `<p>Meet all requirements in one of the following routes:</p><ul>${{routes}}</ul>`;
+            }}
+            if (course.min_subjects) {{
+                const {{ count, percentage, subjects }} = course.min_subjects;
+                reqsHtml += `<p>${{count}} subjects at ${{percentage}}% each${{subjects ? ` from: ${{subjects.join(', ')}}` : ', excluding Life Orientation'}}.</p>`;
             }}
 
             const subjectChoices = course.subject_choices || [];
@@ -210,8 +224,12 @@ template = r"""<!DOCTYPE html>
             if (course.aps && ('{uni_id}' !== 'univen' || !course.aps_range)) scoreHtml.push(`<div class="stat-box" style="padding:8px;"><span class="stat-label">${{'{uni_id}' === 'univen' ? 'Minimum UNIVEN APS' : 'APS'}}</span><span style="font-size:1.25rem; font-weight:bold; color:var(--text-color);">${{course.aps}}</span></div>`);
             if (course.aps_range) scoreHtml.push(`<div class="stat-box" style="padding:8px;"><span class="stat-label">APS Range</span><span style="font-size:1.25rem; font-weight:bold; color:var(--text-color);">${{course.aps_range}}</span></div>`);
             if (course.fps) scoreHtml.push(`<div class="stat-box" style="padding:8px;"><span class="stat-label">FPS</span><span style="font-size:1.25rem; font-weight:bold; color:var(--text-color);">${{course.fps}}</span></div>`);
+            if (course.nsc_average !== undefined) {{
+                const range = course.nsc_average_below === undefined ? '' : ` to below ${{course.nsc_average_below}}%`;
+                scoreHtml.push(`<div class="stat-box" style="padding:8px;"><span class="stat-label">NSC average (excluding Life Orientation)</span><strong>${{course.nsc_average}}%${{range}}</strong></div>`);
+            }}
 
-            let detailsHtml = scoreHtml.length > 0 ? scoreHtml.join('') : '<div class="stat-box" style="padding:8px;"><span class="stat-label">APS</span><span style="font-size:1.25rem; font-weight:bold; color:var(--text-color);">N/A</span></div>';
+            let detailsHtml = scoreHtml.length > 0 || uniId === 'stellenbosch' ? scoreHtml.join('') : '<div class="stat-box" style="padding:8px;"><span class="stat-label">APS</span><span style="font-size:1.25rem; font-weight:bold; color:var(--text-color);">N/A</span></div>';
 
             let nonAcademicHtml = '';
             if (course.nonAcademicRequirements && course.nonAcademicRequirements.length > 0) {{
@@ -235,6 +253,11 @@ template = r"""<!DOCTYPE html>
                 if (course.source_url) extraInfo += ` • <a href="${{course.source_url}}">Official UMP programme page</a>`;
             }}
             if ('{uni_id}' === 'univen' && course.source_url) extraInfo += ` • <a href="${{course.source_url}}">Official 2027 prospectus, PDF p. ${{course.source_page}}</a>`;
+            if (uniId === 'stellenbosch' && course.source_url) {{
+                const sourceLabel = course.source_url.includes('yearbook') ? 'Official 2027 yearbook' : 'Official 2027 prospectus';
+                extraInfo += ` • <a href="${{course.source_url}}">${{sourceLabel}}</a>`;
+                if (course.supplementary_source_url) extraInfo += ` • <a href="${{course.supplementary_source_url}}">Faculty admission guidance</a>`;
+            }}
 
             const notesHtml = course.admission_notes?.length
                 ? `<h4>Admission notes</h4><ul>${{course.admission_notes.map(note => `<li>${{note}}</li>`).join('')}}</ul>` : '';
@@ -256,9 +279,10 @@ template = r"""<!DOCTYPE html>
                     ${{notesHtml}}
                     ${{ncvHtml}}
                     ${{'{uni_id}' === 'univen' ? `${{nonAcademicHtml}}<p>UNIVEN also checks the NSC endorsement and general admission requirements in the prospectus.</p>` : ''}}
+                    ${{uniId === 'stellenbosch' ? `${{nonAcademicHtml}}<p>Stellenbosch also checks the relevant NSC endorsement and applies faculty selection criteria.</p>` : ''}}
 
                     <div id="check-instruction" style="margin-top: 20px; padding: 15px; background: rgba(255,255,255,0.05); border: 1px solid var(--primary-accent); border-radius: 4px; text-align: center;">
-                        ${{course.manual_review ? `<h4>Confirm with the university</h4><p>${{course.manual_review}}</p>` : `
+                        ${{course.manual_review ? `<h4>Confirm with the university</h4><p>${{course.manual_review}}</p>` : !userMarks.length && uniId === 'stellenbosch' ? `<a href="index.html">Enter your marks to check the published minimums</a>` : `
                         <h4 style="color:var(--primary-accent); margin-top:0; margin-bottom:10px; text-transform:uppercase; font-size:1em; letter-spacing:1px;">Calculate My Eligibility</h4>
                         <button id="calculate-btn" class="btn btn-primary" style="margin-top:15px; margin-left:auto; margin-right:auto;" onclick="window.runEligibilityCheck()">Calculate Results</button>
                         `}}
@@ -278,6 +302,7 @@ template = r"""<!DOCTYPE html>
 
         window.runEligibilityCheck = function() {{
             if (!currentSelectedCourse || !uniEngine) return;
+            const course = currentSelectedCourse;
 
             const instruction = document.getElementById('check-instruction');
             const loader = document.getElementById('check-loader');
@@ -290,6 +315,7 @@ template = r"""<!DOCTYPE html>
             if (loader) loader.classList.remove('hidden');
 
             setTimeout(() => {{
+                if (course !== currentSelectedCourse || !resultBox.isConnected) return;
                 let result = uniEngine.calculateEligibility(currentSelectedCourse, userMarks, userAps, userFps);
                 window.currentBreakdownData = result.breakdown;
 
@@ -302,9 +328,12 @@ template = r"""<!DOCTYPE html>
                 else if(likelihoodClass === 'likelihood-med') colorClass = '#ffaa00';
                 else colorClass = 'var(--error-color)';
 
+                const heading = uniId === 'stellenbosch' && currentSelectedCourse.source_url
+                    ? `<div style="font-weight:bold; color:${{result.status === 'eligible' ? 'var(--success-color)' : 'var(--error-color)'}}; margin:15px 0;">${{result.status === 'eligible' ? 'Meets published marks' : 'Published marks not met'}}</div>`
+                    : `<div style="text-transform: uppercase; letter-spacing: 1px; color: #888; font-size:0.9em;">Likelihood of Acceptance</div>
+                       <div style="font-size: 4em; font-weight: bold; color: ${{colorClass}}; line-height:1; margin: 15px 0;">${{result.likelihood}}%</div>`;
                 resultBox.innerHTML = `
-                    <div style="text-transform: uppercase; letter-spacing: 1px; color: #888; font-size:0.9em;">Likelihood of Acceptance</div>
-                    <div style="font-size: 4em; font-weight: bold; color: ${{colorClass}}; line-height:1; margin: 15px 0;">${{result.likelihood}}%</div>
+                    ${{heading}}
                     <div style="font-size: 0.95rem; color: var(--muted-text); margin-bottom: 16px;">${{result.reason}}</div>
                     <button class="btn btn-outline" onclick="openBreakdownModal()">
                         <svg class="icon" viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM9 17H7v-7h2v7zm4 0h-2V7h2v10zm4 0h-2v-4h2v4z"/></svg>
