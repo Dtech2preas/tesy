@@ -31,6 +31,21 @@ test('Event Management accepts Technical Mathematics at APS 21 and Level 4', () 
     assert.equal(calculate(name, [english, mark('Technical Mathematics', 50)], 21).status, 'eligible');
 });
 
+test('Culinary Arts requires English Home Language and the applicable maths cutoff', () => {
+    const name = 'Diploma in Culinary Arts';
+    const maths = mark('Mathematical Literacy', 50);
+    assert.equal(calculate(name, [english, afrikaans, maths], 27).status, 'eligible');
+    assert.equal(calculate(name, [english, afrikaans, maths], 26).status, 'ineligible');
+    assert.equal(calculate(name, [mark('English First Additional Language'), afrikaans, maths], 30).status, 'ineligible');
+});
+
+test('Entrepreneurship checks the commerce subject minimum', () => {
+    const name = 'Diploma in Entrepreneurship';
+    const marks = [english, mark('Mathematics', 40)];
+    assert.equal(calculate(name, [...marks, mark('Business Studies', 49)], 22).status, 'ineligible');
+    assert.equal(calculate(name, [...marks, mark('Business Studies', 50)], 22).status, 'eligible');
+});
+
 test('Forestry needs two distinct subjects from its list', () => {
     const name = 'Bachelor of Science in Forestry';
     const marks = [english, mark('Mathematics'), mark('Physical Sciences'), mark('Geography')];

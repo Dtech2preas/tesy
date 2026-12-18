@@ -1,6 +1,47 @@
 {
     "Faculty of Economics, Development and Business Sciences": [
         {
+            "course_name": "Diploma in Culinary Arts",
+            "duration": 3,
+            "credits": 360,
+            "source_url": "https://www.ump.ac.za/Study-with-us/Faculties-and-Schools/Faculty-of-Economics,-Development-and-Business-Sci/School-of-Hospitality-and-Tourism-Management/Diploma-in-Culinary-Arts.aspx",
+            "aps_by_subject": { "Mathematics": 26, "Mathematical Literacy": 27 },
+            "required_subjects": [
+                { "subject": "English Home Language", "level": "4", "percentage": "50" },
+                [{ "subject": "Mathematics", "level": "3", "percentage": "40" }, { "subject": "Mathematical Literacy", "level": "4", "percentage": "50" }],
+                { "subject": "Additional Language", "level": "Unspecified", "minPercent": 0 }
+            ],
+            "admission_notes": ["Diploma endorsement and any other four modules. Recognition of Prior Learning and Credit Accumulation and Transfer may apply."],
+            "ncv_requirements": "NCV Level 4 in Hospitality: English 50–59%, Mathematics or Technical Mathematics 30–39% or Mathematical Literacy 40–49%, and Food Preparation at 50% or higher."
+        },
+        {
+            "course_name": "Diploma in Entrepreneurship",
+            "duration": 3,
+            "credits": 360,
+            "source_url": "https://www.ump.ac.za/Study-with-us/Faculties-and-Schools/Faculty-of-Economics,-Development-and-Business-Sci/School-of-Development-Studies/Diploma-in-Entrepreneurship-Website-Information.aspx",
+            "aps_by_subject": { "Mathematics": 22, "Mathematical Literacy": 26 },
+            "required_subjects": [
+                { "subject": "English", "level": "4", "percentage": "50" },
+                [{ "subject": "Mathematics", "level": "3", "percentage": "40" }, { "subject": "Mathematical Literacy", "level": "5", "percentage": "60" }]
+            ],
+            "subject_choices": { "count": 1, "subjects": ["Business Studies", "Economics", "Accounting", "Tourism"], "level": 4, "percentage": 50 },
+            "admission_notes": ["NSC with admission to a diploma or equivalent. UMP lists these commerce subjects as examples; confirm other commerce subjects directly with UMP. Recognition of Prior Learning may apply."],
+            "ncv_requirements": "NCV in Business, Commerce and Management Studies: three fundamental subjects at 60–69%, including English and Mathematics or Mathematical Literacy, and three relevant vocational subjects at 70–79%."
+        },
+        {
+            "course_name": "Bachelor of Arts in Media, Communication and Culture",
+            "duration": 3,
+            "credits": 360,
+            "source_url": "https://www.ump.ac.za/Study-with-us/Faculties-and-Schools/Faculty-of-Economics,-Development-and-Business-Sci/School-of-Social-Sciences/Bachelor-of-Arts-in-Media,-Communication-and-Cultu.aspx",
+            "aps": 32,
+            "required_subjects": [
+                { "subject": "English", "level": "4", "percentage": "50" },
+                { "subject": "Second Language", "level": "4", "percentage": "50" },
+                [{ "subject": "Mathematics", "level": "2", "percentage": "30" }, { "subject": "Mathematical Literacy", "level": "3", "percentage": "40" }]
+            ],
+            "admission_notes": ["NSC with admission to a bachelor's degree or equivalent. A relevant 360-credit diploma may be considered."]
+        },
+        {
             "course_name": "Higher Certificate in Event Management",
             "duration": 1,
             "credits": 120,

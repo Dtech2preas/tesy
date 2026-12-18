@@ -39,6 +39,18 @@ export default class extends UniversityModule {
             return selected || req;
         });
 
+        const englishHome = requiredSubjects.find(req => req.subject === 'English Home Language');
+        if (englishHome) {
+            const mark = userMarks.find(mark => /^(english home language|engl hl)$/i.test(mark.subject.trim()));
+            const minimum = getMinForRequirement(englishHome);
+            if (!mark || mark.percentage < minimum) {
+                return fail(`English Home Language at ${minimum}% or higher is required.`, [{
+                    requirement: englishHome.subject, requiredMark: `${minimum}%`,
+                    userSubject: mark?.subject || 'None', userMark: mark ? `${mark.percentage}%` : '—', status: 'Fail'
+                }]);
+            }
+        }
+
         if (course.aps_method === 'foundation_phase') {
             const languages = userMarks.filter(isLanguage).map(apsLevel).sort((a, b) => b - a).slice(0, 2);
             const maths = match(route[0]);

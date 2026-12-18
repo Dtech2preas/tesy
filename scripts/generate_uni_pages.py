@@ -225,7 +225,10 @@ template = r"""<!DOCTYPE html>
             let extraInfo = '';
             if (course.duration) extraInfo += ` • ${{course.duration}} years`;
             if (course.course_code) extraInfo += ` • Code: ${{course.course_code}}`;
-            if (course.source_page && '{uni_id}' === 'ump') extraInfo += ` • <a href="https://d1yqwmn8pjyrsu.cloudfront.net/pdf-prospectus/University-Of-Mpumalanga-(UMP)-Prospectus-2026.pdf#page=${{course.source_page}}">2026 prospectus listing, PDF p. ${{course.source_page}}</a>`;
+            if ('{uni_id}' === 'ump') {{
+                if (course.source_page) extraInfo += ` • <a href="https://www.ump.ac.za/getattachment/Study-with-us/Application-Process/Online-Applications/Undergraduate-Programmes.pdf.aspx?lang=en-US#page=${{course.source_page}}">Official UMP prospectus, p. ${{course.source_page}}</a>`;
+                if (course.source_url) extraInfo += ` • <a href="${{course.source_url}}">Official UMP programme page</a>`;
+            }}
 
             const notesHtml = course.admission_notes?.length
                 ? `<h4>Admission notes</h4><ul>${{course.admission_notes.map(note => `<li>${{note}}</li>`).join('')}}</ul>` : '';
