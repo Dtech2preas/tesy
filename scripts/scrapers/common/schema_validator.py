@@ -40,7 +40,7 @@ def validate_university(uni_id: str) -> dict:
                 errors.append(f"{faculty}[{idx}]: missing course_name")
 
             has_score = any(
-                course.get(k) for k in ("aps", "fps", "aps_range", "min_aps", "bands")
+                course.get(k) for k in ("aps", "fps", "aps_range", "min_aps", "bands", "aps_by_subject")
             )
             if not has_score:
                 missing_score += 1
