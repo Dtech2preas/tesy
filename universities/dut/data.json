@@ -1,0 +1,2578 @@
+{
+    "Faculty of Accounting and Informatics": [
+        {
+            "course_name": "Higher Certificate in Applied Sciences 44",
+            "duration": "1 year",
+            "aps": "18",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Diploma in Accounting",
+            "duration": "3 years",
+            "aps": "21",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Diploma in Information and Communications Technology: Business Analysis",
+            "duration": "3 years",
+            "aps": "21",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Diploma in Internal Auditing",
+            "duration": "3 years",
+            "aps": "21",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Diploma in Library and Information Studies",
+            "duration": "3 years",
+            "aps": "21",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Diploma in Management Accounting (Accredited by CIMA)",
+            "duration": "3 years",
+            "aps": "21",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Diploma in Taxation",
+            "duration": "3 years",
+            "aps": "21",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        }
+    ],
+    "Faculty of Applied Sciences": [
+        {
+            "course_name": "Higher Certificate in Sport Management Science 46",
+            "duration": "1 year",
+            "aps": "18",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Diploma in Fashion Design 65",
+            "duration": "3 years",
+            "aps": "21",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Diploma in Analytical Chemistry",
+            "duration": "3 years",
+            "aps": "21",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Diploma in Clothing Management",
+            "duration": "3 years",
+            "aps": "21",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Diploma in Consumer Sciences in Food and Nutrition",
+            "duration": "3 years",
+            "aps": "21",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Diploma in Sustainable Horticulture and Landscaping",
+            "duration": "3 years",
+            "aps": "21",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Diploma in Fashion Design",
+            "duration": "3 years",
+            "aps": "21",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        }
+    ],
+    "Faculty of Arts and Design": [
+        {
+            "course_name": "Diploma in Drama 63",
+            "duration": "3 years",
+            "aps": "21",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Diploma in Fine Art 68",
+            "duration": "3 years",
+            "aps": "21",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Diploma in Interior Design 70",
+            "duration": "3 years",
+            "aps": "21",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Diploma in Jewellery Design and Manufacture 71",
+            "duration": "3 years",
+            "aps": "21",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Diploma in Language Practice 73",
+            "duration": "3 years",
+            "aps": "21",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Higher Certificate in Performing Arts Technology 75",
+            "duration": "1 year",
+            "aps": "18",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Diploma in Pulp and Paper Technology 102",
+            "duration": "3 years",
+            "aps": "21",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Diploma in Public Administration: Local Government 151",
+            "duration": "3 years",
+            "aps": "21",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Diploma in Nautical Studies (Sea Going)",
+            "duration": "3 years",
+            "aps": "21",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Higher Certificate in Applied Sciences",
+            "duration": "1 year",
+            "aps": "18",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Diploma in Drama",
+            "duration": "3 years",
+            "aps": "21",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Diploma in Fine Art",
+            "duration": "3 years",
+            "aps": "21",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Diploma in Jewellery Design and Manufacture",
+            "duration": "3 years",
+            "aps": "21",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Diploma in Language Practice",
+            "duration": "3 years",
+            "aps": "21",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Higher Certificate in Performing Arts Technology",
+            "duration": "1 year",
+            "aps": "18",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Diploma in Pulp and Paper Technology",
+            "duration": "3 years",
+            "aps": "21",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        }
+    ],
+    "Faculty of Engineering and the Built Environment": [
+        {
+            "course_name": "Bachelor of the Built Environment in Architecture 91",
+            "duration": "3-4 years",
+            "aps": "24",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Bachelor of the Built Environment in Construction Studies 93",
+            "duration": "3-4 years",
+            "aps": "24",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Bachelor of the Built Environment in Geomatics 94",
+            "duration": "3-4 years",
+            "aps": "24",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Bachelor of the Built Environment in Urban and Regional Planning 96",
+            "duration": "3-4 years",
+            "aps": "24",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Diploma in Engineering Technology in Civil Engineering 98",
+            "duration": "3 years",
+            "aps": "21",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Diploma in Built Environment in Construction Studies 100",
+            "duration": "3 years",
+            "aps": "21",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Diploma in Business and Information Management (4 Year ECP - Durban)",
+            "duration": "3 years",
+            "aps": "21",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Bachelor of the Built Environment in Architecture",
+            "duration": "3-4 years",
+            "aps": "24",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Bachelor of the Built Environment in Construction Studies (BBE Construction Studies)",
+            "duration": "3-4 years",
+            "aps": "24",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Bachelor of the Built Environment (Construction Studies)",
+            "duration": "3-4 years",
+            "aps": "24",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Bachelor of the Built Environment in Geomatics (BBE Geomatics)",
+            "duration": "3-4 years",
+            "aps": "24",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Bachelor of the Built Environment in Urban and Regional Planning (BBURP1)",
+            "duration": "3-4 years",
+            "aps": "24",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Diploma in Engineering Technology in Civil Engineering",
+            "duration": "3 years",
+            "aps": "21",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Diploma in Built Environment in Construction Studies",
+            "duration": "3 years",
+            "aps": "21",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        }
+    ],
+    "Faculty of Health Sciences": [
+        {
+            "course_name": "Diploma in Somatology 128",
+            "duration": "3 years",
+            "aps": "21",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Higher Certificate in Dental Assisting 129",
+            "duration": "1 year",
+            "aps": "18",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Diploma in Somatology",
+            "duration": "3 years",
+            "aps": "21",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Higher Certificate in Dental Assisting",
+            "duration": "1 year",
+            "aps": "18",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Diploma in Public Administration",
+            "duration": "3 years",
+            "aps": "21",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        }
+    ],
+    "Faculty of Management Sciences": [
+        {
+            "course_name": "Diploma in Catering Management 133",
+            "duration": "3 years",
+            "aps": "21",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Diploma in Ecotourism Management 134",
+            "duration": "3 years",
+            "aps": "21",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Diploma in Hospitality Management 136",
+            "duration": "3 years",
+            "aps": "21",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Diploma in Management Sciences: Business Administration 138",
+            "duration": "3 years",
+            "aps": "21",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Diploma in Management Sciences: Business Law 140",
+            "duration": "3 years",
+            "aps": "21",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Diploma in Management Sciences: Human Resources 141",
+            "duration": "3 years",
+            "aps": "21",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Diploma in Management Sciences: Marketing 144",
+            "duration": "3 years",
+            "aps": "21",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Diploma in Management Sciences: Operations Management 146",
+            "duration": "3 years",
+            "aps": "21",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Diploma in Management Sciences: Public Relations & Communication Management 147",
+            "duration": "3 years",
+            "aps": "21",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Diploma in Management Sciences: Retail Management 149",
+            "duration": "3 years",
+            "aps": "21",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Diploma in Public Administration: Disaster and Risk Management 151",
+            "duration": "3 years",
+            "aps": "21",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Diploma in Public Administration: Public Management 151",
+            "duration": "3 years",
+            "aps": "21",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Diploma in Public Administration: Supply Chain Management 151",
+            "duration": "3 years",
+            "aps": "21",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Diploma in Tourism Management 154",
+            "duration": "3 years",
+            "aps": "21",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Diploma in Business and Information Management",
+            "duration": "3 years",
+            "aps": "21",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Diploma in Shipping and Logistics (Shore-based)",
+            "duration": "3 years",
+            "aps": "21",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Diploma in Catering Management",
+            "duration": "3 years",
+            "aps": "21",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Diploma in Ecotourism",
+            "duration": "3 years",
+            "aps": "21",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Diploma in Hospitality Management",
+            "duration": "3 years",
+            "aps": "21",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Diploma in Management Sciences: Business Administration",
+            "duration": "3 years",
+            "aps": "21",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Diploma in Management Sciences: Business Law",
+            "duration": "3 years",
+            "aps": "21",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Diploma in Management Sciences: Human Resources Management",
+            "duration": "3 years",
+            "aps": "21",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Diploma in Management Sciences: Marketing",
+            "duration": "3 years",
+            "aps": "21",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Diploma in Management Sciences: Operations Management",
+            "duration": "3 years",
+            "aps": "21",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Diploma in Management Sciences: Public Relations and Communication Management",
+            "duration": "3 years",
+            "aps": "21",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Diploma in Management Sciences: Retail Management",
+            "duration": "3 years",
+            "aps": "21",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        },
+        {
+            "course_name": "Diploma in Tourism",
+            "duration": "3 years",
+            "aps": "21",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "See DUT 2027 Prospectus (https://assets.apply.org.za/u-files/Prospectuses/DUT2027.pdf). Minimum NSC endorsement and published faculty points apply."
+        }
+    ]
+}
