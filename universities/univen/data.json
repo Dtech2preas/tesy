@@ -1,83 +1,35 @@
 {
     "Faculty of Humanities, Social Sciences and Education": [
         {
-            "course_name": "Bachelor of Arts Media Studies",
+            "course_name": "Bachelor of Arts (Media Studies)",
+            "duration": "3",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=13",
+            "source_page": 13,
             "course_code": "HSBAMS",
-            "duration": "3",
             "aps": "30",
             "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": "50"
-                },
-                {
-                    "subject": "African Languages",
-                    "level": "4",
-                    "percentage": "50"
-                }
-            ]
-        },
-        {
-            "course_name": "Bachelor of Arts Development Studies",
-            "course_code": "HSBADS",
-            "duration": "3",
-            "aps": "30",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": "50"
-                },
-                {
-                    "subject": "History",
-                    "level": "4",
-                    "percentage": "50"
-                },
-                {
-                    "subject": "Economics",
-                    "level": "4",
-                    "percentage": "50"
-                }
+                [
+                    {
+                        "subject": "English",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "African Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
             ]
         },
         {
             "course_name": "Bachelor of Arts",
+            "duration": "3",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=13",
+            "source_page": 13,
             "course_code": "HSBBA",
-            "duration": "3",
-            "aps": "30",
-            "required_subjects": []
-        },
-        {
-            "course_name": "Bachelor of Indigenous Knowledge Systems",
-            "course_code": "HSBIKS",
-            "duration": "4",
-            "aps": "30",
-            "required_subjects": []
-        },
-        {
-            "course_name": "Bachelor of Arts in Language Practice",
-            "course_code": "HSBALP",
-            "duration": "4",
-            "aps": "30",
-            "required_subjects": []
-        },
-        {
-            "course_name": "Bachelor of Arts in International Relations",
-            "course_code": "HSBAIR",
-            "duration": "3",
             "aps": "30",
             "required_subjects": [
-                {
-                    "subject": "History",
-                    "level": "4",
-                    "percentage": "50"
-                },
-                {
-                    "subject": "Economics",
-                    "level": "4",
-                    "percentage": "50"
-                },
                 {
                     "subject": "English",
                     "level": "4",
@@ -86,85 +38,290 @@
             ]
         },
         {
-            "course_name": "Bachelor of Arts, Youth in Development",
-            "course_code": "HSBAYD",
-            "duration": "4",
-            "aps": "30",
-            "required_subjects": []
-        },
-        {
-            "course_name": "Bachelor of Theology",
-            "course_code": "HSBBT",
+            "course_name": "Bachelor of Arts (Development Studies)",
             "duration": "3",
-            "aps": "30",
-            "required_subjects": []
-        },
-        {
-            "course_name": "Higher Certificate in Music",
-            "course_code": "HSCHCM",
-            "duration": "1",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=13",
+            "source_page": 13,
+            "course_code": "HSBADS",
             "aps": "30",
             "required_subjects": [
                 {
-                    "subject": "English"
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "History",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Economics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ]
+        },
+        {
+            "course_name": "Bachelor of Indigenous Knowledge Systems",
+            "duration": "4",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=13",
+            "source_page": 13,
+            "course_code": "HSBIKS",
+            "aps": "30",
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
                 }
+            ]
+        },
+        {
+            "course_name": "Bachelor of Arts in Language Practice",
+            "duration": "4",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=13",
+            "source_page": 13,
+            "course_code": "HSBALP",
+            "aps": "30",
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "African Language",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ]
+        },
+        {
+            "course_name": "Bachelor of Arts (English Language and Literature)",
+            "duration": "3",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=13",
+            "source_page": 13,
+            "course_code": "HSBAEL",
+            "aps": "30",
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ]
+        },
+        {
+            "course_name": "Bachelor of Arts in International Relations",
+            "duration": "3",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=13",
+            "source_page": 13,
+            "course_code": "HSBAIR",
+            "aps": "30",
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "History",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Economics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ]
+        },
+        {
+            "course_name": "Bachelor of Arts in Youth Development",
+            "duration": "4",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=13",
+            "source_page": 13,
+            "course_code": "HSBAYD",
+            "aps": "30",
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ]
+        },
+        {
+            "course_name": "Bachelor of Arts (History)",
+            "duration": "3",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=13",
+            "source_page": 13,
+            "course_code": "HSBBAH",
+            "aps": "30",
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "History",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ]
+        },
+        {
+            "course_name": "Bachelor of Theology",
+            "duration": "3",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=13",
+            "source_page": 13,
+            "course_code": "HSBBT",
+            "aps": "30",
+            "required_subjects": [],
+            "admission_notes": [
+                "Recognition of Prior Learning (RPL) is an alternative under university policy."
+            ]
+        },
+        {
+            "course_name": "Higher Certificate in Music",
+            "duration": "1",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=13",
+            "source_page": 13,
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "admission_notes": [
+                "The prospectus lists no programme code or APS minimum. An NSC certificate is required."
             ]
         },
         {
             "course_name": "Bachelor of Social Work",
-            "course_code": "HSBBSW",
             "duration": "4",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=13",
+            "source_page": 13,
+            "course_code": "HSBBSW",
             "aps": "35",
-            "required_subjects": []
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ]
         },
         {
-            "course_name": "Bachelor of Education in Senior Phase and Further Education and Training Teaching",
-            "course_code": "SEBESP",
+            "course_name": "Bachelor of Education in Senior Phase and Further Education and Training (Sciences subject route)",
             "duration": "4",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=13",
+            "source_page": 13,
+            "course_code": "SEBESP",
             "aps": "36",
             "required_subjects": [
                 {
-                    "subject": "Mathematics",
+                    "subject": "English",
                     "level": "4",
                     "percentage": "50"
-                },
+                }
+            ],
+            "subject_choices": [
+                {
+                    "count": 2,
+                    "level": 4,
+                    "percentage": 50,
+                    "subjects": [
+                        "Mathematics",
+                        "Physical Sciences",
+                        "Life Sciences"
+                    ]
+                }
+            ]
+        },
+        {
+            "course_name": "Bachelor of Education in Senior Phase and Further Education and Training (Commerce subject route)",
+            "duration": "4",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=13",
+            "source_page": 13,
+            "course_code": "SEBECP",
+            "aps": "36",
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "subject_choices": [
+                {
+                    "count": 2,
+                    "level": 4,
+                    "percentage": 50,
+                    "subjects": [
+                        "Accounting",
+                        "Business Studies",
+                        "Economics"
+                    ]
+                }
+            ]
+        },
+        {
+            "course_name": "Bachelor of Education in Senior Phase and Further Education and Training (Languages and Social Sciences subject route)",
+            "duration": "4",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=13",
+            "source_page": 13,
+            "course_code": "SEBELP",
+            "aps": "36",
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "subject_choices": [
+                {
+                    "count": 2,
+                    "level": 4,
+                    "percentage": 50,
+                    "subjects": [
+                        "History",
+                        "Geography",
+                        "Sepedi",
+                        "Tshivenda",
+                        "Xitsonga"
+                    ]
+                }
+            ]
+        },
+        {
+            "course_name": "Bachelor of Education in Foundation Phase Teaching",
+            "duration": "4",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=13",
+            "source_page": 13,
+            "course_code": "SEBEFP",
+            "aps": "36",
+            "required_subjects": [
                 {
                     "subject": "English",
                     "level": "4",
                     "percentage": "50"
                 },
                 {
-                    "subject": "Physical Sciences",
-                    "level": "4",
-                    "percentage": "50"
+                    "subject": "Mathematics",
+                    "level": "3",
+                    "percentage": "40"
                 },
                 {
-                    "subject": "Life Sciences",
-                    "level": "4",
-                    "percentage": "50"
-                },
-                {
-                    "subject": "Accounting",
-                    "level": "4",
-                    "percentage": "50"
-                },
-                {
-                    "subject": "Business Studies",
-                    "level": "4",
-                    "percentage": "50"
-                },
-                {
-                    "subject": "Economics",
-                    "level": "4",
-                    "percentage": "50"
-                },
-                {
-                    "subject": "History",
-                    "level": "4",
-                    "percentage": "50"
-                },
-                {
-                    "subject": "Geography",
+                    "subject": "Mathematical Literacy",
                     "level": "4",
                     "percentage": "50"
                 },
@@ -183,37 +340,118 @@
                     "level": "4",
                     "percentage": "50"
                 }
-            ]
-        },
-        {
-            "course_name": "Bachelor of Education in Foundation Phase Teaching.",
-            "course_code": "SEBEFP",
-            "duration": "4",
-            "aps": "36",
-            "required_subjects": []
+            ],
+            "manual_review": "The prospectus lists Mathematics (40%), Mathematical Literacy (50%), and Tshivenda, Sepedi and Xitsonga (50%) without clearly marking the alternatives. Confirm the required language and maths combination with UNIVEN."
         }
     ],
     "Faculty of Health Sciences": [
         {
             "course_name": "Bachelor of Nursing",
-            "course_code": "SHBBN",
             "duration": "4",
-            "aps": "36",
-            "required_subjects": []
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=15",
+            "source_page": 15,
+            "course_code": "SHBBN",
+            "aps": "38",
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Life Sciences",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ]
         },
         {
             "course_name": "BSc in Nutrition",
-            "course_code": "SHBBSN",
             "duration": "4",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=15",
+            "source_page": 15,
+            "course_code": "SHBBSN",
             "aps": "34",
             "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
                 {
                     "subject": "Life Sciences",
                     "level": "4",
                     "percentage": "50"
                 },
                 {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Agricultural Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ]
+        },
+        {
+            "course_name": "BSc in Sports and Exercise Science",
+            "duration": "4",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=15",
+            "source_page": 15,
+            "course_code": "SHBSES",
+            "aps": "34",
+            "required_subjects": [
+                {
                     "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ]
+        },
+        {
+            "course_name": "BSc in Biokinetics",
+            "duration": "4",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=15",
+            "source_page": 15,
+            "course_code": "SHBBSK",
+            "aps": "34",
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Sciences",
                     "level": "4",
                     "percentage": "50"
                 },
@@ -226,47 +464,19 @@
                     "subject": "Physical Sciences",
                     "level": "4",
                     "percentage": "50"
-                },
-                {
-                    "subject": "Agricultural Sciences",
-                    "level": "4",
-                    "percentage": "50"
                 }
             ]
-        },
-        {
-            "course_name": "BSc in Sports and Exercise Science",
-            "course_code": "SHBSES",
-            "duration": "4",
-            "aps": "34",
-            "required_subjects": []
         },
         {
             "course_name": "BSc in Recreation and Leisure Studies",
-            "course_code": "SHBRLS",
             "duration": "4",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=15",
+            "source_page": 15,
+            "course_code": "SHBRLS",
             "aps": "34",
             "required_subjects": [
                 {
                     "subject": "English",
-                    "level": "4",
-                    "percentage": "50"
-                }
-            ]
-        },
-        {
-            "course_name": "Bachelor of Psychology",
-            "course_code": "SHBBP",
-            "duration": "4",
-            "aps": "36",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": "50"
-                },
-                {
-                    "subject": "Life Sciences",
                     "level": "4",
                     "percentage": "50"
                 }
@@ -274,274 +484,86 @@
         },
         {
             "course_name": "Diploma in Nursing",
-            "course_code": "SHDPN",
             "duration": "3",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=15",
+            "source_page": 15,
+            "course_code": "SHDPN",
             "aps": "28",
             "required_subjects": [
                 {
-                    "subject": "Life Sciences",
-                    "level": "4",
-                    "percentage": "59"
-                },
-                {
                     "subject": "English",
                     "level": "4",
-                    "percentage": "59"
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Sciences",
+                    "level": "4",
+                    "percentage": "50"
                 },
                 {
                     "subject": "Physical Sciences",
                     "level": "4",
-                    "percentage": "59"
+                    "percentage": "50"
                 },
                 {
                     "subject": "Mathematics",
-                    "level": "4",
-                    "percentage": "49"
+                    "level": "3",
+                    "percentage": "40"
                 }
+            ]
+        },
+        {
+            "course_name": "Bachelor of Psychology",
+            "duration": "4",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=15",
+            "source_page": 15,
+            "course_code": "SHBBP",
+            "aps": "36",
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "nonAcademicRequirements": [
+                "Selection test required."
             ]
         }
     ],
     "Faculty of Management, Commerce and Law": [
         {
-            "course_name": "Bachelor of Administration",
-            "course_code": "MSBBAD",
+            "course_name": "Bachelor of Administration in Public Administration",
             "duration": "3",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=18",
+            "source_page": 18,
+            "course_code": "MSBBAD",
             "aps": "32",
             "required_subjects": [
                 {
                     "subject": "English",
                     "level": "4",
                     "percentage": "50"
+                }
+            ],
+            "subject_choices": [
+                {
+                    "count": 3,
+                    "level": 3,
+                    "percentage": 40
                 }
             ]
         },
         {
             "course_name": "Bachelor of Commerce in Accounting Sciences",
-            "course_code": "MSBCAS",
             "duration": "4",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=18",
+            "source_page": 18,
+            "course_code": "MSBCAS",
             "aps": "35",
-            "required_subjects": []
-        },
-        {
-            "course_name": "Bachelor of Commerce in Accounting",
-            "course_code": "MSBBCA",
-            "duration": "3",
-            "aps": "32",
-            "required_subjects": []
-        },
-        {
-            "course_name": "Bachelor of Commerce in Business Information Systems",
-            "course_code": "MSBIS",
-            "duration": "3",
-            "aps": "32",
             "required_subjects": [
                 {
                     "subject": "English",
-                    "level": "4",
-                    "percentage": "50"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "4",
-                    "percentage": "50"
-                },
-                {
-                    "subject": "Mathematical Literacy",
-                    "level": "6",
-                    "percentage": "75"
-                },
-                {
-                    "subject": "Accounting",
-                    "level": "4",
-                    "percentage": "50"
-                },
-                {
-                    "subject": "Business Studies",
-                    "level": "4",
-                    "percentage": "50"
-                },
-                {
-                    "subject": "Economics",
-                    "level": "4",
-                    "percentage": "50"
-                },
-                {
-                    "subject": "Information Technology",
-                    "level": "4",
-                    "percentage": "50"
-                },
-                {
-                    "subject": "Computer Studies",
-                    "level": "4",
-                    "percentage": "50"
-                }
-            ]
-        },
-        {
-            "course_name": "Bachelor of Commerce in Business Management",
-            "course_code": "MSBCBM",
-            "duration": "3",
-            "aps": "32",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": "50"
-                },
-                {
-                    "subject": "Business Studies",
-                    "level": "3",
-                    "percentage": "49"
-                },
-                {
-                    "subject": "Accounting",
-                    "level": "4",
-                    "percentage": "50"
-                },
-                {
-                    "subject": "Economics",
-                    "level": "4",
-                    "percentage": "50"
-                },
-                {
-                    "subject": "Information Technology",
-                    "level": "4",
-                    "percentage": "50"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "4",
-                    "percentage": "50"
-                }
-            ]
-        },
-        {
-            "course_name": "Bachelor of Commerce in Cost and Management Accounting",
-            "course_code": "MSBCMA",
-            "duration": "3",
-            "aps": "32",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": "50"
-                },
-                {
-                    "subject": "Accounting",
-                    "level": "4",
-                    "percentage": "50"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "4",
-                    "percentage": "50"
-                }
-            ]
-        },
-        {
-            "course_name": "Bachelor of Commerce in Economics",
-            "course_code": "MSBBCE",
-            "duration": "3",
-            "aps": "32",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": "50"
-                },
-                {
-                    "subject": "Economics",
-                    "level": "4",
-                    "percentage": "50"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "4",
-                    "percentage": "50"
-                },
-                {
-                    "subject": "Accounting",
-                    "level": "4",
-                    "percentage": "50"
-                },
-                {
-                    "subject": "Business Studies",
-                    "level": "4",
-                    "percentage": "50"
-                },
-                {
-                    "subject": "Information Technology",
-                    "level": "4",
-                    "percentage": "50"
-                }
-            ]
-        },
-        {
-            "course_name": "Bachelor of Commerce in Human Resource Management",
-            "course_code": "MSBHR",
-            "duration": "3",
-            "aps": "32",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": "50"
-                },
-                {
-                    "subject": "Accounting",
-                    "level": "4",
-                    "percentage": "50"
-                },
-                {
-                    "subject": "Business Studies",
-                    "level": "4",
-                    "percentage": "50"
-                },
-                {
-                    "subject": "Economics",
-                    "level": "4",
-                    "percentage": "50"
-                },
-                {
-                    "subject": "Information Technology",
-                    "level": "4",
-                    "percentage": "50"
-                },
-                {
-                    "subject": "Mathematics",
-                    "level": "4",
-                    "percentage": "50"
-                }
-            ]
-        },
-        {
-            "course_name": "Bachelor of Commerce in Industrial Psychology",
-            "course_code": "MSBCIP",
-            "duration": "3",
-            "aps": "32",
-            "required_subjects": [
-                {
-                    "subject": "English",
-                    "level": "4",
-                    "percentage": "50"
-                },
-                {
-                    "subject": "Accounting",
-                    "level": "4",
-                    "percentage": "50"
-                },
-                {
-                    "subject": "Business Studies",
-                    "level": "4",
-                    "percentage": "50"
-                },
-                {
-                    "subject": "Economics",
-                    "level": "4",
-                    "percentage": "50"
-                },
-                {
-                    "subject": "Information Technology",
                     "level": "4",
                     "percentage": "50"
                 },
@@ -554,8 +576,10 @@
         },
         {
             "course_name": "Bachelor of Commerce in Tourism Management",
-            "course_code": "MSBTRM",
             "duration": "3",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=18",
+            "source_page": 18,
+            "course_code": "MSBTRM",
             "aps": "32",
             "required_subjects": [
                 {
@@ -563,18 +587,113 @@
                     "level": "4",
                     "percentage": "50"
                 },
+                [
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ]
+            ],
+            "subject_choices": [
                 {
-                    "subject": "Mathematics",
+                    "count": 2,
+                    "level": 3,
+                    "percentage": 40,
+                    "subjects": [
+                        "Accounting",
+                        "Business Studies",
+                        "Economics",
+                        "Information Technology",
+                        "Geography",
+                        "Tourism"
+                    ]
+                }
+            ]
+        },
+        {
+            "course_name": "Bachelor of Commerce in Accounting",
+            "duration": "3",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=18",
+            "source_page": 18,
+            "course_code": "MSBBCA",
+            "aps": "32",
+            "required_subjects": [
+                {
+                    "subject": "English",
                     "level": "4",
                     "percentage": "50"
                 },
+                [
+                    {
+                        "subject": "Accounting",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ]
+        },
+        {
+            "course_name": "Bachelor of Commerce in Business Information Systems",
+            "duration": "3",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=18",
+            "source_page": 18,
+            "course_code": "MSBIS",
+            "aps": "32",
+            "required_subjects": [
                 {
-                    "subject": "Mathematical Literacy",
+                    "subject": "English",
                     "level": "4",
                     "percentage": "50"
                 },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "6",
+                        "percentage": "75"
+                    }
+                ]
+            ],
+            "subject_choices": [
                 {
-                    "subject": "Accounting",
+                    "count": 2,
+                    "level": 3,
+                    "percentage": 40,
+                    "subjects": [
+                        "Accounting",
+                        "Business Studies",
+                        "Economics",
+                        "Information Technology",
+                        "Computer Studies"
+                    ]
+                }
+            ]
+        },
+        {
+            "course_name": "Bachelor of Commerce in Business Management",
+            "duration": "3",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=18",
+            "source_page": 18,
+            "course_code": "MSBCBM",
+            "aps": "32",
+            "required_subjects": [
+                {
+                    "subject": "English",
                     "level": "4",
                     "percentage": "50"
                 },
@@ -582,65 +701,359 @@
                     "subject": "Business Studies",
                     "level": "4",
                     "percentage": "50"
-                },
+                }
+            ],
+            "subject_choices": [
                 {
-                    "subject": "Economics",
+                    "count": 2,
+                    "level": 3,
+                    "percentage": 40,
+                    "subjects": [
+                        "Accounting",
+                        "Economics",
+                        "Information Technology",
+                        "Mathematics"
+                    ]
+                }
+            ]
+        },
+        {
+            "course_name": "Bachelor of Commerce in Cost and Management Accounting",
+            "duration": "3",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=18",
+            "source_page": 18,
+            "course_code": "MSBCMA",
+            "aps": "32",
+            "required_subjects": [
+                {
+                    "subject": "English",
                     "level": "4",
                     "percentage": "50"
                 },
+                [
+                    {
+                        "subject": "Accounting",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ]
+        },
+        {
+            "course_name": "Bachelor of Commerce in Economics",
+            "duration": "3",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=18",
+            "source_page": 18,
+            "course_code": "MSBBCE",
+            "aps": "32",
+            "required_subjects": [
                 {
-                    "subject": "Information Technology",
+                    "subject": "English",
                     "level": "4",
                     "percentage": "50"
                 },
+                [
+                    {
+                        "subject": "Economics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "subject_choices": [
                 {
-                    "subject": "Geography",
+                    "count": 2,
+                    "level": 3,
+                    "percentage": 40,
+                    "subjects": [
+                        "Accounting",
+                        "Business Studies",
+                        "Information Technology"
+                    ]
+                }
+            ]
+        },
+        {
+            "course_name": "Bachelor of Commerce in Human Resource Management",
+            "duration": "3",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=18",
+            "source_page": 18,
+            "course_code": "MSBHR",
+            "aps": "32",
+            "required_subjects": [
+                {
+                    "subject": "English",
                     "level": "4",
                     "percentage": "50"
+                }
+            ],
+            "subject_choices": [
+                {
+                    "count": 2,
+                    "level": 3,
+                    "percentage": 40,
+                    "subjects": [
+                        "Accounting",
+                        "Business Studies",
+                        "Economics",
+                        "Information Technology",
+                        "Mathematics"
+                    ]
+                }
+            ]
+        },
+        {
+            "course_name": "Bachelor of Commerce in Industrial Psychology",
+            "duration": "3",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=18",
+            "source_page": 18,
+            "course_code": "MSBIP",
+            "aps": "32",
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "subject_choices": [
+                {
+                    "count": 2,
+                    "level": 3,
+                    "percentage": 40,
+                    "subjects": [
+                        "Accounting",
+                        "Business Studies",
+                        "Economics",
+                        "Information Technology",
+                        "Mathematics"
+                    ]
                 }
             ]
         },
         {
             "course_name": "Bachelor of Laws",
+            "duration": "4",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=19",
+            "source_page": 19,
             "course_code": "LWBBL",
-            "duration": "4",
             "aps": "38",
-            "required_subjects": []
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "5",
+                    "percentage": "60"
+                }
+            ]
         },
         {
-            "course_name": "Bachelor of Arts in Criminal",
-            "course_code": "LWBACJ",
+            "course_name": "Bachelor of Arts in Criminal Justice",
             "duration": "3",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=19",
+            "source_page": 19,
+            "course_code": "LWBACJ",
             "aps": "34",
-            "required_subjects": []
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ]
         },
         {
-            "course_name": "Extended Bachelor of Commerce in Economics",
-            "course_code": "MSEBCE",
+            "course_name": "Extended Bachelor of Administration",
             "duration": "4",
-            "aps": "",
-            "required_subjects": []
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=19",
+            "source_page": 19,
+            "course_code": "MSEBAD",
+            "aps": "28",
+            "aps_range": "28–31",
+            "max_aps": 31,
+            "required_subjects": [],
+            "admission_notes": [
+                "For applicants who do not qualify for the main programme but meet Grade 12 bachelor’s admission requirements or have matric exemption. Admission is at UNIVEN’s discretion."
+            ]
+        },
+        {
+            "course_name": "Extended Bachelor of Commerce (Accounting)",
+            "duration": "4",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=19",
+            "source_page": 19,
+            "course_code": "MSEBCA",
+            "aps": "28",
+            "aps_range": "28–31",
+            "max_aps": 31,
+            "required_subjects": [],
+            "admission_notes": [
+                "For applicants who do not qualify for the main programme but meet Grade 12 bachelor’s admission requirements or have matric exemption. Admission is at UNIVEN’s discretion."
+            ]
+        },
+        {
+            "course_name": "Extended Bachelor of Commerce (Business Information Systems)",
+            "duration": "4",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=19",
+            "source_page": 19,
+            "course_code": "MSEIS",
+            "aps": "28",
+            "aps_range": "28–31",
+            "max_aps": 31,
+            "required_subjects": [],
+            "admission_notes": [
+                "For applicants who do not qualify for the main programme but meet Grade 12 bachelor’s admission requirements or have matric exemption. Admission is at UNIVEN’s discretion."
+            ]
+        },
+        {
+            "course_name": "Extended Bachelor of Commerce (Business Management)",
+            "duration": "4",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=19",
+            "source_page": 19,
+            "course_code": "MSECBM",
+            "aps": "28",
+            "aps_range": "28–31",
+            "max_aps": 31,
+            "required_subjects": [],
+            "admission_notes": [
+                "For applicants who do not qualify for the main programme but meet Grade 12 bachelor’s admission requirements or have matric exemption. Admission is at UNIVEN’s discretion."
+            ]
+        },
+        {
+            "course_name": "Extended Bachelor of Commerce (Cost and Management Accounting)",
+            "duration": "4",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=19",
+            "source_page": 19,
+            "course_code": "MSECMA",
+            "aps": "28",
+            "aps_range": "28–31",
+            "max_aps": 31,
+            "required_subjects": [],
+            "admission_notes": [
+                "For applicants who do not qualify for the main programme but meet Grade 12 bachelor’s admission requirements or have matric exemption. Admission is at UNIVEN’s discretion."
+            ]
+        },
+        {
+            "course_name": "Extended Bachelor of Commerce (Economics)",
+            "duration": "4",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=19",
+            "source_page": 19,
+            "course_code": "MSEBCE",
+            "aps": "28",
+            "aps_range": "28–31",
+            "max_aps": 31,
+            "required_subjects": [],
+            "admission_notes": [
+                "For applicants who do not qualify for the main programme but meet Grade 12 bachelor’s admission requirements or have matric exemption. Admission is at UNIVEN’s discretion."
+            ]
+        },
+        {
+            "course_name": "Extended Bachelor of Commerce (Human Resources Management)",
+            "duration": "4",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=19",
+            "source_page": 19,
+            "course_code": "MSEHR",
+            "aps": "28",
+            "aps_range": "28–31",
+            "max_aps": 31,
+            "required_subjects": [],
+            "admission_notes": [
+                "For applicants who do not qualify for the main programme but meet Grade 12 bachelor’s admission requirements or have matric exemption. Admission is at UNIVEN’s discretion."
+            ]
         }
     ],
     "Faculty of Science, Engineering and Agriculture": [
         {
-            "course_name": "Diploma in Freshwater",
+            "course_name": "Diploma in Freshwater Technology",
+            "duration": "3",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=23",
+            "source_page": 23,
             "course_code": "MNDDFT",
-            "duration": "3",
             "aps": "24",
-            "required_subjects": []
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "2",
+                    "percentage": "30"
+                },
+                [
+                    {
+                        "subject": "Life Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Agricultural Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Geography",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "subject_choices": [
+                {
+                    "count": 4,
+                    "level": 3,
+                    "percentage": 40
+                }
+            ],
+            "admission_notes": [
+                "The brochure lists a diploma pass, 30% in English, 40–49% in four recognised 20-credit NSC subjects and 50% in one of Life Sciences, Agricultural Sciences, Physical Sciences or Geography."
+            ]
         },
         {
-            "course_name": "BSc in BIOCHEMISTRY AND",
+            "course_name": "BSc (Biochemistry and Microbiology)",
+            "duration": "3",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=23",
+            "source_page": 23,
             "course_code": "MNBBSA",
-            "duration": "3",
             "aps": "26",
-            "required_subjects": []
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ]
         },
         {
-            "course_name": "BSc in BIOCHEMISTRY AND BIOLOGY",
+            "course_name": "BSc (Biochemistry and Biology)",
+            "duration": "3",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=23",
+            "source_page": 23,
             "course_code": "MNBBSD",
-            "duration": "3",
             "aps": "26",
             "required_subjects": [
                 {
@@ -666,9 +1079,11 @@
             ]
         },
         {
-            "course_name": "BSc in MICROBIOLOGY AND BOTANY",
+            "course_name": "BSc (Microbiology and Botany)",
+            "duration": "3",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=23",
+            "source_page": 23,
             "course_code": "MNBBSE",
-            "duration": "3",
             "aps": "26",
             "required_subjects": [
                 {
@@ -694,9 +1109,11 @@
             ]
         },
         {
-            "course_name": "BSc in MATHEMATICS AND APPLIED MATHEMATICS",
-            "course_code": "MNBBSF)",
+            "course_name": "BSc (Mathematics and Applied Mathematics)",
             "duration": "3",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=23",
+            "source_page": 23,
+            "course_code": "MNBBSF",
             "aps": "26",
             "required_subjects": [
                 {
@@ -722,9 +1139,11 @@
             ]
         },
         {
-            "course_name": "BSc in MATHEMATICS AND PHYSICS",
+            "course_name": "BSc (Mathematics and Physics)",
+            "duration": "3",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=23",
+            "source_page": 23,
             "course_code": "MNBBSH",
-            "duration": "3",
             "aps": "26",
             "required_subjects": [
                 {
@@ -750,9 +1169,11 @@
             ]
         },
         {
-            "course_name": "BSc in MATHEMATICS AND STATISTICS",
+            "course_name": "BSc (Mathematics and Statistics)",
+            "duration": "3",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=23",
+            "source_page": 23,
             "course_code": "MNBBSI",
-            "duration": "3",
             "aps": "26",
             "required_subjects": [
                 {
@@ -778,9 +1199,11 @@
             ]
         },
         {
-            "course_name": "BSc in PHYSICS AND CHEMISTRY",
+            "course_name": "BSc (Physics and Chemistry)",
+            "duration": "3",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=23",
+            "source_page": 23,
             "course_code": "MNBBSJ",
-            "duration": "3",
             "aps": "26",
             "required_subjects": [
                 {
@@ -806,240 +1229,1033 @@
             ]
         },
         {
-            "course_name": "BSc in CHEMISTRY AND",
-            "course_code": "MNBBSK)",
+            "course_name": "BSc (Chemistry and Mathematics)",
             "duration": "3",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=23",
+            "source_page": 23,
+            "course_code": "MNBBSK",
             "aps": "26",
-            "required_subjects": []
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ]
         },
         {
-            "course_name": "BSc in CHEMISTRY AND",
+            "course_name": "BSc (Chemistry and Biochemistry)",
+            "duration": "3",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=23",
+            "source_page": 23,
             "course_code": "MNBBSL",
-            "duration": "3",
             "aps": "26",
-            "required_subjects": []
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ]
         },
         {
-            "course_name": "BSc in COMPUTER SCIENCE",
+            "course_name": "BSc (Chemistry and Applied Chemistry)",
+            "duration": "3",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=23",
+            "source_page": 23,
+            "course_code": "MNBBSN",
+            "aps": "26",
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ]
+        },
+        {
+            "course_name": "BSc (Botany and Zoology)",
+            "duration": "3",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=24",
+            "source_page": 24,
+            "course_code": "MNBBSO",
+            "aps": "26",
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ]
+        },
+        {
+            "course_name": "BSc (Computer Science)",
+            "duration": "3",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=24",
+            "source_page": 24,
             "course_code": "MNBBSP",
-            "duration": "3",
             "aps": "26",
-            "required_subjects": []
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ]
         },
         {
-            "course_name": "BSc in COMPUTER SCIENCE",
-            "course_code": "MNBBSQ",
+            "course_name": "BSc (Computer Science and Mathematics)",
             "duration": "3",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=24",
+            "source_page": 24,
+            "course_code": "MNBBSQ",
             "aps": "26",
-            "required_subjects": []
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ]
         },
         {
             "course_name": "Bachelor of Environmental Sciences",
-            "course_code": "ESBBES",
             "duration": "3",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=24",
+            "source_page": 24,
+            "course_code": "ESBBES",
             "aps": "32",
-            "required_subjects": []
+            "required_subjects": [],
+            "manual_review": "The prospectus lists English, Mathematics, Physical Sciences, Life Sciences, Geography, or Agricultural Sciences at Level 4, but does not clearly delimit the OR alternatives. Confirm the subject combination with UNIVEN."
         },
         {
             "course_name": "Bachelor of Earth Sciences in Mining and Environmental Geology",
+            "duration": "4",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=24",
+            "source_page": 24,
             "course_code": "ESBMEG",
-            "duration": "4",
             "aps": "35",
-            "required_subjects": []
-        },
-        {
-            "course_name": "Bachelor of Earth Sciences in Hydrology and Water Resources",
-            "course_code": "ESBHWR",
-            "duration": "4",
-            "aps": "35",
-            "required_subjects": []
-        },
-        {
-            "course_name": "Bachelor of Urban and Regional Planning",
-            "course_code": "ESBURP",
-            "duration": "4",
-            "aps": "35",
-            "required_subjects": []
-        },
-        {
-            "course_name": "Bachelor of Environmental Sciences in Disaster Risk Reduction",
-            "course_code": "ESBBDR",
-            "duration": "4",
-            "aps": "35",
-            "required_subjects": []
-        },
-        {
-            "course_name": "Bachelor of Science in",
-            "course_code": "AGBAAE",
-            "duration": "4",
-            "aps": "26",
-            "required_subjects": []
-        },
-        {
-            "course_name": "Bachelor of Science in",
-            "course_code": "AGBAAM",
-            "duration": "4",
-            "aps": "26",
-            "required_subjects": []
-        },
-        {
-            "course_name": "Bachelor of Science in",
-            "course_code": "AGBAAS",
-            "duration": "4",
-            "aps": "26",
-            "required_subjects": []
-        },
-        {
-            "course_name": "Bachelor of Science in",
-            "course_code": "AGBAHS",
-            "duration": "4",
-            "aps": "26",
-            "required_subjects": []
-        },
-        {
-            "course_name": "Bachelor of Science in",
-            "course_code": "AGBAPP",
-            "duration": "4",
-            "aps": "26",
-            "required_subjects": []
-        },
-        {
-            "course_name": "Bachelor of Science in Soil",
-            "course_code": "AGBASS",
-            "duration": "4",
-            "aps": "26",
-            "required_subjects": []
-        },
-        {
-            "course_name": "Bachelor of Science in Forestry",
-            "course_code": "AGBBFR",
-            "duration": "4",
-            "aps": "26",
-            "required_subjects": []
-        },
-        {
-            "course_name": "Bachelor of Science in Agricultural and Biosystems Engineering",
-            "course_code": "AGBABE",
-            "duration": "4",
-            "aps": "32",
             "required_subjects": [
                 {
                     "subject": "Mathematics",
                     "level": "5",
-                    "percentage": "65"
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "subject_choices": [
+                {
+                    "count": 3,
+                    "level": 4,
+                    "percentage": 50,
+                    "subjects": [
+                        "Agricultural Sciences",
+                        "Accounting",
+                        "Life Sciences",
+                        "Economics",
+                        "Geography"
+                    ]
+                }
+            ]
+        },
+        {
+            "course_name": "Bachelor of Earth Sciences in Hydrology and Water Resources",
+            "duration": "4",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=24",
+            "source_page": 24,
+            "course_code": "ESBHWR",
+            "aps": "35",
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
                 },
                 {
                     "subject": "Physical Sciences",
                     "level": "5",
-                    "percentage": "65"
+                    "percentage": "60"
+                }
+            ],
+            "subject_choices": [
+                {
+                    "count": 3,
+                    "level": 4,
+                    "percentage": 50,
+                    "subjects": [
+                        "Agricultural Sciences",
+                        "Accounting",
+                        "Life Sciences",
+                        "Economics",
+                        "Geography"
+                    ]
+                }
+            ]
+        },
+        {
+            "course_name": "Bachelor of Urban and Regional Planning",
+            "duration": "4",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=24",
+            "source_page": 24,
+            "course_code": "ESBURP",
+            "aps": "35",
+            "required_subjects": [],
+            "manual_review": "The prospectus lists Level 5 in Physical Sciences, Mathematics, English, Technical Drawing and Geography, then repeats English and Mathematics at Level 4 and asks for three of Agricultural Sciences, Accounting, Life Sciences, Economics or Geography. Confirm the conflicting thresholds with UNIVEN."
+        },
+        {
+            "course_name": "Bachelor of Environmental Sciences in Disaster Risk Reduction",
+            "duration": "4",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=24",
+            "source_page": 24,
+            "course_code": "ESBBDR",
+            "aps": "35",
+            "required_subjects": [
+                {
+                    "subject": "Geography",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
                 },
                 {
                     "subject": "Life Sciences",
                     "level": "5",
-                    "percentage": "65"
-                },
-                {
-                    "subject": "Agricultural Sciences",
-                    "level": "5",
-                    "percentage": "65"
+                    "percentage": "60"
                 },
                 {
                     "subject": "English",
-                    "level": "5",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Economics",
+                    "level": "4",
                     "percentage": "50"
                 }
             ]
         },
         {
-            "course_name": "Extended BSc in BIOCHEM- ISTRY AND MICROBIOLOGY",
+            "course_name": "Bachelor of Science in Agriculture (Agricultural Economics)",
+            "duration": "4",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=24",
+            "source_page": 24,
+            "course_code": "AGBAAE",
+            "aps": "26",
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Life Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Agricultural Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ]
+        },
+        {
+            "course_name": "Bachelor of Science in Agriculture (Agribusiness Management)",
+            "duration": "4",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=24",
+            "source_page": 24,
+            "course_code": "AGBAAM",
+            "aps": "26",
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ]
+        },
+        {
+            "course_name": "Bachelor of Science in Agriculture (Animal Science)",
+            "duration": "4",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=24",
+            "source_page": 24,
+            "course_code": "AGBAAS",
+            "aps": "26",
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ]
+        },
+        {
+            "course_name": "Bachelor of Science in Agriculture (Horticultural Sciences)",
+            "duration": "4",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=24",
+            "source_page": 24,
+            "course_code": "AGBAHS",
+            "aps": "26",
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ]
+        },
+        {
+            "course_name": "Bachelor of Science in Agriculture (Plant Production)",
+            "duration": "4",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=24",
+            "source_page": 24,
+            "course_code": "AGBAPP",
+            "aps": "26",
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ]
+        },
+        {
+            "course_name": "Bachelor of Science in Soil Science",
+            "duration": "4",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=24",
+            "source_page": 24,
+            "course_code": "AGBASS",
+            "aps": "26",
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ]
+        },
+        {
+            "course_name": "Bachelor of Science in Forestry",
+            "duration": "4",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=24",
+            "source_page": 24,
+            "course_code": "AGBBFR",
+            "aps": "26",
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ]
+        },
+        {
+            "course_name": "Bachelor of Science in Food Science and Technology",
+            "duration": "4",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=24",
+            "source_page": 24,
+            "course_code": "AGBFST",
+            "aps": "26",
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Life Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Agricultural Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ]
+        },
+        {
+            "course_name": "Extended BSc (Biochemistry and Microbiology)",
+            "duration": "4",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=25",
+            "source_page": 25,
             "course_code": "MNEBSA",
-            "duration": "4",
             "aps": "26",
-            "required_subjects": []
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "3",
+                    "percentage": "40"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "3",
+                    "percentage": "40"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "3",
+                    "percentage": "40"
+                }
+            ],
+            "admission_notes": [
+                "A bachelor’s pass and another relevant subject at Level 3 or higher are required. UNIVEN determines which additional subjects count."
+            ],
+            "manual_review": "UNIVEN must confirm whether your additional subject is relevant to this Extended BSc."
         },
         {
-            "course_name": "Extended BSc in BIOCHEMISTRY AND BIOLOGY",
+            "course_name": "Extended BSc (Biochemistry and Biology)",
+            "duration": "4",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=25",
+            "source_page": 25,
             "course_code": "MNEBSD",
-            "duration": "4",
             "aps": "26",
-            "required_subjects": []
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "3",
+                    "percentage": "40"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "3",
+                    "percentage": "40"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "3",
+                    "percentage": "40"
+                }
+            ],
+            "admission_notes": [
+                "A bachelor’s pass and another relevant subject at Level 3 or higher are required. UNIVEN determines which additional subjects count."
+            ],
+            "manual_review": "UNIVEN must confirm whether your additional subject is relevant to this Extended BSc."
         },
         {
-            "course_name": "Extended BSc in MICROBIOLOGY AND BOTANY",
+            "course_name": "Extended BSc (Microbiology and Botany)",
+            "duration": "4",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=25",
+            "source_page": 25,
             "course_code": "MNEBSE",
-            "duration": "4",
             "aps": "26",
-            "required_subjects": []
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "3",
+                    "percentage": "40"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "3",
+                    "percentage": "40"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "3",
+                    "percentage": "40"
+                }
+            ],
+            "admission_notes": [
+                "A bachelor’s pass and another relevant subject at Level 3 or higher are required. UNIVEN determines which additional subjects count."
+            ],
+            "manual_review": "UNIVEN must confirm whether your additional subject is relevant to this Extended BSc."
         },
         {
-            "course_name": "Extended BSc in MATHEMATICS AND APPLIED MATHEMATICS",
+            "course_name": "Extended BSc (Mathematics and Applied Mathematics)",
+            "duration": "4",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=25",
+            "source_page": 25,
             "course_code": "MNEBSF",
-            "duration": "4",
             "aps": "26",
-            "required_subjects": []
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "3",
+                    "percentage": "40"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "3",
+                    "percentage": "40"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "3",
+                    "percentage": "40"
+                }
+            ],
+            "admission_notes": [
+                "A bachelor’s pass and another relevant subject at Level 3 or higher are required. UNIVEN determines which additional subjects count."
+            ],
+            "manual_review": "UNIVEN must confirm whether your additional subject is relevant to this Extended BSc."
         },
         {
-            "course_name": "Extended BSc in MATHEMATICS AND PHYSICS",
-            "course_code": "MNEBSH",
+            "course_name": "Extended BSc (Computer Science and Mathematics)",
             "duration": "4",
-            "aps": "24",
-            "required_subjects": []
-        },
-        {
-            "course_name": "Extended BSc in MATHE- MATICS AND STATISTICS",
-            "course_code": "MNEBSI",
-            "duration": "4",
-            "aps": "24",
-            "required_subjects": []
-        },
-        {
-            "course_name": "Extended BSc in PHYSICS AND CHEMISTRY",
-            "course_code": "MNEBSJ",
-            "duration": "4",
-            "aps": "24",
-            "required_subjects": []
-        },
-        {
-            "course_name": "Extended BSc in CHEMISTRY AND MATHEMATICS",
-            "course_code": "MNEBSK",
-            "duration": "4",
-            "aps": "24",
-            "required_subjects": []
-        },
-        {
-            "course_name": "Extended BSc in CHEMISTRY AND BIOCHEMISTRY",
-            "course_code": "MNEBSL",
-            "duration": "4",
-            "aps": "24",
-            "required_subjects": []
-        },
-        {
-            "course_name": "Extended BSc in CHEMISTRY AND APPLIED CHEMISTRY",
-            "course_code": "MNEBSN",
-            "duration": "4",
-            "aps": "26",
-            "required_subjects": []
-        },
-        {
-            "course_name": "Extended BSc in BOTANY AND ZOOLOGY",
-            "course_code": "MNEBSO",
-            "duration": "4",
-            "aps": "26",
-            "required_subjects": []
-        },
-        {
-            "course_name": "Extended BSc in COMPUTER SCIENCE",
-            "course_code": "MNEBSP",
-            "duration": "4",
-            "aps": "26",
-            "required_subjects": []
-        },
-        {
-            "course_name": "Extended BSc in COMPUTER SCIENCE AND MATHEMATICS",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=25",
+            "source_page": 25,
             "course_code": "MNEBSQ",
-            "duration": "4",
             "aps": "26",
-            "required_subjects": []
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "3",
+                    "percentage": "40"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "3",
+                    "percentage": "40"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "3",
+                    "percentage": "40"
+                }
+            ],
+            "admission_notes": [
+                "A bachelor’s pass and another relevant subject at Level 3 or higher are required. UNIVEN determines which additional subjects count."
+            ],
+            "manual_review": "UNIVEN must confirm whether your additional subject is relevant to this Extended BSc."
+        },
+        {
+            "course_name": "Extended BSc (Mathematics and Physics)",
+            "duration": "4",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=25",
+            "source_page": 25,
+            "course_code": "MNEBSH",
+            "aps": "24",
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "2",
+                    "percentage": "30"
+                },
+                [
+                    {
+                        "subject": "Life Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Agricultural Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Geography",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "subject_choices": [
+                {
+                    "count": 4,
+                    "level": 3,
+                    "percentage": 40
+                }
+            ],
+            "manual_review": "This row repeats the Freshwater Technology diploma requirements verbatim. The brochure lists a diploma pass, 30% in English, 40–49% in four recognised 20-credit NSC subjects and 50% in one of Life Sciences, Agricultural Sciences, Physical Sciences or Geography. Confirm the Extended BSc requirements with UNIVEN."
+        },
+        {
+            "course_name": "Extended BSc (Mathematics and Statistics)",
+            "duration": "4",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=25",
+            "source_page": 25,
+            "course_code": "MNEBSI",
+            "aps": "24",
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "2",
+                    "percentage": "30"
+                },
+                [
+                    {
+                        "subject": "Life Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Agricultural Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Geography",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "subject_choices": [
+                {
+                    "count": 4,
+                    "level": 3,
+                    "percentage": 40
+                }
+            ],
+            "manual_review": "This row repeats the Freshwater Technology diploma requirements verbatim. The brochure lists a diploma pass, 30% in English, 40–49% in four recognised 20-credit NSC subjects and 50% in one of Life Sciences, Agricultural Sciences, Physical Sciences or Geography. Confirm the Extended BSc requirements with UNIVEN."
+        },
+        {
+            "course_name": "Extended BSc (Physics and Chemistry)",
+            "duration": "4",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=25",
+            "source_page": 25,
+            "course_code": "MNEBSJ",
+            "aps": "24",
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "2",
+                    "percentage": "30"
+                },
+                [
+                    {
+                        "subject": "Life Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Agricultural Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Geography",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "subject_choices": [
+                {
+                    "count": 4,
+                    "level": 3,
+                    "percentage": 40
+                }
+            ],
+            "manual_review": "This row repeats the Freshwater Technology diploma requirements verbatim. The brochure lists a diploma pass, 30% in English, 40–49% in four recognised 20-credit NSC subjects and 50% in one of Life Sciences, Agricultural Sciences, Physical Sciences or Geography. Confirm the Extended BSc requirements with UNIVEN."
+        },
+        {
+            "course_name": "Extended BSc (Chemistry and Mathematics)",
+            "duration": "4",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=25",
+            "source_page": 25,
+            "course_code": "MNEBSK",
+            "aps": "24",
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "2",
+                    "percentage": "30"
+                },
+                [
+                    {
+                        "subject": "Life Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Agricultural Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Geography",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "subject_choices": [
+                {
+                    "count": 4,
+                    "level": 3,
+                    "percentage": 40
+                }
+            ],
+            "manual_review": "This row repeats the Freshwater Technology diploma requirements verbatim. The brochure lists a diploma pass, 30% in English, 40–49% in four recognised 20-credit NSC subjects and 50% in one of Life Sciences, Agricultural Sciences, Physical Sciences or Geography. Confirm the Extended BSc requirements with UNIVEN."
+        },
+        {
+            "course_name": "Extended BSc (Chemistry and Biochemistry)",
+            "duration": "4",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=25",
+            "source_page": 25,
+            "course_code": "MNEBSL",
+            "aps": "24",
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "2",
+                    "percentage": "30"
+                },
+                [
+                    {
+                        "subject": "Life Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Agricultural Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Geography",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "subject_choices": [
+                {
+                    "count": 4,
+                    "level": 3,
+                    "percentage": 40
+                }
+            ],
+            "manual_review": "This row repeats the Freshwater Technology diploma requirements verbatim. The brochure lists a diploma pass, 30% in English, 40–49% in four recognised 20-credit NSC subjects and 50% in one of Life Sciences, Agricultural Sciences, Physical Sciences or Geography. Confirm the Extended BSc requirements with UNIVEN."
+        },
+        {
+            "course_name": "Extended BSc (Chemistry and Applied Chemistry)",
+            "duration": "4",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=25",
+            "source_page": 25,
+            "course_code": "MNEBSN",
+            "aps": "26",
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "3",
+                    "percentage": "40"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "3",
+                    "percentage": "40"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "3",
+                    "percentage": "40"
+                }
+            ],
+            "admission_notes": [
+                "A bachelor’s pass and another relevant subject at Level 3 or higher are required. UNIVEN determines which additional subjects count."
+            ],
+            "manual_review": "UNIVEN must confirm whether your additional subject is relevant to this Extended BSc."
+        },
+        {
+            "course_name": "Extended BSc (Botany and Zoology)",
+            "duration": "4",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=25",
+            "source_page": 25,
+            "course_code": "MNEBSO",
+            "aps": "26",
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "3",
+                    "percentage": "40"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "3",
+                    "percentage": "40"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "3",
+                    "percentage": "40"
+                }
+            ],
+            "admission_notes": [
+                "A bachelor’s pass and another relevant subject at Level 3 or higher are required. UNIVEN determines which additional subjects count."
+            ],
+            "manual_review": "UNIVEN must confirm whether your additional subject is relevant to this Extended BSc."
+        },
+        {
+            "course_name": "Extended BSc (Computer Science)",
+            "duration": "4",
+            "source_url": "https://www.univen.ac.za/wp-content/uploads/2026/03/2027-Univen-Undergraduate-Prospectus.pdf#page=25",
+            "source_page": 25,
+            "course_code": "MNEBSP",
+            "aps": "26",
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "3",
+                    "percentage": "40"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "3",
+                    "percentage": "40"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "3",
+                    "percentage": "40"
+                }
+            ],
+            "admission_notes": [
+                "A bachelor’s pass and another relevant subject at Level 3 or higher are required. UNIVEN determines which additional subjects count."
+            ],
+            "manual_review": "UNIVEN must confirm whether your additional subject is relevant to this Extended BSc."
         }
     ]
 }

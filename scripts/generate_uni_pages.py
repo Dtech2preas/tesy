@@ -104,6 +104,10 @@ template = r"""<!DOCTYPE html>
 
             userMarks = JSON.parse(marksStr);
             userAps = parseInt(localStorage.getItem('userAps') || '0', 10);
+            if ('{uni_id}' === 'univen') {{
+                const {{ calculateUnivenAps }} = await import('./universities/univen/module.js');
+                userAps = calculateUnivenAps(userMarks);
+            }}
             userFps = parseInt(localStorage.getItem('userFps') || '0', 10);
 
             let subStrings = userMarks.filter(m => m.subject.toLowerCase() !== 'life orientation' && m.subject.toLowerCase() !== 'lo')
@@ -115,7 +119,7 @@ template = r"""<!DOCTYPE html>
             infoDiv.innerHTML = `
                 <div>
                     <span style="display:block; color:#888; font-size:0.8em; text-transform:uppercase; letter-spacing:1px;">Your Profile</span>
-                    <span style="font-size:1.5em; font-weight:bold; color:var(--primary-accent)">APS: ${{userAps}} <span style="color:#666; font-size:0.8em; font-weight:normal;">|</span> FPS: ${{userFps}}</span>
+                    <span style="font-size:1.5em; font-weight:bold; color:var(--primary-accent)">${{'{uni_id}' === 'univen' ? `UNIVEN APS: ${{userAps.toFixed(1)}}` : `APS: ${{userAps}}`}} <span style="color:#666; font-size:0.8em; font-weight:normal;">|</span> FPS: ${{userFps}}</span>
                 </div>
                 <div style="color: var(--muted-text); font-size: 0.85rem; flex: 1; text-align: right; min-width: 220px;">
                     ${{subStrings}}
@@ -193,16 +197,17 @@ template = r"""<!DOCTYPE html>
                 reqsHtml = `<p style="color:var(--muted-text);">None specified.</p>`;
             }}
 
-            if (course.subject_choices) {{
-                const {{ count, subjects, level }} = course.subject_choices;
-                reqsHtml += `<div style="margin:10px 0;">${{count}} ${{subjects ? `of: ${{subjects.join(', ')}}` : 'additional content subjects'}} (Level ${{level}} each)</div>`;
+            const subjectChoices = course.subject_choices || [];
+            for (const {{ count, subjects, level, percentage }} of Array.isArray(subjectChoices) ? subjectChoices : [subjectChoices]) {{
+                const minimum = '{uni_id}' === 'univen' ? `${{percentage}}%` : `Level ${{level}}`;
+                reqsHtml += `<div style="margin:10px 0;">${{count}} ${{subjects ? `of: ${{subjects.join(', ')}}` : ('{uni_id}' === 'univen' ? 'recognised subjects' : 'additional content subjects')}} (${{minimum}} each)</div>`;
             }}
 
             let scoreHtml = [];
             for (const [subject, aps] of Object.entries(course.aps_by_subject || {{}})) {{
                 scoreHtml.push(`<div class="stat-box" style="padding:8px;"><span class="stat-label">APS with ${{subject}}</span><strong>${{aps}}</strong></div>`);
             }}
-            if (course.aps) scoreHtml.push(`<div class="stat-box" style="padding:8px;"><span class="stat-label">APS</span><span style="font-size:1.25rem; font-weight:bold; color:var(--text-color);">${{course.aps}}</span></div>`);
+            if (course.aps && ('{uni_id}' !== 'univen' || !course.aps_range)) scoreHtml.push(`<div class="stat-box" style="padding:8px;"><span class="stat-label">${{'{uni_id}' === 'univen' ? 'Minimum UNIVEN APS' : 'APS'}}</span><span style="font-size:1.25rem; font-weight:bold; color:var(--text-color);">${{course.aps}}</span></div>`);
             if (course.aps_range) scoreHtml.push(`<div class="stat-box" style="padding:8px;"><span class="stat-label">APS Range</span><span style="font-size:1.25rem; font-weight:bold; color:var(--text-color);">${{course.aps_range}}</span></div>`);
             if (course.fps) scoreHtml.push(`<div class="stat-box" style="padding:8px;"><span class="stat-label">FPS</span><span style="font-size:1.25rem; font-weight:bold; color:var(--text-color);">${{course.fps}}</span></div>`);
 
@@ -229,6 +234,7 @@ template = r"""<!DOCTYPE html>
                 if (course.source_page) extraInfo += ` • <a href="https://www.ump.ac.za/getattachment/Study-with-us/Application-Process/Online-Applications/Undergraduate-Programmes.pdf.aspx?lang=en-US#page=${{course.source_page}}">Official UMP prospectus, p. ${{course.source_page}}</a>`;
                 if (course.source_url) extraInfo += ` • <a href="${{course.source_url}}">Official UMP programme page</a>`;
             }}
+            if ('{uni_id}' === 'univen' && course.source_url) extraInfo += ` • <a href="${{course.source_url}}">Official 2027 prospectus, PDF p. ${{course.source_page}}</a>`;
 
             const notesHtml = course.admission_notes?.length
                 ? `<h4>Admission notes</h4><ul>${{course.admission_notes.map(note => `<li>${{note}}</li>`).join('')}}</ul>` : '';
@@ -249,10 +255,13 @@ template = r"""<!DOCTYPE html>
                     ${{reqsHtml}}
                     ${{notesHtml}}
                     ${{ncvHtml}}
+                    ${{'{uni_id}' === 'univen' ? `${{nonAcademicHtml}}<p>UNIVEN also checks the NSC endorsement and general admission requirements in the prospectus.</p>` : ''}}
 
                     <div id="check-instruction" style="margin-top: 20px; padding: 15px; background: rgba(255,255,255,0.05); border: 1px solid var(--primary-accent); border-radius: 4px; text-align: center;">
+                        ${{course.manual_review ? `<h4>Confirm with the university</h4><p>${{course.manual_review}}</p>` : `
                         <h4 style="color:var(--primary-accent); margin-top:0; margin-bottom:10px; text-transform:uppercase; font-size:1em; letter-spacing:1px;">Calculate My Eligibility</h4>
                         <button id="calculate-btn" class="btn btn-primary" style="margin-top:15px; margin-left:auto; margin-right:auto;" onclick="window.runEligibilityCheck()">Calculate Results</button>
+                        `}}
                     </div>
 
                     <div id="check-loader" class="hidden">

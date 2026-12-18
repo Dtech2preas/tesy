@@ -57,6 +57,7 @@
 
     <script type="module">
         import { UniversityLoader } from './core/engine.js';
+        import { calculateUnivenAps } from './universities/univen/module.js';
         import { getLikelihoodClass } from './core/engine_utils.js';
         import { generateDtechPDF } from './core/pdf-engine.js';
 
@@ -82,7 +83,7 @@
             }
 
             userMarks = JSON.parse(marksStr);
-            userAps = parseInt(localStorage.getItem('userAps') || '0', 10);
+            userAps = calculateUnivenAps(userMarks);
             userFps = parseInt(localStorage.getItem('userFps') || '0', 10);
 
             let subStrings = userMarks.filter(m => m.subject.toLowerCase() !== 'life orientation' && m.subject.toLowerCase() !== 'lo')
@@ -94,7 +95,7 @@
             infoDiv.innerHTML = `
                 <div>
                     <span style="display:block; color:#888; font-size:0.8em; text-transform:uppercase; letter-spacing:1px;">Your Profile</span>
-                    <span style="font-size:1.5em; font-weight:bold; color:var(--primary-accent)">APS: ${userAps} <span style="color:#666; font-size:0.8em; font-weight:normal;">|</span> FPS: ${userFps}</span>
+                    <span style="font-size:1.5em; font-weight:bold; color:var(--primary-accent)">UNIVEN APS: ${userAps.toFixed(1)} <span style="color:#666; font-size:0.8em; font-weight:normal;">|</span> FPS: ${userFps}</span>
                 </div>
                 <div style="color: var(--muted-text); font-size: 0.85rem; flex: 1; text-align: right; min-width: 220px;">
                     ${subStrings}
@@ -172,16 +173,15 @@
                 reqsHtml = `<p style="color:var(--muted-text);">None specified.</p>`;
             }
 
-            if (course.subject_choices) {
-                const { count, subjects, level } = course.subject_choices;
-                reqsHtml += `<div style="margin:10px 0;">${count} ${subjects ? `of: ${subjects.join(', ')}` : 'additional content subjects'} (Level ${level} each)</div>`;
+            for (const { count, subjects, percentage } of course.subject_choices || []) {
+                reqsHtml += `<div style="margin:10px 0;">${count} ${subjects ? `of: ${subjects.join(', ')}` : 'recognised subjects'} (${percentage}% each)</div>`;
             }
 
             let scoreHtml = [];
             for (const [subject, aps] of Object.entries(course.aps_by_subject || {})) {
                 scoreHtml.push(`<div class="stat-box" style="padding:8px;"><span class="stat-label">APS with ${subject}</span><strong>${aps}</strong></div>`);
             }
-            if (course.aps) scoreHtml.push(`<div class="stat-box" style="padding:8px;"><span class="stat-label">APS</span><span style="font-size:1.25rem; font-weight:bold; color:var(--text-color);">${course.aps}</span></div>`);
+            if (course.aps && !course.aps_range) scoreHtml.push(`<div class="stat-box" style="padding:8px;"><span class="stat-label">Minimum UNIVEN APS</span><span style="font-size:1.25rem; font-weight:bold; color:var(--text-color);">${course.aps}</span></div>`);
             if (course.aps_range) scoreHtml.push(`<div class="stat-box" style="padding:8px;"><span class="stat-label">APS Range</span><span style="font-size:1.25rem; font-weight:bold; color:var(--text-color);">${course.aps_range}</span></div>`);
             if (course.fps) scoreHtml.push(`<div class="stat-box" style="padding:8px;"><span class="stat-label">FPS</span><span style="font-size:1.25rem; font-weight:bold; color:var(--text-color);">${course.fps}</span></div>`);
 
@@ -204,7 +204,7 @@
             let extraInfo = '';
             if (course.duration) extraInfo += ` • ${course.duration} years`;
             if (course.course_code) extraInfo += ` • Code: ${course.course_code}`;
-            if (course.source_page && 'univen' === 'ump') extraInfo += ` • <a href="https://d1yqwmn8pjyrsu.cloudfront.net/pdf-prospectus/University-Of-Mpumalanga-(UMP)-Prospectus-2026.pdf#page=${course.source_page}">2026 prospectus listing, PDF p. ${course.source_page}</a>`;
+            if (course.source_url) extraInfo += ` • <a href="${course.source_url}">Official 2027 prospectus, PDF p. ${course.source_page}</a>`;
 
             const notesHtml = course.admission_notes?.length
                 ? `<h4>Admission notes</h4><ul>${course.admission_notes.map(note => `<li>${note}</li>`).join('')}</ul>` : '';
@@ -225,10 +225,14 @@
                     ${reqsHtml}
                     ${notesHtml}
                     ${ncvHtml}
+                    ${nonAcademicHtml}
+                    <p>UNIVEN also checks the NSC endorsement and general admission requirements in the prospectus.</p>
 
                     <div id="check-instruction" style="margin-top: 20px; padding: 15px; background: rgba(255,255,255,0.05); border: 1px solid var(--primary-accent); border-radius: 4px; text-align: center;">
+                        ${course.manual_review ? `<h4>Confirm with UNIVEN</h4><p>${course.manual_review}</p>` : `
                         <h4 style="color:var(--primary-accent); margin-top:0; margin-bottom:10px; text-transform:uppercase; font-size:1em; letter-spacing:1px;">Calculate My Eligibility</h4>
                         <button id="calculate-btn" class="btn btn-primary" style="margin-top:15px; margin-left:auto; margin-right:auto;" onclick="window.runEligibilityCheck()">Calculate Results</button>
+                        `}
                     </div>
 
                     <div id="check-loader" class="hidden">
