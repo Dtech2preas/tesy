@@ -3,7 +3,7 @@
     "@playwright/test": "^1.61.1"
   },
   "name": "app",
-  "version": "1.0.21",
+  "version": "1.0.22",
   "description": "",
   "main": "index.js",
   "scripts": {
