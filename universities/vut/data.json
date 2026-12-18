@@ -625,7 +625,13 @@
             "course_code": "",
             "duration": "",
             "aps": "20",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "NSCA endorsement. Compulsory subjects: English 4, Other 1 subject (Hospitality, Hotel, Tourism, Catering, Accounting, Business Studies & Consumer Studies) 4, Mathematics/Technical Maths or 3, Mathematical Literacy 4. Minimum APS required: 20 (Mathematics or Technical Mathematics, excluding LO) or 21 (Mathematical Literacy, excl. LO). Matric certificate must indicate admission to Diploma. Take note: Chef uniforms are compulsory and specifications to be obtained at the department. Age exemption: Applicants of mature age (23 with grade 12) who do not meet the entry requirements must submit proof of permanent employment in industry, working in an area related to the field of the intended study. Minimum APS is 20 for Mathematics or Technical Mathematics (excluding LO) or 21 for Mathematical Literacy (excluding LO). Chef uniforms are compulsory and specifications to be obtained at the department. Age exemption available for applicants of mature age (23 with grade 12) who do not meet entry requirements, provided proof of permanent employment in industry related to the field of study is submitted."
         },
@@ -634,7 +640,30 @@
             "course_code": "",
             "duration": "",
             "aps": "20",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "NSCA endorsement. Compulsory subjects: English 4, Mathematics/Technical Maths or 3, Mathematical Literacy 4, 1 Compulsory subject (Tourism, Geography, Business Studies & History) 4. Total: 20 (Mathematics or Technical Mathematics, excl. LO) or 21 (Mathematical Literacy, excl. LO). Matric certificate must indicate admission to Diploma. Total APS is 20 for Mathematics or Technical Mathematics (excluding LO) or 21 for Mathematical Literacy (excluding LO). One compulsory subject must be chosen from Tourism, Geography, Business Studies & History."
         },
@@ -643,7 +672,30 @@
             "course_code": "",
             "duration": "",
             "aps": "20",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "NSCA endorsement. Compulsory subjects: English 4, Mathematics/Technical Maths or 3, Mathematical Literacy 4, Other Language 4. Total: 20 (Mathematics or Technical Mathematics, excl. LO) or 21 (Mathematical Literacy, excl. LO). Matric certificate must indicate admission to Diploma. Total APS is 20 for Mathematics or Technical Mathematics (excluding LO) or 21 for Mathematical Literacy (excluding LO)."
         },
@@ -652,7 +704,35 @@
             "course_code": "",
             "duration": "",
             "aps": "20",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "NSC endorsement. Compulsory subjects: English 4, Biology / Life Science 4, Mathematics / Technical Maths or 3, Mathematical Literacy 4. Total: 20 (Mathematics or Technical Mathematics, excl. LO) or 21 (Mathematical Literacy, excl. LO). Matric certificate must indicate admission to Diploma. Total APS is 20 for Mathematics or Technical Mathematics (excluding LO) or 21 for Mathematical Literacy (excluding LO)."
         },
@@ -661,7 +741,30 @@
             "course_code": "",
             "duration": "",
             "aps": "23",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "NSC endorsement. Compulsory subjects: English 5, Other Language 3, Mathematics/Technical Maths or Mathematical Literacy 4. Total: 23 (Mathematics or Technical Mathematics, excl. LO) or 24 (Mathematical Literacy, excl. LO). Matric certificate must indicate admission to Diploma. Total APS is 23 for Mathematics or Technical Mathematics (excluding LO) or 24 for Mathematical Literacy (excluding LO)."
         },
@@ -670,7 +773,30 @@
             "course_code": "",
             "duration": "",
             "aps": "21",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "NSCA endorsement. Compulsory subjects: English 5, Other Language 3, Mathematics/Technical Maths or 3, Mathematical Literacy 4. Total: 21 (Mathematics or Technical Mathematics, excl. LO) or 22 (Mathematical Literacy, excl. LO). Matric certificate must indicate admission to Diploma. Total APS is 21 for Mathematics or Technical Mathematics (excluding LO) or 22 for Mathematical Literacy (excluding LO)."
         },
@@ -679,7 +805,35 @@
             "course_code": "",
             "duration": "",
             "aps": "21",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Eligibility for Diploma. Compulsory subjects: English 4, Mathematics/Technical Maths or 3, Mathematical Literacy 4, Physical Science /Technical Science 3. Total: 21 (Mathematics or Technical Mathematics, excl. LO) or 22 (Mathematical Literacy, excl. LO). Matric certificate must indicate admission to Diploma. Total APS is 21 for Mathematics or Technical Mathematics (excluding LO) or 22 for Mathematical Literacy (excluding LO)."
         },
@@ -688,7 +842,30 @@
             "course_code": "",
             "duration": "",
             "aps": "20",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "NSC endorsement. Compulsory subjects: English 4, Other Language 3, Mathematics/Technical Maths or 3, Mathematical Literacy 4. Total: 20 (Mathematics or Technical Mathematics, excl. LO) or 21 (Mathematical Literacy, excl. LO). Matric certificate must indicate admission to Diploma. Total APS is 20 for Mathematics or Technical Mathematics (excluding LO) or 21 for Mathematical Literacy (excluding LO)."
         },
@@ -697,7 +874,30 @@
             "course_code": "",
             "duration": "",
             "aps": "22",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "6",
+                        "percentage": "70"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Compulsory subjects: Language of Teaching & Learning 4, Mathematics/Technical Mathematics or 3, Mathematical Literacy 6, Physical Science /Technical Science 3. Total: 22 (Mathematics or Technical Mathematics, excl. LO) or 24 (Mathematical Literacy, excl. LO). Matric certificate must indicate admission to Diploma. Total APS is 22 for Mathematics or Technical Mathematics (excluding LO) or 24 for Mathematical Literacy (excluding LO). The prospectus states 'Matric certificate must indicate admission to Diploma' for this Bachelor's degree, which may be a typo."
         },
@@ -706,7 +906,30 @@
             "course_code": "",
             "duration": "",
             "aps": "20",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "NSC endorsement. Compulsory subjects: English 5, Additional Language 4, Mathematics/Technical Maths or 3, Mathematical Literacy 4. Total: 20 (Mathematics or Technical Mathematics, excl. LO) or 21 (Mathematical Literacy, excl. LO). Matric certificate must indicate admission to Bachelor's Degree. Total APS is 20 for Mathematics or Technical Mathematics (excluding LO) or 21 for Mathematical Literacy (excluding LO)."
         }
@@ -717,7 +940,23 @@
             "course_code": "",
             "duration": "3",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Compulsory Subjects: Mathematics 4, Physical Sciences 4, English Language 4 National Senior Certificate with a minimum of 24 and above APS points. Total for subjects (excluding Life Orientation) must be 24."
         },
@@ -726,7 +965,23 @@
             "course_code": "",
             "duration": "3",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Compulsory Subjects: Mathematics 4, Physical Sciences 4, English Language 4 National Senior Certificate with a minimum of 24 and above APS points. Total for subjects (excluding Life Orientation) must be 24."
         },
@@ -735,7 +990,23 @@
             "course_code": "",
             "duration": "3",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Compulsory Subjects: Mathematics 4, Physical Sciences 4, English Language 4 National Senior Certificate with a minimum of 24 and above APS points. Total for subjects (excluding Life Orientation) must be 24."
         },
@@ -744,7 +1015,23 @@
             "course_code": "",
             "duration": "3",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Compulsory Subjects: Mathematics 4, Physical Sciences 4, English Language 4 National Senior Certificate with a minimum of 24 and above APS points. Total for subjects (excluding Life Orientation) must be 24."
         },
@@ -753,7 +1040,23 @@
             "course_code": "",
             "duration": "3",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Compulsory Subjects: Mathematics 4, Physical Sciences 4, English Language 4 National Senior Certificate with a minimum of 24 and above APS points. Total for subjects (excluding Life Orientation) must be 24."
         },
@@ -762,7 +1065,23 @@
             "course_code": "",
             "duration": "3",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Compulsory Subjects: Mathematics 4, Physical Sciences 4, English Language 4 National Senior Certificate with a minimum of 24 and above APS points. Total for subjects (excluding Life Orientation) must be 24."
         },
@@ -771,7 +1090,23 @@
             "course_code": "",
             "duration": "3",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Compulsory Subjects: Mathematics 4, Physical Sciences 4, English Language 4 National Senior Certificate with a minimum of 24 and above APS points. Total for subjects (excluding Life Orientation) must be 24."
         },
@@ -780,7 +1115,23 @@
             "course_code": "",
             "duration": "3",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Compulsory Subjects: Mathematics 4, Physical Sciences 4, English Language 4 National Senior Certificate with a minimum of 24 and above APS points. Total for subjects (excluding Life Orientation) must be 24."
         },
@@ -789,7 +1140,23 @@
             "course_code": "",
             "duration": "3",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Compulsory Subjects: Mathematics 4, Physical Sciences 4, English Language 4 National Senior Certificate with a minimum of 24 and above APS points. Total for subjects (excluding Life Orientation) must be 24."
         }
