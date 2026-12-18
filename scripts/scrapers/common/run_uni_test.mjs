@@ -26,6 +26,10 @@ const profiles = [
         fps: 540,
         marks: [
             { subject: 'English', percentage: 90 },
+            { subject: 'English Home Language', percentage: 90 },
+            { subject: 'English First Additional Language', percentage: 90 },
+            { subject: 'Life Orientation', percentage: 90 },
+            { subject: 'isiZulu', percentage: 90 },
             { subject: 'Mathematics', percentage: 90 },
             { subject: 'Physical Sciences', percentage: 90 },
             { subject: 'Life Sciences', percentage: 90 },
