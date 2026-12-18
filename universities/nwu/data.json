@@ -446,7 +446,18 @@
             "course_code": "",
             "duration": "3",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Mathematics level 5; Physical Science level 4"
         },
@@ -455,7 +466,18 @@
             "course_code": "",
             "duration": "3",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Mathematics level 5; Physical Science level 4"
         },
@@ -464,7 +486,30 @@
             "course_code": "",
             "duration": "4",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Physical Sciences",
+                    "level": "3",
+                    "percentage": "40"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English level 4; Mathematics level 3 OR Technical Mathematics level 4; Physical Science level 3 Mahikeng: Language of instruction is English."
         },
@@ -473,7 +518,13 @@
             "course_code": "",
             "duration": "3",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Mathematics level 5"
         },
@@ -482,7 +533,20 @@
             "course_code": "",
             "duration": "4",
             "aps": "28",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Mathematics level 4 OR Technical Mathematics level 5"
         },
@@ -491,7 +555,18 @@
             "course_code": "",
             "duration": "3",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Mathematics level 5; Physical Science level 4"
         },
@@ -500,7 +575,13 @@
             "course_code": "",
             "duration": "3",
             "aps": "32",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "6",
+                    "percentage": "70"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Mathematics level 6"
         },
@@ -509,7 +590,37 @@
             "course_code": "",
             "duration": "4",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Life Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English level 4; Mathematics level 4 OR Technical Mathematics level 5; Physical Science OR Life Science level 4 Mahikeng: Language of instruction is English."
         },
@@ -518,7 +629,25 @@
             "course_code": "",
             "duration": "3",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Mathematics level 4 OR Technical Mathematics level 5; Physical Science level 4"
         },
@@ -527,7 +656,25 @@
             "course_code": "",
             "duration": "3",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Mathematics level 4 OR Technical Mathematics level 5; Physical Science level 4"
         },
@@ -536,7 +683,18 @@
             "course_code": "",
             "duration": "3",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Mathematics level 5; Physical Science level 4"
         },
@@ -545,7 +703,20 @@
             "course_code": "",
             "duration": "3",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Mathematics level 4 OR Technical Mathematics level 5 *Distance mode available. Potchefstroom, Vanderbijlpark, Distance campuses."
         },
@@ -554,7 +725,30 @@
             "course_code": "",
             "duration": "4",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Physical Sciences",
+                    "level": "3",
+                    "percentage": "40"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English level 4; Mathematics level 3 OR Technical Mathematics level 4; Physical Science level 3 Mahikeng: Language of instruction is English."
         },
@@ -563,7 +757,25 @@
             "course_code": "",
             "duration": "3",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Mathematics level 4 OR Technical Mathematics level 5; Physical Science level 4"
         },
@@ -572,7 +784,13 @@
             "course_code": "",
             "duration": "3",
             "aps": "32",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "6",
+                    "percentage": "70"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Mathematics level 6"
         },
@@ -581,7 +799,30 @@
             "course_code": "",
             "duration": "4",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Physical Sciences",
+                    "level": "3",
+                    "percentage": "40"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English level 4; Mathematics level 3 OR Technical Mathematics level 4; Physical Science level 3 Mahikeng: Language of instruction is English."
         },
@@ -590,7 +831,30 @@
             "course_code": "",
             "duration": "4",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Physical Sciences",
+                    "level": "3",
+                    "percentage": "40"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English level 4; Mathematics level 3 OR Technical Mathematics level 4; Physical Science level 3 Mahikeng: Language of instruction is English."
         },
@@ -599,7 +863,30 @@
             "course_code": "",
             "duration": "4",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Physical Sciences",
+                    "level": "3",
+                    "percentage": "40"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English level 4; Mathematics level 3 OR Technical Mathematics level 4; Physical Science level 3 Mahikeng: Language of instruction is English."
         },
@@ -608,7 +895,30 @@
             "course_code": "",
             "duration": "4",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Physical Sciences",
+                    "level": "3",
+                    "percentage": "40"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English level 4; Mathematics level 3 OR Technical Mathematics level 4; Physical Science level 3 Mahikeng: Language of instruction is English."
         },
@@ -617,7 +927,25 @@
             "course_code": "",
             "duration": "3",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Mathematics level 4 OR Technical Mathematics level 5; Physical Science level 4"
         },
@@ -626,7 +954,25 @@
             "course_code": "",
             "duration": "3",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Mathematics level 4 OR Technical Mathematics level 5; Physical Science level 4"
         },
@@ -635,7 +981,30 @@
             "course_code": "",
             "duration": "4",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Physical Sciences",
+                    "level": "3",
+                    "percentage": "40"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English level 4; Mathematics level 3 OR Technical Mathematics level 4; Physical Science level 3 Mahikeng: Language of instruction is English."
         },
@@ -644,7 +1013,13 @@
             "course_code": "",
             "duration": "3",
             "aps": "32",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "6",
+                    "percentage": "70"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Mathematics level 6"
         },
@@ -653,7 +1028,18 @@
             "course_code": "",
             "duration": "3",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Mathematics level 5; Physical Science level 4"
         },
@@ -662,7 +1048,37 @@
             "course_code": "",
             "duration": "4",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Life Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English level 4; Mathematics level 4 OR Technical Mathematics level 5; Physical Science OR Life Science level 4 Mahikeng: Language of instruction is English."
         },
@@ -671,7 +1087,25 @@
             "course_code": "",
             "duration": "3",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Mathematics level 4 OR Technical Mathematics level 5; Physical Science level 4"
         },
@@ -680,7 +1114,30 @@
             "course_code": "",
             "duration": "4",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Physical Sciences",
+                    "level": "3",
+                    "percentage": "40"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English level 4; Mathematics level 3 OR Technical Mathematics level 4; Physical Science level 3 Mahikeng: Language of instruction is English."
         },
@@ -689,7 +1146,37 @@
             "course_code": "",
             "duration": "3",
             "aps": "22",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "3",
+                    "percentage": "40"
+                },
+                [
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Life Sciences",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English level 3; Physical Science level 3 OR Life Science level 3; Mathematics level 3 OR Technical Mathematics level 4 Mahikeng: Language of instruction is English."
         },
@@ -698,7 +1185,25 @@
             "course_code": "",
             "duration": "3",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Mathematics level 4 OR Technical Mathematics level 5; Physical Science level 4"
         },
@@ -707,7 +1212,37 @@
             "course_code": "",
             "duration": "4",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Life Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English level 4; Mathematics level 4 OR Technical Mathematics level 5; Physical Science OR Life Science level 4 Mahikeng: Language of instruction is English."
         },
@@ -716,7 +1251,30 @@
             "course_code": "",
             "duration": "4",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Physical Sciences",
+                    "level": "3",
+                    "percentage": "40"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English level 4; Mathematics level 3 OR Technical Mathematics level 4; Physical Science level 3 Mahikeng: Language of instruction is English."
         },
@@ -725,7 +1283,25 @@
             "course_code": "",
             "duration": "3",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Mathematics level 4 OR Technical Mathematics level 5; Physical Science level 4"
         },
@@ -734,7 +1310,18 @@
             "course_code": "",
             "duration": "3",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Mathematics level 5; Physical Science level 4"
         },
@@ -743,7 +1330,18 @@
             "course_code": "",
             "duration": "3",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Mathematics level 5; Physical Science level 4"
         },
@@ -752,7 +1350,25 @@
             "course_code": "",
             "duration": "3",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Mathematics level 4 OR Technical Mathematics level 5; Physical Science level 4"
         },
@@ -761,7 +1377,30 @@
             "course_code": "",
             "duration": "4",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Physical Sciences",
+                    "level": "3",
+                    "percentage": "40"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English level 4; Mathematics level 3 OR Technical Mathematics level 4; Physical Science level 3 Mahikeng: Language of instruction is English."
         },
@@ -770,7 +1409,37 @@
             "course_code": "",
             "duration": "4",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Life Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English level 4; Mathematics level 4 OR Technical Mathematics level 5; Physical Science OR Life Science level 4 Mahikeng: Language of instruction is English."
         },
@@ -779,7 +1448,30 @@
             "course_code": "",
             "duration": "4",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Physical Sciences",
+                    "level": "3",
+                    "percentage": "40"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English level 4; Mathematics level 3 OR Technical Mathematics level 4; Physical Science level 3 Mahikeng: Language of instruction is English."
         },
@@ -788,7 +1480,30 @@
             "course_code": "",
             "duration": "4",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Physical Sciences",
+                    "level": "3",
+                    "percentage": "40"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English level 4; Mathematics level 3 OR Technical Mathematics level 4; Physical Science level 3 Mahikeng: Language of instruction is English."
         },
@@ -797,7 +1512,18 @@
             "course_code": "",
             "duration": "3",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Mathematics level 5; Physical Science level 4"
         },
@@ -806,7 +1532,13 @@
             "course_code": "",
             "duration": "3",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Mathematics level 5"
         },
@@ -815,7 +1547,30 @@
             "course_code": "",
             "duration": "4",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Physical Sciences",
+                    "level": "3",
+                    "percentage": "40"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English level 4; Mathematics level 3 OR Technical Mathematics level 4; Physical Science level 3 Mahikeng: Language of instruction is English."
         },
@@ -824,7 +1579,25 @@
             "course_code": "",
             "duration": "3",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Mathematics level 4 OR Technical Mathematics level 5; Physical Science level 4"
         },
@@ -833,7 +1606,20 @@
             "course_code": "",
             "duration": "4",
             "aps": "28",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Mathematics level 4 OR Technical Mathematics level 5"
         },
@@ -842,7 +1628,25 @@
             "course_code": "",
             "duration": "3",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Mathematics level 4 OR Technical Mathematics level 5; Physical Science level 4"
         },
@@ -851,7 +1655,30 @@
             "course_code": "",
             "duration": "4",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Physical Sciences",
+                    "level": "3",
+                    "percentage": "40"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English level 4; Mathematics level 3 OR Technical Mathematics level 4; Physical Science level 3 Mahikeng: Language of instruction is English."
         },
@@ -860,7 +1687,18 @@
             "course_code": "",
             "duration": "3",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Mathematics level 5; Physical Science level 4"
         },
@@ -869,7 +1707,25 @@
             "course_code": "",
             "duration": "3",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Mathematics level 4 OR Technical Mathematics level 5; Physical Science level 4"
         },
@@ -878,7 +1734,25 @@
             "course_code": "",
             "duration": "3",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Mathematics level 4 OR Technical Mathematics level 5; Physical Science level 4"
         },
@@ -887,7 +1761,13 @@
             "course_code": "",
             "duration": "4",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English level 4 Mahikeng: Language of instruction is English."
         },
@@ -896,7 +1776,25 @@
             "course_code": "",
             "duration": "3",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Mathematics level 4 OR Technical Mathematics level 5; Physical Science level 4"
         },
@@ -905,7 +1803,18 @@
             "course_code": "",
             "duration": "3",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Mathematics level 5; Physical Science level 4"
         },
@@ -914,7 +1823,13 @@
             "course_code": "",
             "duration": "3",
             "aps": "32",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "6",
+                    "percentage": "70"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Mathematics level 6"
         },
@@ -923,7 +1838,25 @@
             "course_code": "",
             "duration": "3",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Mathematics level 4 OR Technical Mathematics level 5; Physical Science level 4"
         },
@@ -932,7 +1865,30 @@
             "course_code": "",
             "duration": "4",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Physical Sciences",
+                    "level": "3",
+                    "percentage": "40"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English level 4; Mathematics level 3 OR Technical Mathematics level 4; Physical Science level 3 Mahikeng: Language of instruction is English."
         },
@@ -941,7 +1897,20 @@
             "course_code": "",
             "duration": "4",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Mathematics level 3 OR Technical Mathematics level 4 Vanderbijlpark campus program."
         },
@@ -950,7 +1919,47 @@
             "course_code": "",
             "duration": "3",
             "aps": "22",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "3",
+                    "percentage": "40"
+                },
+                [
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Life Sciences",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Agricultural Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English level 3; Physical Science level 3 OR Life Science level 3 OR Agricultural Science level 4; Mathematics level 3 OR Technical Mathematics level 4 OR Mathematical Literacy level 5 Mahikeng: Language of instruction is English."
         },
@@ -959,7 +1968,30 @@
             "course_code": "",
             "duration": "4",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English level 4; Physical Science level 4; Mathematics level 4 OR Technical Mathematics level 5 Potchefstroom: Language of instruction is Afrikaans, unless otherwise indicated. Educational interpreting available where requested."
         },
@@ -968,7 +2000,25 @@
             "course_code": "",
             "duration": "3",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Mathematics level 4 OR Technical Mathematics level 5; Physical Science level 4"
         },
@@ -977,7 +2027,25 @@
             "course_code": "",
             "duration": "3",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Mathematics level 4 OR Technical Mathematics level 5; Physical Science level 4"
         },
@@ -986,7 +2054,47 @@
             "course_code": "",
             "duration": "3",
             "aps": "22",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "3",
+                    "percentage": "40"
+                },
+                [
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Life Sciences",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Agricultural Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English level 3; Physical Science level 3 OR Life Science level 3 OR Agricultural Science level 4; Mathematics level 3 OR Technical Mathematics level 4 OR Mathematical Literacy level 5 Mahikeng: Language of instruction is English."
         },
@@ -995,7 +2103,18 @@
             "course_code": "",
             "duration": "3",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Mathematics level 5; Physical Science level 4"
         },
@@ -1004,7 +2123,18 @@
             "course_code": "",
             "duration": "3",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Mathematics level 5; Physical Science level 4"
         },
@@ -1013,7 +2143,30 @@
             "course_code": "",
             "duration": "4",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Physical Sciences",
+                    "level": "3",
+                    "percentage": "40"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English level 4; Mathematics level 3 OR Technical Mathematics level 4; Physical Science level 3 Mahikeng: Language of instruction is English."
         },
@@ -1022,7 +2175,25 @@
             "course_code": "",
             "duration": "3",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Mathematics level 4 OR Technical Mathematics level 5; Physical Science level 4"
         },
@@ -1031,7 +2202,18 @@
             "course_code": "",
             "duration": "3",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Mathematics level 5; Physical Science level 4"
         },
@@ -1040,7 +2222,25 @@
             "course_code": "",
             "duration": "3",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Mathematics level 4 OR Technical Mathematics level 5; Physical Science level 4"
         },
@@ -1049,7 +2249,25 @@
             "course_code": "",
             "duration": "3",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Mathematics level 4 OR Technical Mathematics level 5; Physical Science level 4"
         },
@@ -1058,7 +2276,18 @@
             "course_code": "",
             "duration": "3",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Mathematics level 5; Physical Science level 4"
         },
@@ -1067,7 +2296,30 @@
             "course_code": "",
             "duration": "4",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Physical Sciences",
+                    "level": "3",
+                    "percentage": "40"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English level 4; Mathematics level 3 OR Technical Mathematics level 4; Physical Science level 3 Mahikeng: Language of instruction is English."
         },
@@ -1076,7 +2328,20 @@
             "course_code": "",
             "duration": "4",
             "aps": "28",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [
                 "Mathematics level 4 OR Technical Mathematics level 5; SELECTION TEST Selection test required"
             ],
@@ -1087,7 +2352,30 @@
             "course_code": "",
             "duration": "4",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English level 4; Physical Science level 4; Mathematics level 4 OR Technical Mathematics level 5 Potchefstroom: Language of instruction is Afrikaans, unless otherwise indicated. Educational interpreting available where requested."
         },
@@ -1096,7 +2384,18 @@
             "course_code": "",
             "duration": "3",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Mathematics level 5; Physical Science level 4"
         },
@@ -1105,7 +2404,30 @@
             "course_code": "",
             "duration": "4",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Physical Sciences",
+                    "level": "3",
+                    "percentage": "40"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English level 4; Mathematics level 3 OR Technical Mathematics level 4; Physical Science level 3 Mahikeng: Language of instruction is English."
         },
@@ -1114,7 +2436,30 @@
             "course_code": "",
             "duration": "4",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Physical Sciences",
+                    "level": "3",
+                    "percentage": "40"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English level 4; Mathematics level 3 OR Technical Mathematics level 4; Physical Science level 3 Mahikeng: Language of instruction is English."
         },
@@ -1123,7 +2468,30 @@
             "course_code": "",
             "duration": "4",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Physical Sciences",
+                    "level": "3",
+                    "percentage": "40"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English level 4; Mathematics level 3 OR Technical Mathematics level 4; Physical Science level 3 Mahikeng: Language of instruction is English."
         },
@@ -1132,7 +2500,18 @@
             "course_code": "",
             "duration": "3",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Mathematics level 5; Physical Science level 4"
         },
@@ -1141,7 +2520,25 @@
             "course_code": "",
             "duration": "3",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Mathematics level 4 OR Technical Mathematics level 5; Physical Science level 4"
         },
@@ -1150,7 +2547,20 @@
             "course_code": "",
             "duration": "4",
             "aps": "28",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Mathematics level 4 OR Technical Mathematics level 5"
         },
@@ -1159,7 +2569,30 @@
             "course_code": "",
             "duration": "4",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Physical Sciences",
+                    "level": "3",
+                    "percentage": "40"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English level 4; Mathematics level 3 OR Technical Mathematics level 4; Physical Science level 3 Mahikeng: Language of instruction is English."
         },
@@ -1168,7 +2601,18 @@
             "course_code": "",
             "duration": "3",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Mathematics level 5; Physical Science level 4"
         },
@@ -1177,7 +2621,30 @@
             "course_code": "",
             "duration": "4",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Physical Sciences",
+                    "level": "3",
+                    "percentage": "40"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English level 4; Mathematics level 3 OR Technical Mathematics level 4; Physical Science level 3 Mahikeng: Language of instruction is English."
         },
@@ -1186,7 +2653,18 @@
             "course_code": "",
             "duration": "3",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Mathematics level 5; Physical Science level 4"
         },
@@ -1195,7 +2673,25 @@
             "course_code": "",
             "duration": "3",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Mathematics level 4 OR Technical Mathematics level 5; Physical Science level 4"
         },
@@ -1204,7 +2700,25 @@
             "course_code": "",
             "duration": "3",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Mathematics level 4 OR Technical Mathematics level 5; Physical Science level 4"
         },
@@ -1213,7 +2727,25 @@
             "course_code": "",
             "duration": "3",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Mathematics level 4 OR Technical Mathematics level 5; Physical Science level 4"
         }
@@ -2512,7 +4044,20 @@
             "course_code": "",
             "duration": "3",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Afrikaans Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Home Language level 4 (50-59%) School: SCHOOL OF GOVERNMENT STUDIES"
         },
@@ -2536,7 +4081,30 @@
             "course_code": "",
             "duration": "3",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Afrikaans",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Setswana",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Sesotho",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Please take note of the language entrance requirements: Afrikaans, English, Setswana, Sesotho (various levels) School: SCHOOL OF PHILOSOPHY. Language of instruction is English or Afrikaans with educational interpreting for non-fluent students."
         },
@@ -2545,7 +4113,30 @@
             "course_code": "",
             "duration": "3",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Afrikaans",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Setswana",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Sesotho",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Please take note of the language entrance requirements: Afrikaans, English, Setswana, Sesotho (various levels) School: SCHOOL OF PHILOSOPHY. Language of instruction is English or Afrikaans with educational interpreting for non-fluent students."
         },
@@ -2554,7 +4145,30 @@
             "course_code": "",
             "duration": "3",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Afrikaans",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Setswana",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Sesotho",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Please take note of the language entrance requirements: Afrikaans, English, Setswana, Sesotho (various levels) School: SCHOOL OF PHILOSOPHY. Language of instruction is English or Afrikaans with educational interpreting for non-fluent students."
         },
@@ -2563,7 +4177,30 @@
             "course_code": "",
             "duration": "3",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Afrikaans",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Setswana",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Sesotho",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Please take note of the language entrance requirements: Afrikaans, English, Setswana, Sesotho (various levels) School: SCHOOL OF PHILOSOPHY. Language of instruction is English or Afrikaans with educational interpreting for non-fluent students."
         },
@@ -2587,7 +4224,30 @@
             "course_code": "",
             "duration": "3",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Afrikaans",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Setswana",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Sesotho",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Please take note of the language entrance requirements: Afrikaans, English, Setswana, Sesotho (various levels) School: SCHOOL OF PHILOSOPHY. Language of instruction is English or Afrikaans with educational interpreting for non-fluent students."
         },
@@ -2643,7 +4303,30 @@
             "course_code": "",
             "duration": "3",
             "aps": "25",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Afrikaans Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Afrikaans First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "HL or FAL level 4 (50-59%) School: SCHOOL OF GOVERNMENT STUDIES"
         },
@@ -2652,7 +4335,30 @@
             "course_code": "",
             "duration": "3",
             "aps": "22",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Afrikaans",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Setswana",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Sesotho",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Please take note of the language entrance requirements: Afrikaans, English, Setswana, Sesotho (various levels) School: SCHOOL OF SOCIAL SCIENCES. Language of instruction is English or Afrikaans with educational interpreting for non-fluent students."
         },
@@ -2661,7 +4367,30 @@
             "course_code": "",
             "duration": "3",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Afrikaans",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Setswana",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Sesotho",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Please take note of the language entrance requirements: Afrikaans, English, Setswana, Sesotho (various levels) School: SCHOOL OF PHILOSOPHY. Language of instruction is English or Afrikaans with educational interpreting for non-fluent students."
         },
@@ -2670,7 +4399,30 @@
             "course_code": "",
             "duration": "3",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Afrikaans",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Setswana",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Sesotho",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Please take note of the language entrance requirements: Afrikaans, English, Setswana, Sesotho (various levels) School: SCHOOL OF PHILOSOPHY. Language of instruction is English or Afrikaans with educational interpreting for non-fluent students."
         },
@@ -2679,7 +4431,32 @@
             "course_code": "",
             "duration": "3",
             "aps": "22",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Afrikaans Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                [
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Afrikaans First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "HL and FAL level 4 (50-59%) School: SCHOOL OF SOCIAL SCIENCES. Language of instruction is English or Afrikaans with educational interpreting for non-fluent students."
         },
@@ -2688,7 +4465,20 @@
             "course_code": "",
             "duration": "3",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English (HL or FAL) level 5 (60-69%) School: SCHOOL OF COMMUNICATION"
         },
@@ -2697,7 +4487,30 @@
             "course_code": "",
             "duration": "3",
             "aps": "22",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Afrikaans",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Setswana",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Sesotho",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Please take note of the language entrance requirements: Afrikaans, English, Setswana, Sesotho (various levels) School: SCHOOL OF SOCIAL SCIENCES. Language of instruction is English or Afrikaans with educational interpreting for non-fluent students."
         },
@@ -2721,7 +4534,32 @@
             "course_code": "",
             "duration": "3",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Afrikaans Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                [
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Afrikaans First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "HL and FAL level 4 (50-59%) School: SCHOOL OF PHILOSOPHY. Language of instruction is English or Afrikaans with educational interpreting for non-fluent students."
         },
@@ -2730,7 +4568,30 @@
             "course_code": "",
             "duration": "3",
             "aps": "22",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Afrikaans",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Setswana",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Sesotho",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Please take note of the language entrance requirements: Afrikaans, English, Setswana, Sesotho (various levels) School: SCHOOL OF SOCIAL SCIENCES. Language of instruction is English or Afrikaans with educational interpreting for non-fluent students."
         },
@@ -2739,7 +4600,30 @@
             "course_code": "",
             "duration": "3",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Afrikaans",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Setswana",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Sesotho",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Please take note of the language entrance requirements: Afrikaans, English, Setswana, Sesotho (various levels) School: SCHOOL OF PHILOSOPHY. Language of instruction is English or Afrikaans with educational interpreting for non-fluent students."
         },
@@ -2748,7 +4632,30 @@
             "course_code": "",
             "duration": "3",
             "aps": "22",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Afrikaans",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Setswana",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Sesotho",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Please take note of the language entrance requirements: Afrikaans, English, Setswana, Sesotho (various levels) School: SCHOOL OF SOCIAL SCIENCES. Language of instruction is English or Afrikaans with educational interpreting for non-fluent students."
         },
@@ -2772,7 +4679,30 @@
             "course_code": "",
             "duration": "3",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Afrikaans",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Setswana",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Sesotho",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Please take note of the language entrance requirements: Afrikaans, English, Setswana, Sesotho (various levels) School: SCHOOL OF PHILOSOPHY. Language of instruction is English or Afrikaans with educational interpreting for non-fluent students."
         },
@@ -2832,7 +4762,30 @@
             "course_code": "",
             "duration": "3",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Afrikaans",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Setswana",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Sesotho",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Please take note of the language entrance requirements: Afrikaans, English, Setswana, Sesotho (various levels) School: SCHOOL OF PHILOSOPHY. Language of instruction is English or Afrikaans with educational interpreting for non-fluent students."
         },
@@ -2856,7 +4809,30 @@
             "course_code": "",
             "duration": "3",
             "aps": "25",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Afrikaans Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Afrikaans First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "HL or FAL level 4 (50-59%) School: SCHOOL OF GOVERNMENT STUDIES"
         },
@@ -2880,7 +4856,20 @@
             "course_code": "",
             "duration": "4",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Afrikaans",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [
                 "National Senior Certificate for degree study, OR A Diploma in Music; Audition (practical - grade 6), theory placement test (grade 5) and language proficiency test School: SCHOOL OF MUSIC"
             ],
@@ -2930,7 +4919,30 @@
             "course_code": "",
             "duration": "3",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Afrikaans",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Setswana",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Sesotho",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Please take note of the language entrance requirements: Afrikaans, English, Setswana, Sesotho (various levels) School: SCHOOL OF PHILOSOPHY. Language of instruction is English or Afrikaans with educational interpreting for non-fluent students."
         },
@@ -2939,7 +4951,13 @@
             "course_code": "",
             "duration": "3",
             "aps": "21",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [
                 "National Senior Certificate for degree study; English 50% (level 4), OR A Diploma in Music or equivalent qualification with a 60% average in the final year; Audition (practical - grade 3), theory placement test (grade 2) and language proficiency test School: SCHOOL OF MUSIC"
             ],
@@ -2970,7 +4988,30 @@
             "course_code": "",
             "duration": "3",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Afrikaans",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Setswana",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Sesotho",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Please take note of the language entrance requirements: Afrikaans, English, Setswana, Sesotho (various levels) School: SCHOOL OF PHILOSOPHY. Language of instruction is English or Afrikaans with educational interpreting for non-fluent students."
         },
@@ -2999,7 +5040,30 @@
             "course_code": "",
             "duration": "3",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Afrikaans",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Setswana",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Sesotho",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Please take note of the language entrance requirements: Afrikaans, English, Setswana, Sesotho (various levels) School: SCHOOL OF PHILOSOPHY. Language of instruction is English or Afrikaans with educational interpreting for non-fluent students."
         },
@@ -3008,7 +5072,13 @@
             "course_code": "",
             "duration": "3",
             "aps": "18",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [
                 "National Senior Certificate for diploma study; English 50% (level 4); Language proficiency test, musical aptitude test and audition School: SCHOOL OF MUSIC"
             ],
@@ -3058,7 +5128,32 @@
             "course_code": "",
             "duration": "3",
             "aps": "22",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Afrikaans Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                [
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Afrikaans First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "HL and FAL level 4 (50-59%) School: SCHOOL OF SOCIAL SCIENCES. Language of instruction is English or Afrikaans with educational interpreting for non-fluent students."
         },
@@ -3067,7 +5162,30 @@
             "course_code": "",
             "duration": "3",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Afrikaans",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Setswana",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Sesotho",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Please take note of the language entrance requirements: Afrikaans, English, Setswana, Sesotho (various levels) School: SCHOOL OF PHILOSOPHY. Language of instruction is English or Afrikaans with educational interpreting for non-fluent students."
         },
@@ -3076,7 +5194,30 @@
             "course_code": "",
             "duration": "3",
             "aps": "25",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Afrikaans Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Afrikaans First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "HL or FAL level 4 (50-59%) School: SCHOOL OF GOVERNMENT STUDIES"
         },
@@ -3100,7 +5241,30 @@
             "course_code": "",
             "duration": "3",
             "aps": "22",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Afrikaans",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Setswana",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Sesotho",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Please take note of the language entrance requirements: Afrikaans, English, Setswana, Sesotho (various levels) School: SCHOOL OF SOCIAL SCIENCES. Language of instruction is English or Afrikaans with educational interpreting for non-fluent students."
         },
@@ -3109,7 +5273,32 @@
             "course_code": "",
             "duration": "3",
             "aps": "22",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Afrikaans Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                [
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Afrikaans First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "HL and FAL level 4 (50-59%) School: SCHOOL OF SOCIAL SCIENCES. Language of instruction is English or Afrikaans with educational interpreting for non-fluent students."
         },
@@ -3135,7 +5324,30 @@
             "course_code": "",
             "duration": "3",
             "aps": "22",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Afrikaans",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Setswana",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Sesotho",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Please take note of the language entrance requirements: Afrikaans, English, Setswana, Sesotho (various levels) School: SCHOOL OF SOCIAL SCIENCES. Language of instruction is English or Afrikaans with educational interpreting for non-fluent students."
         },
@@ -3144,7 +5356,30 @@
             "course_code": "",
             "duration": "3",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Afrikaans",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Setswana",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Sesotho",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Please take note of the language entrance requirements: Afrikaans, English, Setswana, Sesotho (various levels) School: SCHOOL OF PHILOSOPHY. Language of instruction is English or Afrikaans with educational interpreting for non-fluent students."
         },
@@ -3153,7 +5388,30 @@
             "course_code": "",
             "duration": "3",
             "aps": "22",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Afrikaans",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Setswana",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Sesotho",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Please take note of the language entrance requirements: Afrikaans, English, Setswana, Sesotho (various levels) School: SCHOOL OF SOCIAL SCIENCES. Language of instruction is English or Afrikaans with educational interpreting for non-fluent students."
         },
@@ -3201,7 +5459,30 @@
             "course_code": "",
             "duration": "3",
             "aps": "25",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Afrikaans Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Afrikaans First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "HL or FAL level 4 (50-59%) School: SCHOOL OF GOVERNMENT STUDIES"
         },
@@ -3210,7 +5491,30 @@
             "course_code": "",
             "duration": "3",
             "aps": "25",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Afrikaans Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Afrikaans First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "HL or FAL level 4 (50-59%) School: SCHOOL OF GOVERNMENT STUDIES"
         }
@@ -3221,7 +5525,20 @@
             "course_code": "",
             "duration": "4",
             "aps": "28",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Afrikaans",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [
                 "Level 4 (50-59%) for language of tuition, Late applications will be considered on merit, Best average mark, Academic paper selection"
             ],
@@ -3232,7 +5549,37 @@
             "course_code": "",
             "duration": "4",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "6",
+                        "percentage": "71"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Life Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Agricultural Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [
                 "Mathematics on level 4 (50-59%) is required, An average mark above 70% in Mathematical Literacy will be considered, At least one subject from the Natural Sciences passed on level 4 (50-59%) (designated natural science subjects: Mathematics or Physical Sciences or Agricultural or Life Sciences), Level 4 (50-59%) for language of tuition, Late applications will be considered on merit, depending on capacity, Academic paper selection, Best average mark"
             ],
@@ -3243,7 +5590,20 @@
             "course_code": "",
             "duration": "3",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Afrikaans",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Level 4 (50-59%) for language of tuition, Academic paper selection, Best average mark"
         },
@@ -3274,7 +5634,20 @@
             "course_code": "",
             "duration": "2",
             "aps": "18",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Afrikaans",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Level 4 (50-59%) for language of tuition, Academic paper selection, Best average mark"
         },
@@ -3283,7 +5656,37 @@
             "course_code": "",
             "duration": "4",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "6",
+                        "percentage": "71"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Life Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Agricultural Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [
                 "Mathematics on level 4 (50-59%) is required, If Chemistry is chosen as an elective in the programme, Physical Sciences on level 4 (50-59%) is required, At least one subject from the Natural Sciences passed on level 4 (50-59%) (designated natural science subjects: Mathematics or Physical Sciences or Agricultural or Life Sciences), An average mark above 70% in Mathematical Literacy will be considered, Level 4 (50-59%) for language of tuition, Late applications will be considered on merit, depending on capacity, Academic paper selection, Best average mark"
             ],
@@ -3309,7 +5712,37 @@
             "course_code": "",
             "duration": "4",
             "aps": "25",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Life Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                [
+                    {
+                        "subject": "English",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Afrikaans",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [
                 "Physical Sciences OR Mathematics OR Life Sciences on level 4 (50-59%), Level 4 (50-59%) for language of tuition, Due to high volumes of applications and limited capacity the following selection process will be followed, Participation in the job shadowing programme (40 hours) is recommended"
             ],
@@ -3320,7 +5753,30 @@
             "course_code": "",
             "duration": "3",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Agricultural Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Life Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [
                 "At least one subject from the Natural Sciences passed on level 4 (50-59%) (designated natural science subjects: Mathematics or Physical Sciences or Agricultural or Life Sciences), Level 6 (70%-79%) in Mathematical Literacy will be considered, Level 4 (50-59%) for language of tuition, Late applications will be considered on merit, Academic paper selection, Best average mark"
             ],
@@ -3353,7 +5809,30 @@
             "course_code": "",
             "duration": "4",
             "aps": "32",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                [
+                    {
+                        "subject": "English",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Afrikaans",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [
                 "Mathematics on level 5 (60-69%) and Physical Sciences on level 5 (60-69%), Level 4 (50-59%) for language of tuition, Life Sciences is recommended, Late applications will be considered on merit, depending on capacity, Due to high volumes of applications and limited capacity the following selection process will be followed: Academic paper selection, Best average mark"
             ],
@@ -3364,7 +5843,20 @@
             "course_code": "",
             "duration": "3",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Afrikaans",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Level 4 (50-59%) for language of tuition, Academic paper selection, Best average mark"
         },
@@ -3388,7 +5880,20 @@
             "course_code": "",
             "duration": "3",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Afrikaans",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Level 4 (50-59%) for language of tuition, Academic paper selection"
         },
@@ -3397,7 +5902,20 @@
             "course_code": "",
             "duration": "3",
             "aps": "24",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Afrikaans",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Level 4 (50-59%) for language of tuition, Academic paper selection, Best average mark"
         },
@@ -3465,7 +5983,30 @@
             "course_code": "",
             "duration": "4",
             "aps": "27",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                [
+                    {
+                        "subject": "English",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Afrikaans",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [
                 "Mathematics level 5 (60-69%) and Physical Sciences on level 5 (60-69%), Level 4 (50-59%) for language of tuition, Late applications will be considered on merit, Academic paper selection, Best average mark"
             ],
