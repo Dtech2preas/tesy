@@ -4850,7 +4850,25 @@
             "course_code": "",
             "duration": "",
             "aps": "32",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Afrikaans Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "isiXhosa Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Language of Instruction: Afrikaans. Home Language (4): Afrikaans, English or isiXhosa. First Additional Language (3): Afrikaans, English or isiXhosa (One of the languages must be the language of instruction). Any 3 subjects (4): Students who wish to choose one or more of the following electives must obtain, at NSC level, at least (50%) in the following subjects: Mathematics, Mathematical Literacy, Accounting, Physical Sciences, Life Sciences. Official language as enshrined in the Western Cape Language Policy (Afrikaans, English, isiXhosa) will be a requirement. Comments: NSC and NCV selection criteria as detailed in the common comments section of the table apply. Due to the limited number of spaces available, admission is not guaranteed. Selection will be based on Grade 11 final results for provisional acceptance. Full acceptance will be based on the final NSC and school-leaving results."
         },
@@ -4859,7 +4877,25 @@
             "course_code": "",
             "duration": "",
             "aps": "32",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Afrikaans Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "isiXhosa Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Language of Instruction: Afrikaans. Home Language (4): Afrikaans, English or isiXhosa. First Additional Language (3): Afrikaans, English or isiXhosa (One of the languages must be the language of instruction). Mathematics (3) or Mathematical Literacy (5). Any 2/3 subjects (4): Dramatic Art, Geography, History, Life Sciences, Music, Physical Sciences, Technology related subjects, Visual Arts. Official language as enshrined in the Western Cape Language Policy (Afrikaans, English, isiXhosa) will be a requirement. Comments: NSC and NCV selection criteria as detailed in the common comments section of the table apply. Due to the limited number of spaces available, admission is not guaranteed. Selection will be based on Grade 11 final results for provisional acceptance and for full unconditional acceptance of the final NSC and school-leaving results."
         },
@@ -4868,7 +4904,25 @@
             "course_code": "",
             "duration": "",
             "aps": "32",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Afrikaans Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "isiXhosa Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Language of Instruction: English. Home Language (4): Afrikaans, English or isiXhosa. First Additional Language (3): Afrikaans, English or isiXhosa (One of the languages must be the language of instruction). Any 3 subjects (4): Students who wish to choose one or more of the following electives must obtain, at NSC level, at least (50%) in the following subjects: Mathematics, Mathematical Literacy, Accounting, Physical Sciences, Life Sciences. Official language as enshrined in the Western Cape Language Policy (Afrikaans, English, isiXhosa) will be a requirement. Comments: NSC and NCV selection criteria as detailed in the common comments section of the table apply. Due to the limited number of spaces available, admission is not guaranteed. Selection will be based on Grade 11 final results for provisional acceptance. Full acceptance will be based on the final NSC and school-leaving results."
         },
@@ -4877,7 +4931,25 @@
             "course_code": "",
             "duration": "",
             "aps": "32",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Afrikaans Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "isiXhosa Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Language of Instruction: English. Home Language (4): Afrikaans, English or isiXhosa. First Additional Language (3): Afrikaans, English or isiXhosa (One of the languages must be the language of instruction). Mathematics (3) or Mathematical Literacy (5). Any 2/3 subjects (4): Dramatic Art, Geography, History, Life Sciences, Music, Physical Sciences, Technology related subjects, Visual Arts. Official language as enshrined in the Western Cape Language Policy (Afrikaans, English, isiXhosa) will be a requirement. Comments: NSC and NCV selection criteria as detailed in the common comments section of the table apply. Due to the limited number of spaces available, admission is not guaranteed. Selection will be based on Grade 11 final results for provisional acceptance and for full unconditional acceptance of the final NSC and school-leaving results."
         },

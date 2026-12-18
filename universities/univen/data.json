@@ -183,7 +183,20 @@
             "source_page": 13,
             "course_code": "HSBBT",
             "aps": "30",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "admission_notes": [
                 "Recognition of Prior Learning (RPL) is an alternative under university policy."
             ]
@@ -880,7 +893,32 @@
             "aps": "28",
             "aps_range": "28–31",
             "max_aps": 31,
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "admission_notes": [
                 "For applicants who do not qualify for the main programme but meet Grade 12 bachelor’s admission requirements or have matric exemption. Admission is at UNIVEN’s discretion."
             ]
@@ -894,7 +932,25 @@
             "aps": "28",
             "aps_range": "28–31",
             "max_aps": 31,
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "3",
+                    "percentage": "40"
+                }
+            ],
             "admission_notes": [
                 "For applicants who do not qualify for the main programme but meet Grade 12 bachelor’s admission requirements or have matric exemption. Admission is at UNIVEN’s discretion."
             ]
@@ -908,7 +964,25 @@
             "aps": "28",
             "aps_range": "28–31",
             "max_aps": 31,
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "3",
+                    "percentage": "40"
+                }
+            ],
             "admission_notes": [
                 "For applicants who do not qualify for the main programme but meet Grade 12 bachelor’s admission requirements or have matric exemption. Admission is at UNIVEN’s discretion."
             ]
@@ -922,7 +996,25 @@
             "aps": "28",
             "aps_range": "28–31",
             "max_aps": 31,
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "3",
+                    "percentage": "40"
+                }
+            ],
             "admission_notes": [
                 "For applicants who do not qualify for the main programme but meet Grade 12 bachelor’s admission requirements or have matric exemption. Admission is at UNIVEN’s discretion."
             ]
@@ -936,7 +1028,25 @@
             "aps": "28",
             "aps_range": "28–31",
             "max_aps": 31,
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "3",
+                    "percentage": "40"
+                }
+            ],
             "admission_notes": [
                 "For applicants who do not qualify for the main programme but meet Grade 12 bachelor’s admission requirements or have matric exemption. Admission is at UNIVEN’s discretion."
             ]
@@ -950,7 +1060,25 @@
             "aps": "28",
             "aps_range": "28–31",
             "max_aps": 31,
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "3",
+                    "percentage": "40"
+                }
+            ],
             "admission_notes": [
                 "For applicants who do not qualify for the main programme but meet Grade 12 bachelor’s admission requirements or have matric exemption. Admission is at UNIVEN’s discretion."
             ]
@@ -964,7 +1092,25 @@
             "aps": "28",
             "aps_range": "28–31",
             "max_aps": 31,
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "3",
+                    "percentage": "40"
+                }
+            ],
             "admission_notes": [
                 "For applicants who do not qualify for the main programme but meet Grade 12 bachelor’s admission requirements or have matric exemption. Admission is at UNIVEN’s discretion."
             ]
@@ -1415,7 +1561,37 @@
             "source_page": 24,
             "course_code": "ESBBES",
             "aps": "32",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Life Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "manual_review": "The prospectus lists English, Mathematics, Physical Sciences, Life Sciences, Geography, or Agricultural Sciences at Level 4, but does not clearly delimit the OR alternatives. Confirm the subject combination with UNIVEN."
         },
         {
@@ -1503,7 +1679,25 @@
             "source_page": 24,
             "course_code": "ESBURP",
             "aps": "35",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "manual_review": "The prospectus lists Level 5 in Physical Sciences, Mathematics, English, Technical Drawing and Geography, then repeats English and Mathematics at Level 4 and asks for three of Agricultural Sciences, Accounting, Life Sciences, Economics or Geography. Confirm the conflicting thresholds with UNIVEN."
         },
         {

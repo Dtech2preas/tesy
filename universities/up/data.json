@@ -5,7 +5,32 @@
             "course_code": "",
             "duration": "3",
             "aps": "28",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English Home Language or English First Additional Language 5, Mathematics 3 or Mathematical Literacy 4 For advice on a second-choice programme, please consult a student advisor. To make an appointment, send an email to [email protected]."
         },
@@ -14,7 +39,25 @@
             "course_code": "",
             "duration": "3",
             "aps": "34",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "6",
+                    "percentage": "70"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English Home Language or English First Additional Language 5, Mathematics 6 Suggested second-choice programmes: Bachelor of Commerce and Bachelor of Commerce specialising in Financial Management Sciences."
         },
@@ -23,7 +66,25 @@
             "course_code": "",
             "duration": "3",
             "aps": "34",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "6",
+                    "percentage": "70"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English Home Language or English First Additional Language 5, Mathematics 6 Suggested second-choice programmes: Bachelor of Commerce, Bachelor of Commerce specialising in Financial Management Sciences and Bachelor of Commerce specialising in Economics."
         },
@@ -47,7 +108,25 @@
             "course_code": "",
             "duration": "3",
             "aps": "32",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "6",
+                    "percentage": "70"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English Home Language or English First Additional Language 5, Mathematics 6 Suggested second-choice programmes: Bachelor of Commerce, Bachelor of Commerce specialising in Statistics and Data Science and Bachelor of Commerce specialising in Economics."
         },
@@ -71,7 +150,25 @@
             "course_code": "",
             "duration": "3",
             "aps": "32",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English Home Language or English First Additional Language 5, Mathematics 5 Suggested second-choice programmes: Bachelor of Arts specialising in Law and Bachelor of Laws [also referred to as LLB]."
         },
@@ -125,7 +222,25 @@
             "course_code": "",
             "duration": "3",
             "aps": "30",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English Home Language or English First Additional Language 5, Mathematics 4 Suggested second-choice programmes: Bachelor of Commerce, Bachelor of Commerce specialising in Supply Chain Management and Bachelor of Commerce [4-year programme]."
         },
@@ -134,7 +249,25 @@
             "course_code": "",
             "duration": "3",
             "aps": "30",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English Home Language or English First Additional Language 5, Mathematics 4 Suggested second-choice programmes: Bachelor of Commerce, Bachelor of Commerce specialising in Business Management and Bachelor of Commerce [4-year programme]."
         },
@@ -143,7 +276,25 @@
             "course_code": "",
             "duration": "3",
             "aps": "30",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English Home Language or English First Additional Language 5, Mathematics 4 Suggested second-choice programmes: Bachelor of Commerce, Bachelor of Commerce specialising in Business Management and Bachelor of Commerce [4-year programme]."
         },
@@ -152,7 +303,25 @@
             "course_code": "",
             "duration": "3",
             "aps": "30",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English Home Language or English First Additional Language 5, Mathematics 4 Suggested second-choice programmes: Bachelor of Commerce, Bachelor of Commerce specialising in Business Management and Bachelor of Commerce [4-year programme]."
         },
@@ -161,7 +330,25 @@
             "course_code": "",
             "duration": "3",
             "aps": "30",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English Home Language or English First Additional Language 5, Mathematics 4 For advice on a second-choice programme, please consult a student advisor. To make an appointment, send an email to [email protected]."
         }

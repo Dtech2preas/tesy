@@ -2224,7 +2224,23 @@
             "course_code": "",
             "duration": "",
             "aps": "32",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "5",
+                    "percentage": "60"
+                }
+            ],
             "nonAcademicRequirements": [
                 "English 4 (50%), Mathematics 5 (60%), Physical Sciences 5 (60%) All BSc (IT) programmes are subject to a selection process"
             ],
@@ -2235,7 +2251,23 @@
             "course_code": "",
             "duration": "",
             "aps": "32",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "6",
+                    "percentage": "70"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "5",
+                    "percentage": "60"
+                }
+            ],
             "nonAcademicRequirements": [
                 "English 4 (50%), Mathematics 6 (70%), Physical Sciences 5 (60%) All BSc (IT) programmes are subject to a selection process"
             ],
@@ -2246,7 +2278,23 @@
             "course_code": "",
             "duration": "",
             "aps": "32",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "6",
+                    "percentage": "70"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "5",
+                    "percentage": "60"
+                }
+            ],
             "nonAcademicRequirements": [
                 "English 4 (50%), Mathematics 6 (70%), Physical Sciences 5 (60%) All BSc (IT) programmes are subject to a selection process"
             ],
@@ -2257,7 +2305,23 @@
             "course_code": "",
             "duration": "",
             "aps": "32",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "5",
+                    "percentage": "60"
+                }
+            ],
             "nonAcademicRequirements": [
                 "English 4 (50%), Mathematics 5 (60%), Physical Sciences 5 (60%) All BSc (IT) programmes are subject to a selection process"
             ],
@@ -2268,7 +2332,23 @@
             "course_code": "",
             "duration": "",
             "aps": "32",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "6",
+                    "percentage": "70"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "5",
+                    "percentage": "60"
+                }
+            ],
             "nonAcademicRequirements": [
                 "English 4 (50%), Mathematics 6 (70%), Physical Sciences 5 (60%) All BSc (IT) programmes are subject to a selection process"
             ],
@@ -2279,7 +2359,23 @@
             "course_code": "",
             "duration": "",
             "aps": "32",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [
                 "English 4 (50%), Mathematics 5 (60%), Physical Sciences 4 (50%) All BSc (IT) programmes are subject to a selection process"
             ],
@@ -2839,7 +2935,13 @@
             "course_code": "",
             "duration": "",
             "aps": "35",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "5",
+                    "percentage": "60"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English - 5 (60%) - Subject to selection. Closing date for applications is 31 July 2026. We prioritise direct school leavers' admission to the programme to increase this group's access to higher education. As such, applicants who are already in the higher education system, holding a degree or a qualification, may have a lower chance of being selected. First-choice social work applications are given preference."
         },
@@ -2848,7 +2950,13 @@
             "course_code": "",
             "duration": "",
             "aps": "30",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "5",
+                    "percentage": "60"
+                }
+            ],
             "nonAcademicRequirements": [
                 "Admission is subject to a selection process"
             ],
@@ -2859,7 +2967,13 @@
             "course_code": "",
             "duration": "",
             "aps": "30",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English 4 (50%) - The Bachelor of Social Sciences degree (BSocSci) makes provision for majoring in any two of the following subject fields: Psychology, Sociology, Anthropology, Criminology, Political Science, Industrial Psychology The programme is listed under 'THE FOLLOWING PROGRAMMES ARE PRESENTED ON THE QWAQWA CAMPUS:' section, but the table's 'CAMPUS' column states 'BC' (Bloemfontein Campus). This may be a data inconsistency or typo in the table row."
         },
@@ -3022,7 +3136,13 @@
             "course_code": "",
             "duration": "",
             "aps": "30",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English Home Language",
+                    "level": "5",
+                    "percentage": "60"
+                }
+            ],
             "nonAcademicRequirements": [
                 "Drama experience at school level is recommended and a compulsory audition and interview will be conducted for selection"
             ],
