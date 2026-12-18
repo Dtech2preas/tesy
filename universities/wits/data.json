@@ -885,7 +885,20 @@
             "course_code": "",
             "duration": "3",
             "aps": "36",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English Home Language OR First Additional Language 5(60%+) 30-35 points. Preference is given to higher English results."
         },
@@ -928,7 +941,20 @@
             "course_code": "",
             "duration": "4",
             "aps": "34",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [
                 "In addition, it is required that the applicant successfully complete an interview/audition/portfolio/written assignment at the Wits School of Arts that will take place from May 2026"
             ],
@@ -939,7 +965,20 @@
             "course_code": "",
             "duration": "4",
             "aps": "34",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [
                 "In addition, it is required that the applicant successfully complete an interview/audition/portfolio/written assignment at the Wits School of Arts that will take place from May 2026"
             ],
@@ -1040,7 +1079,20 @@
             "course_code": "",
             "duration": "4",
             "aps": "34",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [
                 "In addition, it is required that the applicant successfully complete an interview/audition/portfolio/written assignment at the Wits School of Arts that will take place from May 2026"
             ],
@@ -1095,7 +1147,20 @@
             "course_code": "",
             "duration": "4",
             "aps": "34",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [
                 "In addition, it is required that the applicant successfully complete an interview/audition/portfolio/written assignment at the Wits School of Arts that will take place from May 2026"
             ],
@@ -1128,7 +1193,20 @@
             "course_code": "",
             "duration": "4",
             "aps": "36",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [
                 "In addition, it is required that the applicant successfully complete an interview/audition/portfolio/written assignment at the Wits School of Arts that will take place from May 2026"
             ],
@@ -1163,7 +1241,20 @@
             "course_code": "",
             "duration": "4",
             "aps": "36",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English Home Language OR First Additional Language 5(60%+) An APS of 30-35 points may be wait-listed, subject to place availability. Preference is given to higher English results."
         },
@@ -1172,7 +1263,20 @@
             "course_code": "",
             "duration": "4",
             "aps": "34",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English Home Language OR First Additional Language 5(60%+) An APS of 30-33 points may be wait-listed, subject to place availability. Preference is given to higher English results."
         },
@@ -1181,7 +1285,20 @@
             "course_code": "",
             "duration": "4",
             "aps": "34",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English Home Language OR First Additional Language 5(60%+) An APS of 30-33 points may be wait-listed, subject to place availability. Preference is given to higher English results."
         },
@@ -1190,7 +1307,20 @@
             "course_code": "",
             "duration": "4",
             "aps": "34",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English Home Language OR First Additional Language 5(60%+) An APS of 30-33 points may be wait-listed, subject to place availability. Preference is given to higher English results."
         },
@@ -1199,7 +1329,20 @@
             "course_code": "",
             "duration": "4",
             "aps": "34",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English Home Language OR First Additional Language 5(60%+) An APS of 30-33 points may be wait-listed, subject to place availability. Preference is given to higher English results."
         }
@@ -1278,7 +1421,20 @@
             "course_code": "",
             "duration": "4",
             "aps": "37",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English Home Language OR First Additional Language 5(60%) An APS of 31-36 may be wait-listed, subject to place availability. Preference is given to higher English results."
         }
@@ -1333,7 +1489,20 @@
             "course_code": "",
             "duration": "4",
             "aps": "34",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English Home Language OR First Additional Language 5(60%) An APS of 30-33 points may be wait-listed, subject to place availability. Preference is given to higher English results."
         }
