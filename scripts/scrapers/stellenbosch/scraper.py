@@ -1,7 +1,11 @@
 #!/usr/bin/env python3
-"""Scraper for Stellenbosch (stellenbosch) course and admission requirements."""
+"""Data loader for Stellenbosch (stellenbosch) course and admission requirements.
 
-import re
+Note: universities/stellenbosch/data.json is sourced from Stellenbosch University's
+official 2027 undergraduate prospectus, selection guides, and faculty yearbooks.
+The legacy third-party scraper was disabled so it cannot overwrite the verified data.
+"""
+
 import sys
 from pathlib import Path
 
@@ -9,30 +13,19 @@ ROOT_DIR = Path(__file__).resolve().parents[3]
 if str(ROOT_DIR) not in sys.path:
     sys.path.insert(0, str(ROOT_DIR))
 
-from scripts.scrapers.common.helpers import save_uni_data
-from scripts.scrapers.common.uq_scraper import scrape_uq_programmes
-from scripts.scrapers.stellenbosch.helpers import UNI_ID, normalize_subject
-
-URL = "https://universityqualifications.co.za/universities/stellenbosch-university-su/programmes"
+from scripts.scrapers.common.helpers import load_uni_data
+from scripts.scrapers.stellenbosch.helpers import UNI_ID
 
 
 def scrape() -> dict:
-    """Scrape Stellenbosch prospectus data and return the faculty-grouped course dict."""
-    data = scrape_uq_programmes(URL, normalize_fn=normalize_subject)
-    for courses in data.values():
-        for course in courses:
-            if not course.get("aps"):
-                raw = course.get("rawRequirements", "")
-                m = re.search(
-                    r"(?i)(?:NSC\s+(?:aggregate|average)|average\s+of\s+at\s+least)[^0-9]{0,25}(\d{2})\s*%",
-                    raw,
-                )
-                if m:
-                    course["aps"] = m.group(1)
-    return data
+    """Return the existing official-prospectus dataset without overwriting it."""
+    return load_uni_data(UNI_ID)
 
 
 if __name__ == "__main__":
     data = scrape()
-    out_path = save_uni_data(UNI_ID, data)
-    print(f"Saved {UNI_ID} data to {out_path}")
+    count = sum(len(courses) for courses in data.values() if isinstance(courses, list))
+    print(
+        f"{UNI_ID}: preserved {count} official-prospectus entries in "
+        f"universities/{UNI_ID}/data.json (legacy third-party scraper disabled)."
+    )
