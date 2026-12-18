@@ -19,6 +19,7 @@ universities = [
     {"id": "vut", "name": "Vaal University of Technology (VUT)", "html": "vut.html"},
     {"id": "nmu", "name": "Nelson Mandela University (NMU)", "html": "nmu.html"},
     {"id": "dut", "name": "Durban University of Technology (DUT)", "html": "dut.html"},
+    {"id": "cut", "name": "Central University of Technology (CUT)", "html": "cut.html"},
 ]
 
 template = r"""<!DOCTYPE html>

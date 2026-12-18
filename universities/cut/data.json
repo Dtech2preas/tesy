@@ -1,0 +1,326 @@
+{
+  "Faculty of Engineering, Built Environment and Information Technology": [
+    {
+      "course_name": "Bachelor of Engineering Technology in Civil Engineering",
+      "duration": "3 years",
+      "aps": "28",
+      "source_url": "https://cut.ac.za/programmes-offered",
+      "required_subjects": [
+        { "subject": "Mathematics", "level": "5", "percentage": "60" },
+        { "subject": "Physical Sciences", "level": "5", "percentage": "60" },
+        [
+          { "subject": "English Home Language", "level": "4", "percentage": "50" },
+          { "subject": "English First Additional Language", "level": "4", "percentage": "50" }
+        ]
+      ],
+      "rawRequirements": "Minimum APS 28; Mathematics 60% (Level 5), Physical Sciences 60% (Level 5), English 50% (Level 4)."
+    },
+    {
+      "course_name": "Bachelor of Engineering Technology in Electrical Engineering",
+      "duration": "3 years",
+      "aps": "28",
+      "source_url": "https://cut.ac.za/programmes-offered",
+      "required_subjects": [
+        { "subject": "Mathematics", "level": "5", "percentage": "60" },
+        { "subject": "Physical Sciences", "level": "5", "percentage": "60" },
+        [
+          { "subject": "English Home Language", "level": "4", "percentage": "50" },
+          { "subject": "English First Additional Language", "level": "4", "percentage": "50" }
+        ]
+      ],
+      "rawRequirements": "Minimum APS 28; Mathematics 60% (Level 5), Physical Sciences 60% (Level 5), English 50% (Level 4)."
+    },
+    {
+      "course_name": "Bachelor of Engineering Technology in Mechanical Engineering",
+      "duration": "3 years",
+      "aps": "28",
+      "source_url": "https://cut.ac.za/programmes-offered",
+      "required_subjects": [
+        { "subject": "Mathematics", "level": "5", "percentage": "60" },
+        { "subject": "Physical Sciences", "level": "5", "percentage": "60" },
+        [
+          { "subject": "English Home Language", "level": "4", "percentage": "50" },
+          { "subject": "English First Additional Language", "level": "4", "percentage": "50" }
+        ]
+      ],
+      "rawRequirements": "Minimum APS 28; Mathematics 60% (Level 5), Physical Sciences 60% (Level 5), English 50% (Level 4)."
+    },
+    {
+      "course_name": "Diploma in Engineering Technology in Civil Engineering",
+      "duration": "3 years",
+      "aps": "24",
+      "source_url": "https://cut.ac.za/programmes-offered",
+      "required_subjects": [
+        [
+          { "subject": "Mathematics", "level": "4", "percentage": "50" },
+          { "subject": "Technical Mathematics", "level": "4", "percentage": "50" }
+        ],
+        [
+          { "subject": "Physical Sciences", "level": "4", "percentage": "50" },
+          { "subject": "Technical Sciences", "level": "4", "percentage": "50" }
+        ]
+      ],
+      "rawRequirements": "Minimum APS 24; Mathematics/Technical Mathematics Level 4, Physical Sciences/Technical Sciences Level 4."
+    },
+    {
+      "course_name": "Diploma in Engineering Technology in Electrical Engineering",
+      "duration": "3 years",
+      "aps": "24",
+      "source_url": "https://cut.ac.za/programmes-offered",
+      "required_subjects": [
+        [
+          { "subject": "Mathematics", "level": "4", "percentage": "50" },
+          { "subject": "Technical Mathematics", "level": "4", "percentage": "50" }
+        ],
+        [
+          { "subject": "Physical Sciences", "level": "4", "percentage": "50" },
+          { "subject": "Technical Sciences", "level": "4", "percentage": "50" }
+        ]
+      ],
+      "rawRequirements": "Minimum APS 24; Mathematics/Technical Mathematics Level 4, Physical Sciences/Technical Sciences Level 4."
+    },
+    {
+      "course_name": "Diploma in Information Technology",
+      "duration": "3 years",
+      "aps": "27",
+      "source_url": "https://cut.ac.za/programmes-offered",
+      "required_subjects": [
+        [
+          { "subject": "Mathematics", "level": "4", "percentage": "50" },
+          { "subject": "Mathematical Literacy", "level": "6", "percentage": "70" }
+        ],
+        [
+          { "subject": "English Home Language", "level": "4", "percentage": "50" },
+          { "subject": "English First Additional Language", "level": "4", "percentage": "50" }
+        ]
+      ],
+      "rawRequirements": "Minimum APS 27; Mathematics Level 4 or Mathematical Literacy Level 6, English Level 4."
+    },
+    {
+      "course_name": "Diploma in Computer Networking",
+      "duration": "3 years",
+      "aps": "27",
+      "source_url": "https://cut.ac.za/programmes-offered",
+      "required_subjects": [
+        [
+          { "subject": "Mathematics", "level": "4", "percentage": "50" },
+          { "subject": "Mathematical Literacy", "level": "6", "percentage": "70" }
+        ],
+        [
+          { "subject": "English Home Language", "level": "4", "percentage": "50" },
+          { "subject": "English First Additional Language", "level": "4", "percentage": "50" }
+        ]
+      ],
+      "rawRequirements": "Minimum APS 27; Mathematics Level 4 or Mathematical Literacy Level 6, English Level 4."
+    },
+    {
+      "course_name": "Bachelor of Construction in Construction Management",
+      "duration": "3 years",
+      "aps": "28",
+      "source_url": "https://cut.ac.za/programmes-offered",
+      "required_subjects": [
+        { "subject": "Mathematics", "level": "4", "percentage": "50" },
+        [
+          { "subject": "English Home Language", "level": "4", "percentage": "50" },
+          { "subject": "English First Additional Language", "level": "4", "percentage": "50" }
+        ]
+      ],
+      "rawRequirements": "Minimum APS 28; Mathematics Level 4, English Level 4."
+    },
+    {
+      "course_name": "Bachelor of Construction in Quantity Surveying",
+      "duration": "3 years",
+      "aps": "28",
+      "source_url": "https://cut.ac.za/programmes-offered",
+      "required_subjects": [
+        { "subject": "Mathematics", "level": "4", "percentage": "50" },
+        [
+          { "subject": "English Home Language", "level": "4", "percentage": "50" },
+          { "subject": "English First Additional Language", "level": "4", "percentage": "50" }
+        ]
+      ],
+      "rawRequirements": "Minimum APS 28; Mathematics Level 4, English Level 4."
+    }
+  ],
+  "Faculty of Health and Environmental Sciences": [
+    {
+      "course_name": "Bachelor of Health Sciences in Medical Laboratory Science",
+      "duration": "4 years",
+      "aps": "30",
+      "source_url": "https://cut.ac.za/programmes-offered",
+      "required_subjects": [
+        { "subject": "Mathematics", "level": "4", "percentage": "50" },
+        { "subject": "Physical Sciences", "level": "4", "percentage": "50" },
+        { "subject": "Life Sciences", "level": "4", "percentage": "50" }
+      ],
+      "rawRequirements": "Minimum APS 30; Mathematics, Physical Sciences, and Life Sciences at Level 4."
+    },
+    {
+      "course_name": "Bachelor of Radiography in Diagnostics",
+      "duration": "4 years",
+      "aps": "30",
+      "source_url": "https://cut.ac.za/programmes-offered",
+      "required_subjects": [
+        { "subject": "Mathematics", "level": "4", "percentage": "50" },
+        { "subject": "Physical Sciences", "level": "4", "percentage": "50" },
+        { "subject": "Life Sciences", "level": "4", "percentage": "50" }
+      ],
+      "rawRequirements": "Minimum APS 30; Mathematics, Physical Sciences, and Life Sciences at Level 4."
+    },
+    {
+      "course_name": "Bachelor of Health Sciences in Clinical Technology",
+      "duration": "4 years",
+      "aps": "30",
+      "source_url": "https://cut.ac.za/programmes-offered",
+      "required_subjects": [
+        { "subject": "Mathematics", "level": "4", "percentage": "50" },
+        { "subject": "Physical Sciences", "level": "4", "percentage": "50" },
+        { "subject": "Life Sciences", "level": "4", "percentage": "50" }
+      ],
+      "rawRequirements": "Minimum APS 30; Mathematics, Physical Sciences, and Life Sciences at Level 4."
+    },
+    {
+      "course_name": "Diploma in Somatology",
+      "duration": "3 years",
+      "aps": "27",
+      "source_url": "https://cut.ac.za/programmes-offered",
+      "required_subjects": [
+        { "subject": "Life Sciences", "level": "4", "percentage": "50" },
+        [
+          { "subject": "English Home Language", "level": "4", "percentage": "50" },
+          { "subject": "English First Additional Language", "level": "4", "percentage": "50" }
+        ]
+      ],
+      "rawRequirements": "Minimum APS 27; Life Sciences Level 4, English Level 4."
+    },
+    {
+      "course_name": "Diploma in Agricultural Management",
+      "duration": "3 years",
+      "aps": "27",
+      "source_url": "https://cut.ac.za/programmes-offered",
+      "required_subjects": [
+        [
+          { "subject": "Mathematics", "level": "3", "percentage": "40" },
+          { "subject": "Mathematical Literacy", "level": "5", "percentage": "60" }
+        ],
+        [
+          { "subject": "Agricultural Sciences", "level": "4", "percentage": "50" },
+          { "subject": "Life Sciences", "level": "4", "percentage": "50" }
+        ]
+      ],
+      "rawRequirements": "Minimum APS 27; Mathematics Level 3 / Maths Lit Level 5; Agricultural Sciences or Life Sciences Level 4."
+    }
+  ],
+  "Faculty of Humanities": [
+    {
+      "course_name": "Bachelor of Education in Senior Phase and FET Teaching",
+      "duration": "4 years",
+      "aps": "27",
+      "source_url": "https://cut.ac.za/programmes-offered",
+      "required_subjects": [
+        [
+          { "subject": "English Home Language", "level": "4", "percentage": "50" },
+          { "subject": "English First Additional Language", "level": "4", "percentage": "50" }
+        ]
+      ],
+      "rawRequirements": "Minimum APS 27; English Level 4."
+    },
+    {
+      "course_name": "Diploma in Design and Studio Art",
+      "duration": "3 years",
+      "aps": "27",
+      "source_url": "https://cut.ac.za/programmes-offered",
+      "required_subjects": [
+        [
+          { "subject": "English Home Language", "level": "4", "percentage": "50" },
+          { "subject": "English First Additional Language", "level": "4", "percentage": "50" }
+        ]
+      ],
+      "rawRequirements": "Minimum APS 27; English Level 4. Portfolio selection applies."
+    },
+    {
+      "course_name": "Diploma in Language Practice and Media Studies",
+      "duration": "3 years",
+      "aps": "27",
+      "source_url": "https://cut.ac.za/programmes-offered",
+      "required_subjects": [
+        [
+          { "subject": "English Home Language", "level": "5", "percentage": "60" },
+          { "subject": "English First Additional Language", "level": "5", "percentage": "60" }
+        ]
+      ],
+      "rawRequirements": "Minimum APS 27; English Level 5 (60%)."
+    }
+  ],
+  "Faculty of Management Sciences": [
+    {
+      "course_name": "Diploma in Accountancy",
+      "duration": "3 years",
+      "aps": "27",
+      "source_url": "https://cut.ac.za/programmes-offered",
+      "required_subjects": [
+        [
+          { "subject": "Mathematics", "level": "3", "percentage": "40" },
+          { "subject": "Mathematical Literacy", "level": "5", "percentage": "60" }
+        ],
+        [
+          { "subject": "English Home Language", "level": "4", "percentage": "50" },
+          { "subject": "English First Additional Language", "level": "4", "percentage": "50" }
+        ]
+      ],
+      "rawRequirements": "Minimum APS 27; Mathematics Level 3 or Maths Lit Level 5; English Level 4."
+    },
+    {
+      "course_name": "Diploma in Human Resources Management",
+      "duration": "3 years",
+      "aps": "27",
+      "source_url": "https://cut.ac.za/programmes-offered",
+      "required_subjects": [
+        [
+          { "subject": "English Home Language", "level": "4", "percentage": "50" },
+          { "subject": "English First Additional Language", "level": "4", "percentage": "50" }
+        ]
+      ],
+      "rawRequirements": "Minimum APS 27; English Level 4."
+    },
+    {
+      "course_name": "Diploma in Marketing Management",
+      "duration": "3 years",
+      "aps": "27",
+      "source_url": "https://cut.ac.za/programmes-offered",
+      "required_subjects": [
+        [
+          { "subject": "English Home Language", "level": "4", "percentage": "50" },
+          { "subject": "English First Additional Language", "level": "4", "percentage": "50" }
+        ]
+      ],
+      "rawRequirements": "Minimum APS 27; English Level 4."
+    },
+    {
+      "course_name": "Diploma in Hospitality Management",
+      "duration": "3 years",
+      "aps": "27",
+      "source_url": "https://cut.ac.za/programmes-offered",
+      "required_subjects": [
+        [
+          { "subject": "English Home Language", "level": "4", "percentage": "50" },
+          { "subject": "English First Additional Language", "level": "4", "percentage": "50" }
+        ]
+      ],
+      "rawRequirements": "Minimum APS 27; English Level 4."
+    },
+    {
+      "course_name": "Diploma in Tourism Management",
+      "duration": "3 years",
+      "aps": "27",
+      "source_url": "https://cut.ac.za/programmes-offered",
+      "required_subjects": [
+        [
+          { "subject": "English Home Language", "level": "4", "percentage": "50" },
+          { "subject": "English First Additional Language", "level": "4", "percentage": "50" }
+        ]
+      ],
+      "rawRequirements": "Minimum APS 27; English Level 4."
+    }
+  ]
+}
