@@ -5,7 +5,25 @@
             "course_code": "",
             "duration": "",
             "aps": "33",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English Code 4 (home OR first additional language) Another language Code 3 (home OR first additional language) Maths Code 4 OR Maths Literacy Code 6 Life Sciences Code 4 OR Physical Sciences Code 4 FET = Further Education and Training Teaching, SP = Senior Phase"
         },
@@ -44,7 +62,25 @@
             "course_code": "",
             "duration": "",
             "aps": "33",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English Code 4 (home OR first additional language) Another language Code 3 (home OR first additional language) Maths Code 4 OR Maths Literacy Code 6 Accounting Code 4 OR Business Studies Code 4 OR Economics Code 4 FET = Further Education and Training Teaching, SP = Senior Phase"
         },
@@ -68,7 +104,25 @@
             "course_code": "",
             "duration": "",
             "aps": "33",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English Code 4 (home OR first additional language) Another language Code 4 (home OR first additional language) AND Maths Code 3 OR Maths Literacy Code 5"
         }
@@ -79,7 +133,25 @@
             "course_code": "",
             "duration": "",
             "aps": "33",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English Code 4 (home OR first additional language), Another language Code 3 (home OR first additional language), Maths Code 4, Physical Sciences OR Life Sciences Code 4"
         },
@@ -88,7 +160,25 @@
             "course_code": "",
             "duration": "",
             "aps": "33",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English Code 4 (home OR first additional language), Another language Code 3 (home OR first additional language), Maths Code 4, Physical Sciences OR Life Sciences Code 4"
         },
@@ -97,7 +187,25 @@
             "course_code": "",
             "duration": "",
             "aps": "33",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English Code 4 (home OR first additional language), Another language Code 3 (home OR first additional language), Maths Code 4, Physical Sciences OR Life Sciences Code 4"
         },
@@ -106,7 +214,25 @@
             "course_code": "",
             "duration": "",
             "aps": "33",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English Code 4 (home OR first additional language), Another language Code 3 (home OR first additional language), Maths Code 4, Physical Sciences Code 4"
         },
@@ -115,7 +241,25 @@
             "course_code": "",
             "duration": "",
             "aps": "33",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English Code 4 (home OR first additional language), Another language Code 3 (home OR first additional language), Maths Code 4, Life Sciences Code 4"
         },
@@ -124,7 +268,25 @@
             "course_code": "",
             "duration": "",
             "aps": "33",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English Code 4 (home OR first additional language), Another language Code 3 (home OR first additional language), Maths Code 5 AND Physical Sciences OR Life Sciences OR Information Technology Code 4"
         },
@@ -133,7 +295,25 @@
             "course_code": "",
             "duration": "",
             "aps": "33",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English Code 4 (home OR first additional language), Another language Code 3 (home OR first additional language), Maths Code 5, Physical Sciences Code 4"
         },
@@ -142,7 +322,25 @@
             "course_code": "",
             "duration": "",
             "aps": "33",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English Code 4 (home OR first additional language), Another language Code 3 (home OR first additional language), Maths Code 4, Physical Sciences Code 4"
         },
@@ -151,7 +349,25 @@
             "course_code": "",
             "duration": "",
             "aps": "33",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English Code 4 (home OR first additional language), Another language Code 3 (home OR first additional language), Maths Code 5 AND Physical Sciences OR Life Sciences OR Information Technology Code 4"
         },
@@ -160,7 +376,25 @@
             "course_code": "",
             "duration": "",
             "aps": "38",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English Code 4 (home OR first additional language), Another language Code 3 (home OR first additional language), Maths Code 4, Physical Sciences AND Life Sciences Code 4"
         }
@@ -171,7 +405,20 @@
             "course_code": "",
             "duration": "",
             "aps": "35",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English Code 4 (home OR first additional language), Code 4 in another subject from the NSC subject list. Minimum of 35 UWC points. The list of potential majors for the BA degree includes Afrikaans en Nederlands, Afrikaans vir Taalprofessies, Anthropology, Arabic, Classical Culture, English, Ethics, French, Geography and Environmental Studies, German, History, Industrial Psychology, Islamic Studies, Language and Communication Studies, Latin, Psychology, Philosophy, Political Studies, Sociology, Theological Studies, Women's and Gender Studies, Xhosa Studies, Xhosa Language Acquisition. Students intending to major in Geography and Environmental Studies, Psychology, or Industrial Psychology within the BA degree will require Maths Code 3 OR Maths Literacy Code 4."
         },
@@ -180,7 +427,20 @@
             "course_code": "",
             "duration": "",
             "aps": "35",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English Code 4 (home OR first additional language), Code 4 in another subject from the NSC subject list. Minimum of 35 UWC points."
         },
@@ -189,7 +449,20 @@
             "course_code": "",
             "duration": "",
             "aps": "35",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English Code 4 (home OR first additional language), Code 4 in another subject from the NSC subject list. Minimum of 35 UWC points. Maths Code 3 OR Maths Literacy Code 4 is required."
         }
@@ -200,7 +473,32 @@
             "course_code": "",
             "duration": "4",
             "aps": "37",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Minimum of 37 UWC points. Maths Code 3 OR Maths Literacy Code 5. English Code 4 (home OR first additional language). Another language Code 3 (home OR first additional language) *unless otherwise stated*. Duration is 4 years."
         },
@@ -209,7 +507,32 @@
             "course_code": "",
             "duration": "3",
             "aps": "37",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Minimum of 37 UWC points. Maths Code 3 OR Maths Literacy Code 5. English Code 4 (home OR first additional language). Another language Code 3 (home OR first additional language) *unless otherwise stated*. Duration is 3 years."
         },
@@ -218,7 +541,25 @@
             "course_code": "",
             "duration": "",
             "aps": "30",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Minimum of 30 UWC points. Maths Code 4. English Code 4 (home OR first additional language). Another language Code 3 (home OR first additional language) *unless otherwise stated*."
         }
@@ -229,7 +570,20 @@
             "course_code": "",
             "duration": "",
             "aps": "34",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "English (home lang) Code 4 OR English (first additional language) Code 5; Another lang (home or first additional) Code 4; Maths Code 3 OR Maths Literacy Code 4"
         },
@@ -238,7 +592,25 @@
             "course_code": "",
             "duration": "",
             "aps": "30",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "6",
+                        "percentage": "70"
+                    }
+                ],
+                {
+                    "subject": "Life Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Maths Code 4 OR Maths Literacy Code 6; Life Sciences Code 4"
         },
@@ -247,7 +619,32 @@
             "course_code": "",
             "duration": "",
             "aps": "30",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Maths Code 3 OR Maths Literacy Code 4; English Code 4 (Home Language) OR Code 5 (First Additional Language); Another Language Code 4 (Home or First Additional language)"
         },
@@ -256,7 +653,30 @@
             "course_code": "",
             "duration": "",
             "aps": "39",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "6",
+                        "percentage": "70"
+                    }
+                ],
+                {
+                    "subject": "Life Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Maths Code 4 OR Maths Literacy Code 6; Life Sciences Code 4 AND Physical Sciences Code 4"
         },
@@ -265,7 +685,25 @@
             "course_code": "",
             "duration": "",
             "aps": "33",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "6",
+                        "percentage": "70"
+                    }
+                ],
+                {
+                    "subject": "Life Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Maths Code 4 OR Maths Literacy Code 6; Life Sciences Code 4"
         },
@@ -274,7 +712,20 @@
             "course_code": "",
             "duration": "",
             "aps": "30",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Maths Code 3 OR Maths Literacy Code 4"
         },
@@ -283,7 +734,25 @@
             "course_code": "",
             "duration": "",
             "aps": "33",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "6",
+                        "percentage": "70"
+                    }
+                ],
+                {
+                    "subject": "Life Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Maths Code 4 OR Maths Literacy Code 6; Life Sciences Code 4"
         },
@@ -292,7 +761,25 @@
             "course_code": "",
             "duration": "",
             "aps": "33",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Life Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Maths Code 3 OR Maths Literacy Code 5; Life Sciences Code 4"
         }
@@ -303,7 +790,37 @@
             "course_code": "",
             "duration": "",
             "aps": "33",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Life Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Minimum of 33 UWC points. Maths Code 3 OR Maths Literacy Code 4. Life Sciences Code 4. English Code 4 (home OR first additional language). Another language Code 3 (home OR first additional language) *unless otherwise stated*."
         },
@@ -312,7 +829,35 @@
             "course_code": "",
             "duration": "",
             "aps": "40",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
             "rawRequirements": "Minimum of 40 UWC points. Maths Code 4. Physical Sciences AND Life Sciences Code 4. English Code 4 (home OR first additional language). Another language Code 3 (home OR first additional language) *unless otherwise stated*."
         }
