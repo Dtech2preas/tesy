@@ -613,7 +613,20 @@
                 }
             ],
             "req_text": "Candidates should have a first-class degree in Mathematical Statistics from a recognised university, with at least two years of Mathematics.",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
             "fps": "",
             "wps": ""
         },
@@ -1596,7 +1609,20 @@
                 }
             ],
             "req_text": "Band A (Guaranteed Admission): 500 FPS or above, NBT scores of proficient for AL and intermediate or above for QL. Band B (Likely Admission): 500 WPS or above, NBT scores of proficient for AL and intermediate or above for QL. Band C (Possible Admission for SA applicants in targeted redress categories): 470 FPS or above, NBT scores of proficient for AL and QL. International applicants (Probable Admission): 510 FPS or above, NBT scores of proficient for AL and intermediate or above for QL.",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
             "fps": "500",
             "wps": ""
         },
@@ -1615,7 +1641,20 @@
                 }
             ],
             "req_text": "Students receive a bachelor's degree in the Humanities or Commerce faculty (BA/BSocSci or BCom) at the end of their first three years of study, and a bachelor's degree in law (LLB) at the end of a further two years. Students must apply for admission to the Law Faculty at the end of their undergraduate Humanities or Commerce degree and must obtain a cumulative GPA of at least 60% in their UCT undergraduate degree in order to proceed to the two-year graduate LLB degree.",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
             "fps": "",
             "wps": ""
         },
@@ -1634,7 +1673,20 @@
                 }
             ],
             "req_text": "Requires at least 6 years of study. Students must apply for admission to the Law Faculty at the end of their undergraduate degree and must obtain a cumulative GPA of at least 60% in their UCT undergraduate degree in order to proceed to the graduate LLB degree.",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
             "fps": "",
             "wps": ""
         },
@@ -1653,7 +1705,20 @@
                 }
             ],
             "req_text": "For students who have completed an undergraduate degree in any discipline without having majored in law. Applicants must meet certain advertised admission requirements.",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
             "fps": "",
             "wps": ""
         }
@@ -1674,7 +1739,20 @@
                 }
             ],
             "req_text": "NSC endorsed for diploma study. Academic Literacy NBT score at Intermediate Level. 50% for English (HL) or 60% for English (FAL). Satisfactory performance in an audition, interview and music theory test.",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
             "fps": "",
             "wps": ""
         },
@@ -1693,7 +1771,20 @@
                 }
             ],
             "req_text": "Minimum requirements: NSC endorsed for degree study/matric exemption. FPS 380 with Academic Literacy NBT score at Intermediate Level. 50% for English (HL) or 60% for English (FAL). Satisfactory performance in a portfolio evaluation.",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
             "fps": "",
             "wps": ""
         },
@@ -1760,7 +1851,20 @@
                 }
             ],
             "req_text": "Minimum requirements: NSC endorsed for degree study/matric exemption. FPS 380 with Academic Literacy NBT score at Intermediate Level 50% for English (HL) or 60% for English (FAL). Additional minimum requirements apply.Band A: FPS 450 or above, NBT AL: Proficient.Band B: WPS 450 or above, NBT AL: Upper Intermediate or above.",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
             "fps": "",
             "wps": ""
         },
@@ -1779,7 +1883,20 @@
                 }
             ],
             "req_text": "NSC endorsed for diploma study. Academic Literacy NBT score at Intermediate Level. 50% for English (HL) or 60% for English (FAL). Satisfactory performance in an audition.",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
             "fps": "",
             "wps": ""
         },
@@ -1798,7 +1915,20 @@
                 }
             ],
             "req_text": "Successful completion of the Diploma in Music Performance specialising in Opera. Satisfactory performance in an audition and music theory test. Average of 65% or above in prior qualification.",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
             "fps": "",
             "wps": ""
         },
@@ -1824,7 +1954,20 @@
                 }
             ],
             "req_text": "Minimum requirements: NSC endorsed for degree study/matric exemption. FPS 380 with Academic Literacy NBT score at Intermediate Level. 50% for English (HL) or 60% for English (FAL).Band A: FPS 450 or above, NBT AL: Proficient.Band B: WPS 450 or above, NBT AL: Upper Intermediate or above.",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
             "fps": "",
             "wps": ""
         },
@@ -1850,7 +1993,20 @@
                 }
             ],
             "req_text": "Minimum requirements: NSC endorsed for degree study/matric exemption. FPS 380 with Academic Literacy NBT score at Intermediate Level. 50% for English (HL) or 60% for English (FAL).Band A: FPS 450 or above, NBT AL: Proficient.Band B: WPS 450 or above, NBT AL: Upper Intermediate or above.",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
             "fps": "",
             "wps": ""
         },
@@ -1900,7 +2056,20 @@
                 }
             ],
             "req_text": "Successful completion of the Diploma in Music Performance or equivalent qualification. Satisfactory performance in an audition and music theory test. Average of 65% or above in prior qualification.",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
             "fps": "",
             "wps": ""
         },
@@ -1919,7 +2088,20 @@
                 }
             ],
             "req_text": "Minimum requirements: NSC endorsed for degree study/matric exemption. FPS 380 with Academic Literacy NBT score at Intermediate Level. 50% for English (HL) or 60% for English (FAL). Satisfactory performance in an audition.",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
             "fps": "",
             "wps": ""
         },
@@ -1938,7 +2120,20 @@
                 }
             ],
             "req_text": "Successful completion of the Diploma in Theatre & Performance or equivalent qualification with an average of 65% in third year Studiowork (TDP3041W or TDP30143W) and 60% average in second year Theatre & Dance Studies major courses (TDP2010F and TDP2011S).",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
             "fps": "",
             "wps": ""
         }
