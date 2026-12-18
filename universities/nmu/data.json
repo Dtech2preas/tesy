@@ -1,296 +1,2776 @@
 {
-  "Faculty of Business and Economic Sciences": [
-    {
-      "course_name": "BCom (Accounting)",
-      "duration": "3 years full-time / 5 years part-time",
-      "aps": "410",
-      "score_type": "AS",
-      "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
-      "required_subjects": [
-        { "subject": "Mathematics", "level": "5", "percentage": "60" }
-      ],
-      "rawRequirements": "Applicant Score (AS) 410 with Mathematics 60% (excludes Life Orientation)."
-    },
-    {
-      "course_name": "BCom: General (Accounting)",
-      "duration": "3 years full-time / 5 years part-time",
-      "aps": "390",
-      "score_type": "AS",
-      "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
-      "required_subjects": [
-        { "subject": "Mathematics", "level": "4", "percentage": "50" }
-      ],
-      "rawRequirements": "Applicant Score (AS) 390 with Mathematics 50% (excludes Life Orientation)."
-    },
-    {
-      "course_name": "BCom: General (Accounting) - Extended Curriculum",
-      "duration": "4 years full-time",
-      "aps": "370",
-      "score_type": "AS",
-      "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
-      "required_subjects": [
-        { "subject": "Mathematics", "level": "3", "percentage": "45" }
-      ],
-      "rawRequirements": "Applicant Score (AS) 370 with Mathematics 45% (excludes Life Orientation)."
-    },
-    {
-      "course_name": "BCom: Accounting Science (Business Management / Economics)",
-      "duration": "4 years full-time",
-      "aps": "410",
-      "score_type": "AS",
-      "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
-      "required_subjects": [
-        { "subject": "Mathematics", "level": "5", "percentage": "65" }
-      ],
-      "rawRequirements": "Applicant Score (AS) 410 with Mathematics 65%."
-    },
-    {
-      "course_name": "BCom: Accounting Science (Computer Science & IS)",
-      "duration": "4 years full-time",
-      "aps": "410",
-      "score_type": "AS",
-      "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
-      "required_subjects": [
-        { "subject": "Mathematics", "level": "5", "percentage": "65" }
-      ],
-      "rawRequirements": "Applicant Score (AS) 410 with Mathematics 65%."
-    },
-    {
-      "course_name": "BCom: Accounting Science (Law)",
-      "duration": "4 years full-time",
-      "aps": "410",
-      "score_type": "AS",
-      "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
-      "required_subjects": [
-        [
-          { "subject": "English Home Language", "level": "5", "percentage": "65" },
-          { "subject": "English First Additional Language", "level": "6", "percentage": "70" }
-        ],
-        { "subject": "Mathematics", "level": "5", "percentage": "65" }
-      ],
-      "rawRequirements": "AS 410; English HL 65% or English FAL 70%; Mathematics 65%."
-    },
-    {
-      "course_name": "BCom (Computer Science & Information Systems)",
-      "duration": "3 years full-time",
-      "aps": "390",
-      "score_type": "AS",
-      "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
-      "required_subjects": [
-        { "subject": "Mathematics", "level": "5", "percentage": "60" }
-      ],
-      "rawRequirements": "AS 390 with Mathematics 60%."
-    },
-    {
-      "course_name": "BCom (Marketing & Business Management)",
-      "duration": "3 years full-time",
-      "aps": "390",
-      "score_type": "AS",
-      "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
-      "required_subjects": [
-        { "subject": "Mathematics", "level": "4", "percentage": "50" }
-      ],
-      "rawRequirements": "AS 390 with Mathematics 50%."
-    },
-    {
-      "course_name": "Diploma in Accountancy",
-      "duration": "3 years full-time / 5 years part-time",
-      "aps": "350",
-      "score_type": "AS",
-      "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
-      "required_subjects": [
-        [
-          { "subject": "Mathematics", "level": "3", "percentage": "45" },
-          { "subject": "Mathematical Literacy", "level": "5", "percentage": "65" },
-          { "subject": "Technical Mathematics", "level": "3", "percentage": "45" }
-        ]
-      ],
-      "rawRequirements": "AS 350 (Maths/Tech Maths) or 365 (Maths Lit). Maths 45% or Maths Lit 65% or Tech Maths 45%."
-    },
-    {
-      "course_name": "Higher Certificate in Accountancy",
-      "duration": "1 year full-time",
-      "aps": "290",
-      "score_type": "AS",
-      "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
-      "required_subjects": [
-        [
-          { "subject": "Mathematics", "level": "2", "percentage": "35" },
-          { "subject": "Mathematical Literacy", "level": "5", "percentage": "60" },
-          { "subject": "Technical Mathematics", "level": "2", "percentage": "35" }
-        ]
-      ],
-      "rawRequirements": "AS 290 (Maths/Tech Maths) or 305 (Maths Lit). Maths 35% or Maths Lit 60% or Tech Maths 35%."
-    },
-    {
-      "course_name": "Diploma in Marketing",
-      "duration": "3 years full-time",
-      "aps": "330",
-      "score_type": "AS",
-      "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
-      "required_subjects": [
-        [
-          { "subject": "Mathematics", "level": "3", "percentage": "40" },
-          { "subject": "Mathematical Literacy", "level": "5", "percentage": "60" },
-          { "subject": "Technical Mathematics", "level": "3", "percentage": "40" }
-        ]
-      ],
-      "rawRequirements": "AS 330 (Maths/Tech Maths) or 345 (Maths Lit). Maths 40% or Maths Lit 60% or Tech Maths 40%."
-    },
-    {
-      "course_name": "Diploma in Marketing - Extended Curriculum",
-      "duration": "4 years full-time",
-      "aps": "310",
-      "score_type": "AS",
-      "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
-      "required_subjects": [
-        [
-          { "subject": "Mathematics", "level": "2", "percentage": "35" },
-          { "subject": "Mathematical Literacy", "level": "4", "percentage": "55" },
-          { "subject": "Technical Mathematics", "level": "2", "percentage": "35" }
-        ]
-      ],
-      "rawRequirements": "AS 310 (Maths/Tech Maths) or 325 (Maths Lit). Maths 35% or Maths Lit 55% or Tech Maths 35%."
-    }
-  ],
-  "Faculty of Science": [
-    {
-      "course_name": "BSc (Applied Mathematics, Mathematics, Computer Science, Mathematical Statistics & Physics)",
-      "duration": "3 years full-time",
-      "aps": "410",
-      "score_type": "AS",
-      "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
-      "required_subjects": [
-        { "subject": "Mathematics", "level": "5", "percentage": "65" }
-      ],
-      "rawRequirements": "AS 410 with Mathematics 65%."
-    },
-    {
-      "course_name": "BSc (Biochemistry, Chemistry, Microbiology & Physiology)",
-      "duration": "3 years full-time",
-      "aps": "410",
-      "score_type": "AS",
-      "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
-      "required_subjects": [
-        { "subject": "Mathematics", "level": "5", "percentage": "60" }
-      ],
-      "rawRequirements": "AS 410 with Mathematics 60%."
-    },
-    {
-      "course_name": "BSc (Biochemistry, Chemistry, Microbiology & Physiology) - Extended Curriculum",
-      "duration": "4 years full-time",
-      "aps": "370",
-      "score_type": "AS",
-      "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
-      "required_subjects": [
-        { "subject": "Mathematics", "level": "4", "percentage": "50" }
-      ],
-      "rawRequirements": "AS 370 with Mathematics 50%."
-    },
-    {
-      "course_name": "BSc (Biological Sciences)",
-      "duration": "3 years full-time",
-      "aps": "410",
-      "score_type": "AS",
-      "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
-      "required_subjects": [
-        { "subject": "Mathematics", "level": "5", "percentage": "60" }
-      ],
-      "rawRequirements": "AS 410 with Mathematics 60%."
-    },
-    {
-      "course_name": "Diploma in Analytical Chemistry",
-      "duration": "3 years full-time",
-      "aps": "350",
-      "score_type": "AS",
-      "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
-      "required_subjects": [
-        { "subject": "Mathematics", "level": "4", "percentage": "55" },
-        { "subject": "Physical Sciences", "level": "4", "percentage": "50" }
-      ],
-      "rawRequirements": "AS 350 with Mathematics 55% and Physical Sciences 50%."
-    }
-  ],
-  "Faculty of Engineering, the Built Environment and Technology": [
-    {
-      "course_name": "Bachelor of Engineering Technology (Civil Engineering)",
-      "duration": "3 years full-time",
-      "aps": "370",
-      "score_type": "AS",
-      "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
-      "required_subjects": [
-        [
-          { "subject": "Mathematics", "level": "5", "percentage": "60" },
-          { "subject": "Technical Mathematics", "level": "5", "percentage": "60" }
-        ],
-        [
-          { "subject": "Physical Sciences", "level": "4", "percentage": "50" },
-          { "subject": "Technical Sciences", "level": "4", "percentage": "50" }
-        ]
-      ],
-      "rawRequirements": "AS 370 with Mathematics or Technical Maths 60%, and Physical Science or Technical Science 50%."
-    },
-    {
-      "course_name": "Diploma in Chemical Process Technology",
-      "duration": "3 years full-time",
-      "aps": "350",
-      "score_type": "AS",
-      "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
-      "required_subjects": [
-        { "subject": "Mathematics", "level": "4", "percentage": "55" },
-        { "subject": "Physical Sciences", "level": "4", "percentage": "50" }
-      ],
-      "rawRequirements": "AS 350 with Mathematics 55% and Physical Sciences 50%."
-    }
-  ],
-  "Faculty of Humanities": [
-    {
-      "course_name": "BA (Media, Communication & Culture)",
-      "duration": "3 years full-time",
-      "aps": "350",
-      "score_type": "AS",
-      "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
-      "required_subjects": [
-        [
-          { "subject": "English Home Language", "level": "5", "percentage": "60" },
-          { "subject": "English First Additional Language", "level": "5", "percentage": "60" }
-        ],
-        [
-          { "subject": "Mathematics", "level": "2", "percentage": "35" },
-          { "subject": "Mathematical Literacy", "level": "4", "percentage": "55" },
-          { "subject": "Technical Mathematics", "level": "4", "percentage": "55" }
-        ]
-      ],
-      "rawRequirements": "AS 350 (Maths) / 365 (Maths Lit/Tech Maths). Any NSC HL/FAL 60%; Maths 35% or Maths Lit 55% or Tech Maths 55%."
-    },
-    {
-      "course_name": "Bachelor of Visual Art (BVA)",
-      "duration": "3 years full-time",
-      "aps": "350",
-      "score_type": "AS",
-      "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
-      "required_subjects": [
-        [
-          { "subject": "English Home Language", "level": "4", "percentage": "50" },
-          { "subject": "English First Additional Language", "level": "5", "percentage": "60" }
-        ]
-      ],
-      "rawRequirements": "AS 350 (Maths) / 365 (Maths Lit/Tech Maths). Portfolio may be required."
-    },
-    {
-      "course_name": "Diploma in Public Relations Management",
-      "duration": "3 years full-time",
-      "aps": "330",
-      "score_type": "AS",
-      "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
-      "required_subjects": [
-        [
-          { "subject": "Mathematics", "level": "2", "percentage": "30" },
-          { "subject": "Mathematical Literacy", "level": "4", "percentage": "50" },
-          { "subject": "Technical Mathematics", "level": "4", "percentage": "50" }
-        ]
-      ],
-      "rawRequirements": "AS 330 (Maths) / 345 (Maths Lit/Tech Maths). Maths 30% or Maths Lit 50% or Tech Maths 50%."
-    }
-  ]
+    "Faculty of Business and Economic Sciences": [
+        {
+            "course_name": "BCom (Accounting)",
+            "duration": "3 years full-time / 5 years part-time",
+            "aps": "410",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                }
+            ],
+            "rawRequirements": "Applicant Score (AS) 410 with Mathematics 60% (excludes Life Orientation)."
+        },
+        {
+            "course_name": "BCom: General (Accounting)",
+            "duration": "3 years full-time / 5 years part-time",
+            "aps": "390",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "rawRequirements": "Applicant Score (AS) 390 with Mathematics 50% (excludes Life Orientation)."
+        },
+        {
+            "course_name": "BCom: General (Accounting) - Extended Curriculum",
+            "duration": "4 years full-time",
+            "aps": "370",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "3",
+                    "percentage": "45"
+                }
+            ],
+            "rawRequirements": "Applicant Score (AS) 370 with Mathematics 45% (excludes Life Orientation)."
+        },
+        {
+            "course_name": "BCom: Accounting Science (Business Management / Economics)",
+            "duration": "4 years full-time",
+            "aps": "410",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "65"
+                }
+            ],
+            "rawRequirements": "Applicant Score (AS) 410 with Mathematics 65%."
+        },
+        {
+            "course_name": "BCom: Accounting Science (Computer Science & IS)",
+            "duration": "4 years full-time",
+            "aps": "410",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "65"
+                }
+            ],
+            "rawRequirements": "Applicant Score (AS) 410 with Mathematics 65%."
+        },
+        {
+            "course_name": "BCom: Accounting Science (Law)",
+            "duration": "4 years full-time",
+            "aps": "410",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "65"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "6",
+                        "percentage": "70"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "65"
+                }
+            ],
+            "rawRequirements": "AS 410; English HL 65% or English FAL 70%; Mathematics 65%."
+        },
+        {
+            "course_name": "BCom (Computer Science & Information Systems)",
+            "duration": "3 years full-time",
+            "aps": "390",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                }
+            ],
+            "rawRequirements": "AS 390 with Mathematics 60%."
+        },
+        {
+            "course_name": "BCom (Marketing & Business Management)",
+            "duration": "3 years full-time",
+            "aps": "390",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "rawRequirements": "AS 390 with Mathematics 50%."
+        },
+        {
+            "course_name": "Diploma in Accountancy",
+            "duration": "3 years full-time / 5 years part-time",
+            "aps": "350",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "45"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "5",
+                        "percentage": "65"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "3",
+                        "percentage": "45"
+                    }
+                ]
+            ],
+            "rawRequirements": "AS 350 (Maths/Tech Maths) or 365 (Maths Lit). Maths 45% or Maths Lit 65% or Tech Maths 45%."
+        },
+        {
+            "course_name": "Higher Certificate in Accountancy",
+            "duration": "1 year full-time",
+            "aps": "290",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "2",
+                        "percentage": "35"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "2",
+                        "percentage": "35"
+                    }
+                ]
+            ],
+            "rawRequirements": "AS 290 (Maths/Tech Maths) or 305 (Maths Lit). Maths 35% or Maths Lit 60% or Tech Maths 35%."
+        },
+        {
+            "course_name": "Diploma in Marketing",
+            "duration": "3 years full-time",
+            "aps": "330",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ]
+            ],
+            "rawRequirements": "AS 330 (Maths/Tech Maths) or 345 (Maths Lit). Maths 40% or Maths Lit 60% or Tech Maths 40%."
+        },
+        {
+            "course_name": "Diploma in Marketing - Extended Curriculum",
+            "duration": "4 years full-time",
+            "aps": "310",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "2",
+                        "percentage": "35"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "55"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "2",
+                        "percentage": "35"
+                    }
+                ]
+            ],
+            "rawRequirements": "AS 310 (Maths/Tech Maths) or 325 (Maths Lit). Maths 35% or Maths Lit 55% or Tech Maths 35%."
+        },
+        {
+            "course_name": "BCom: General (Accounting) – Extended",
+            "duration": "4 years full-time",
+            "aps": "370",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "3",
+                    "percentage": "45"
+                }
+            ],
+            "rawRequirements": "Applicant Score (AS) 370. -            -     Mathematics – 45%"
+        },
+        {
+            "course_name": "BCom: Accounting Science (Business",
+            "duration": "4 years full-time",
+            "aps": "410",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "65"
+                }
+            ],
+            "rawRequirements": "Applicant Score (AS) 410. -           -    Mathematics - 65%"
+        },
+        {
+            "course_name": "Dip (Accountancy)",
+            "duration": "3 years full-time",
+            "aps": "350",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "45"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "5",
+                        "percentage": "65"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 350. 365          350    Mathematics - 45%, or Maths Literacy - 65%, or                  Analytical Chemistry"
+        },
+        {
+            "course_name": "HCert (Accountancy)",
+            "duration": "1 years full-time",
+            "aps": "290",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "2",
+                        "percentage": "35"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 290. 305          290    Mathematics - 35%, or Maths Literacy - 60%, or"
+        },
+        {
+            "course_name": "BCom: Accounting Science (Economics",
+            "duration": "4 years full-time",
+            "aps": "410",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "65"
+                }
+            ],
+            "rawRequirements": "Applicant Score (AS) 410. -            -     Mathematics – 65%"
+        },
+        {
+            "course_name": "BCom: Accounting Science (Computer Science",
+            "duration": "4 years full-time",
+            "aps": "410",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "65"
+                }
+            ],
+            "rawRequirements": "Applicant Score (AS) 410. -            -     Mathematics – 65%"
+        },
+        {
+            "course_name": "Dip (Marketing)",
+            "duration": "3 years full-time",
+            "aps": "330",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 330. 345          330    Mathematics - 40%, or Maths Literacy - 60%, or                  & Information Systems"
+        },
+        {
+            "course_name": "Dip (Marketing) – Extended Curriculum",
+            "duration": "4 years full-time",
+            "aps": "310",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "2",
+                        "percentage": "35"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "55"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 310. 325          310    Mathematics - 35%, or Maths Literacy - 55%, or"
+        },
+        {
+            "course_name": "BSc: Construction Economics",
+            "duration": "3 years full-time",
+            "aps": "370",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "55"
+                }
+            ],
+            "rawRequirements": "Applicant Score (AS) 370. -           -    Mathematics - 55%"
+        },
+        {
+            "course_name": "Dip (Agricultural Management)",
+            "duration": "3 years full-time",
+            "aps": "330",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 330. 345          330    Mathematics - 40%, or Maths Literacy - 60%, or Technical"
+        },
+        {
+            "course_name": "BSc (Construction Management)",
+            "duration": "3 years full-time",
+            "aps": "370",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "55"
+                }
+            ],
+            "rawRequirements": "Applicant Score (AS) 370. -           -    Mathematics - 55%"
+        },
+        {
+            "course_name": "BCom (Accounting)* or",
+            "duration": "3 years full-time",
+            "aps": "410",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 410. -           -    See Accounting/Accountancy"
+        },
+        {
+            "course_name": "BCom (Logistics & Transport Economics)",
+            "duration": "3 years full-time",
+            "aps": "390",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "rawRequirements": "Applicant Score (AS) 390. -           -    Mathematics - 50%"
+        },
+        {
+            "course_name": "BCom: General (Economics)",
+            "duration": "3 years full-time",
+            "aps": "390",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "rawRequirements": "Applicant Score (AS) 390. -           -    Mathematics - 50%"
+        },
+        {
+            "course_name": "BCom: General (Economics) – Extended",
+            "duration": "4 years full-time",
+            "aps": "370",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "3",
+                    "percentage": "45"
+                }
+            ],
+            "rawRequirements": "Applicant Score (AS) 370. -           -    Mathematics - 45%"
+        },
+        {
+            "course_name": "BA (Politics & Economics)",
+            "duration": "3 years full-time",
+            "aps": "350",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 350. 365          365   See Politics"
+        },
+        {
+            "course_name": "Dip (Economics)",
+            "duration": "3 years full-time",
+            "aps": "330",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 330. 345          330   Mathematics - 40%, or Maths Literacy – 60%, or"
+        },
+        {
+            "course_name": "Dip (Economics) – Extended Curriculum",
+            "duration": "4 years full-time",
+            "aps": "310",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "2",
+                        "percentage": "35"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "55"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 310. 325          310   Mathematics - 35%, or Maths Literacy – 55%, or"
+        },
+        {
+            "course_name": "HCert (Business Studies)",
+            "duration": "1 years full-time",
+            "aps": "290",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "2",
+                        "percentage": "30"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 290. 305          290   Mathematics - 30%, or Maths Literacy – 50%, or"
+        },
+        {
+            "course_name": "BCom (Economics & Statistics)",
+            "duration": "3 years full-time",
+            "aps": "390",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                }
+            ],
+            "rawRequirements": "Applicant Score (AS) 390. -           -    Mathematics - 60%"
+        },
+        {
+            "course_name": "BSc: Construction Economics or",
+            "duration": "3 years full-time",
+            "aps": "370",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 370. -            -     See Construction Economics"
+        },
+        {
+            "course_name": "BSc (Construction Management) or",
+            "duration": "3 years full-time",
+            "aps": "370",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 370. -            -     See Construction Studies                                        Education:"
+        },
+        {
+            "course_name": "BCom: General (Business Management)",
+            "duration": "3 years full-time",
+            "aps": "390",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "rawRequirements": "Applicant Score (AS) 390. -            -     Mathematics – 50%                                               Education:"
+        },
+        {
+            "course_name": "BCom (Marketing & Business Management) or",
+            "duration": "3 years full-time",
+            "aps": "390",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "rawRequirements": "Applicant Score (AS) 390. -            -     Mathematics – 50%                                               OR Mathematical Literacy"
+        },
+        {
+            "course_name": "BCom: General (Business Management and",
+            "duration": "3 years full-time",
+            "aps": "390",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "rawRequirements": "Applicant Score (AS) 390. -            -     Mathematics – 50%                                               FET specialisation."
+        },
+        {
+            "course_name": "Dip (Management)",
+            "duration": "3 years full-time",
+            "aps": "330",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 330. 345          330    Mathematics - 40%, or Maths Literacy – 60%, or"
+        },
+        {
+            "course_name": "BA (Human Resource Management)",
+            "duration": "3 years full-time",
+            "aps": "350",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 350. 365         350     See Human Resource Management"
+        },
+        {
+            "course_name": "BCom (Industrial Psychology & Human Resource",
+            "duration": "3 years full-time",
+            "aps": "390",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 390. -            -     See Human Resource Management"
+        },
+        {
+            "course_name": "BCom: IS (Business Management)",
+            "duration": "3 years full-time",
+            "aps": "390",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                }
+            ],
+            "rawRequirements": "Applicant Score (AS) 390. -           390    Mathematics - 60%"
+        },
+        {
+            "course_name": "Dip (Public Management)",
+            "duration": "3 years full-time",
+            "aps": "310",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "2",
+                        "percentage": "35"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "55"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 310. 325          325     Mathematics - 35%, or Maths Literacy - 55%, or"
+        },
+        {
+            "course_name": "Dip (Public Management) – Extended",
+            "duration": "4 years full-time",
+            "aps": "290",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "2",
+                        "percentage": "30"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 290. 305          305     Mathematics - 30%, or Maths Literacy - 50%, or"
+        },
+        {
+            "course_name": "BCom (Computer Science & Information",
+            "duration": "3 years full-time",
+            "aps": "390",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 390. -            -     See Computer Science/Information Systems"
+        },
+        {
+            "course_name": "Dip (Public Relations Management)",
+            "duration": "3 years full-time",
+            "aps": "330",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "2",
+                        "percentage": "30"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 330. 345          345     Mathematics - 30%, or Maths Literacy - 50%, or"
+        },
+        {
+            "course_name": "BCom (Financial Planning)",
+            "duration": "3 years full-time",
+            "aps": "390",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 390. -           -        Mathematics"
+        },
+        {
+            "course_name": "BCom (Financial Planning) – Extended",
+            "duration": "4 years full-time",
+            "aps": "370",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 370. -           -        Mathematics"
+        },
+        {
+            "course_name": "Dip (Inventory & Stores Management)",
+            "duration": "3 years full-time",
+            "aps": "290",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "2",
+                        "percentage": "30"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 290. 305         290     Mathematics - 30%, or Maths Literacy - 50%,"
+        },
+        {
+            "course_name": "Dip (Sport Management)",
+            "duration": "3 years full-time",
+            "aps": "330",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 330. 345          345     Mathematics - 40%, or Maths Literacy - 60%, or"
+        },
+        {
+            "course_name": "BCom (Law) + two-year post LLB degree",
+            "duration": "3 years full-time",
+            "aps": "390",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "65"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "65"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 390. -            -     English (Home Lang) – 65% or English (1st Add Lang)"
+        },
+        {
+            "course_name": "BCom: General (Statistics)",
+            "duration": "3 years full-time",
+            "aps": "390",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                }
+            ],
+            "rawRequirements": "Applicant Score (AS) 390. -           -      Mathematics – 60%"
+        },
+        {
+            "course_name": "BCom: Accounting Science (Law) + two-year",
+            "duration": "4 years full-time",
+            "aps": "410",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "65"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "65"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 410. -            -     English (Home Lang) – 65% or English (1st Add Lang)"
+        },
+        {
+            "course_name": "BCom (Food Service Management)",
+            "duration": "3 years full-time",
+            "aps": "390",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 390. -           -        Mathematics"
+        },
+        {
+            "course_name": "BCom: General (Tourism)",
+            "duration": "3 years full-time",
+            "aps": "390",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "6",
+                        "percentage": "70"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 390. 405          390     Mathematics - 50%, or Maths Literacy - 70%, or"
+        },
+        {
+            "course_name": "Dip (Game Ranch Management)",
+            "duration": "3 years full-time",
+            "aps": "330",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 330. 345          330 Mathematics"
+        },
+        {
+            "course_name": "BCom: General (Tourism) – Extended",
+            "duration": "4 years full-time",
+            "aps": "370",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "45"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "5",
+                        "percentage": "65"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 370. 385          370     Mathematics - 45%, or Maths Literacy - 65%, or"
+        },
+        {
+            "course_name": "Dip (Logistics)",
+            "duration": "3 years full-time",
+            "aps": "330",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 330. 345         330     Mathematics - 40%, or Maths Literacy - 60%, or"
+        },
+        {
+            "course_name": "Dip (Logistics) – Extended Curriculum",
+            "duration": "4 years full-time",
+            "aps": "310",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 310. 325         310"
+        },
+        {
+            "course_name": "Dip (Tourism Management)",
+            "duration": "3 years full-time",
+            "aps": "330",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 330. 345          330     Mathematics - 40%, or Maths Literacy - 60%, or"
+        },
+        {
+            "course_name": "Dip (Tourism Management) – Extended",
+            "duration": "4 years full-time",
+            "aps": "310",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "2",
+                        "percentage": "35"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "55"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 310. 325          310     Mathematics - 35%, or Maths Literacy - 55%, or"
+        },
+        {
+            "course_name": "Dip (Operations Management)",
+            "duration": "3 years part-time",
+            "aps": "310",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 310. 325          310"
+        },
+        {
+            "course_name": "BCom (Hospitality Management)",
+            "duration": "3 years full-time",
+            "aps": "390",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 390. 405          390 Mathematics"
+        },
+        {
+            "course_name": "Dip (Management) - Extended Curriculum",
+            "duration": "4 years full-time",
+            "aps": "310",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "2",
+                        "percentage": "35"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "55"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 310. 325                 Mathematics - 35%, or Maths Literacy - 55%, or             Paramedic/ Emergency Medical"
+        },
+        {
+            "course_name": "Dip (Human Resource Management)",
+            "duration": "3 years full-time",
+            "aps": "330",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 330. 345          330 Mathematics"
+        },
+        {
+            "course_name": "Dip (Human Resource Management) – Extended",
+            "duration": "4 years full-time",
+            "aps": "310",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 310. 325                 Mathematics"
+        }
+    ],
+    "Faculty of Science": [
+        {
+            "course_name": "BSc (Applied Mathematics, Mathematics, Computer Science, Mathematical Statistics & Physics)",
+            "duration": "3 years full-time",
+            "aps": "410",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "65"
+                }
+            ],
+            "rawRequirements": "AS 410 with Mathematics 65%."
+        },
+        {
+            "course_name": "BSc (Biochemistry, Chemistry, Microbiology & Physiology)",
+            "duration": "3 years full-time",
+            "aps": "410",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                }
+            ],
+            "rawRequirements": "AS 410 with Mathematics 60%."
+        },
+        {
+            "course_name": "BSc (Biochemistry, Chemistry, Microbiology & Physiology) - Extended Curriculum",
+            "duration": "4 years full-time",
+            "aps": "370",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "rawRequirements": "AS 370 with Mathematics 50%."
+        },
+        {
+            "course_name": "BSc (Biological Sciences)",
+            "duration": "3 years full-time",
+            "aps": "410",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                }
+            ],
+            "rawRequirements": "AS 410 with Mathematics 60%."
+        },
+        {
+            "course_name": "Diploma in Analytical Chemistry",
+            "duration": "3 years full-time",
+            "aps": "350",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "55"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "rawRequirements": "AS 350 with Mathematics 55% and Physical Sciences 50%."
+        },
+        {
+            "course_name": "BSc (Biochemistry, Chemistry, Microbiology &",
+            "duration": "3 years full-time",
+            "aps": "410",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                }
+            ],
+            "rawRequirements": "Applicant Score (AS) 410. -           -    Mathematics – 60%"
+        },
+        {
+            "course_name": "Dip (Analytical Chemistry)",
+            "duration": "3 years full-time",
+            "aps": "350",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "55"
+                }
+            ],
+            "rawRequirements": "Applicant Score (AS) 350. -           -    Mathematics - 55%"
+        },
+        {
+            "course_name": "BSc (Applied Mathematics, Computer Science",
+            "duration": "3 years full-time",
+            "aps": "410",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "65"
+                }
+            ],
+            "rawRequirements": "Applicant Score (AS) 410. -            -     Mathematics - 65%"
+        },
+        {
+            "course_name": "BSc (Biological Sciences) – Extended",
+            "duration": "4 years full-time",
+            "aps": "370",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "rawRequirements": "Applicant Score (AS) 370. -            -     Mathematics - 50%"
+        },
+        {
+            "course_name": "Dip (Nature Conservation)",
+            "duration": "3 years full-time",
+            "aps": "330",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 330. 345          330    See Nature Conservation"
+        },
+        {
+            "course_name": "Dip (Forestry)",
+            "duration": "3 years full-time",
+            "aps": "330",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 330. 345          330    See Forestry"
+        },
+        {
+            "course_name": "BSc (Computer Science, Mathematics & Statistics)",
+            "duration": "3 years full-time",
+            "aps": "410",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 410. -            -     See Computer Science/Information Systems"
+        },
+        {
+            "course_name": "BSc (Biological Sciences) – Extended Curriculum",
+            "duration": "4 years full-time",
+            "aps": "370",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 370. -           -      See Marine Biology"
+        },
+        {
+            "course_name": "BSc (Biochemistry, Chemistry",
+            "duration": "3 years full-time",
+            "aps": "410",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 410. -           -        Mathematics"
+        },
+        {
+            "course_name": "BSc (Geosciences)",
+            "duration": "3 years full-time",
+            "aps": "410",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 410. -           -        Mathematics"
+        },
+        {
+            "course_name": "BSc (Geosciences) – Extended Curriculum",
+            "duration": "4 years full-time",
+            "aps": "370",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 370. -           -        Mathematics"
+        },
+        {
+            "course_name": "Dip (Wood Technology)",
+            "duration": "3 years full-time",
+            "aps": "330",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 330. 345          330     Mathematics - 40%, or Maths Literacy - 60%, or"
+        },
+        {
+            "course_name": "BSc (Environmental Sciences)",
+            "duration": "3 years full-time",
+            "aps": "410",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                }
+            ],
+            "rawRequirements": "Applicant Score (AS) 410. -           -      Mathematics - 60%"
+        },
+        {
+            "course_name": "BSc (Physical Science and Mathematics)",
+            "duration": "3 years full-time",
+            "aps": "410",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "65"
+                }
+            ],
+            "rawRequirements": "Applicant Score (AS) 410. -            -    Mathematics – 65%"
+        },
+        {
+            "course_name": "BSc (Environmental Sciences) - Extended",
+            "duration": "4 years full-time",
+            "aps": "370",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "rawRequirements": "Applicant Score (AS) 370. -           -      Mathematics - 50%"
+        }
+    ],
+    "Faculty of Engineering, the Built Environment and Technology": [
+        {
+            "course_name": "Bachelor of Engineering Technology (Civil Engineering)",
+            "duration": "3 years full-time",
+            "aps": "370",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "AS 370 with Mathematics or Technical Maths 60%, and Physical Science or Technical Science 50%."
+        },
+        {
+            "course_name": "Diploma in Chemical Process Technology",
+            "duration": "3 years full-time",
+            "aps": "350",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "55"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "rawRequirements": "AS 350 with Mathematics 55% and Physical Sciences 50%."
+        },
+        {
+            "course_name": "Bachelor of Engineering Technology",
+            "duration": "3 years full-time",
+            "aps": "370",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 370. -          370   Mathematics - 60% or Technical Maths – 60%, and"
+        },
+        {
+            "course_name": "Dip (Building)",
+            "duration": "3 years full-time",
+            "aps": "330",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "3",
+                    "percentage": "45"
+                }
+            ],
+            "rawRequirements": "Applicant Score (AS) 330. -          330   Mathematics – 45%"
+        },
+        {
+            "course_name": "Dip (Architectural Technology)",
+            "duration": "3 years full-time",
+            "aps": "330",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "45"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 330. 345          330    Mathematics - 45%, or Maths Literacy - 60%,"
+        },
+        {
+            "course_name": "Dip (Building) or",
+            "duration": "3 years full-time",
+            "aps": "330",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "45"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "3",
+                        "percentage": "45"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 330. -           330    Mathematics – 45%, or Technical Maths – 45%"
+        },
+        {
+            "course_name": "Bachelor of Engineering Technology (Industrial",
+            "duration": "3 years full-time",
+            "aps": "370",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 370. -           370    Mathematics - 60%, or Technical Maths - 60%                *(also offered"
+        },
+        {
+            "course_name": "Dip (Polymer Technology)",
+            "duration": "3 years full-time",
+            "aps": "350",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "55"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "rawRequirements": "Applicant Score (AS) 350. -           -      Mathematics – 55% and Physical Sciences – 50%."
+        },
+        {
+            "course_name": "Bachelor of Engineering Technology (Mechanical",
+            "duration": "3 years full-time",
+            "aps": "370",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 370. -          370"
+        },
+        {
+            "course_name": "Bachelor of Information Technology (BIT)",
+            "duration": "3 years full-time",
+            "aps": "370",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 370. -           370    Mathematics - 50%, or Technical Maths - 50%."
+        },
+        {
+            "course_name": "Bachelor of Engineering Technology (Electrical",
+            "duration": "3 years full-time",
+            "aps": "370",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 370. -          370 Mathematics"
+        },
+        {
+            "course_name": "Dip: IT (Communication Networks)",
+            "duration": "3 years full-time",
+            "aps": "330",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "45"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "3",
+                        "percentage": "45"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 330. -           330    Mathematics - 45%, or Technical Maths - 45%.               Mechatronic Engineering"
+        },
+        {
+            "course_name": "HCert (Mechatronic Engineering)",
+            "duration": "1 years full-time",
+            "aps": "330",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 330. -          330"
+        },
+        {
+            "course_name": "Dip: IT (Software Development)",
+            "duration": "3 years full-time",
+            "aps": "330",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 330. 345          330    Mathematics - 40%, or Maths Literacy - 60%, or"
+        },
+        {
+            "course_name": "Dip: IT (Support Services)",
+            "duration": "3 years full-time",
+            "aps": "330",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 330. 345          330    Mathematics - 40%, or Maths Literacy - 60%, or"
+        },
+        {
+            "course_name": "BEng (Mechatronics)",
+            "duration": "4 years full-time",
+            "aps": "410",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                }
+            ],
+            "rawRequirements": "Applicant Score (AS) 410. -            -    Mathematics - 60%"
+        },
+        {
+            "course_name": "HCert: IT (User Support Services)",
+            "duration": "1 years full-time",
+            "aps": "290",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "2",
+                        "percentage": "35"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "55"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 290. 305          290    Mathematics - 35%, or Maths Literacy - 55%, or"
+        },
+        {
+            "course_name": "Dip (Interior Design)",
+            "duration": "3 years full-time",
+            "aps": "315",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "2",
+                        "percentage": "30"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "3",
+                        "percentage": "45"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 315. 330         315     Mathematics - 30%, or Maths Literacy - 45%, or"
+        },
+        {
+            "course_name": "HCert (Renewable Energy Engineering)",
+            "duration": "1 years full-time",
+            "aps": "330",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 330. -          330     Mathematics or Technical Mathematics - 50%."
+        },
+        {
+            "course_name": "Bachelor of Engineering Technology (Marine",
+            "duration": "3 years full-time",
+            "aps": "370",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 370. -           370    Mathematics - 60% or Technical Maths - 60% and"
+        }
+    ],
+    "Faculty of Humanities": [
+        {
+            "course_name": "BA (Media, Communication & Culture)",
+            "duration": "3 years full-time",
+            "aps": "350",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "2",
+                        "percentage": "35"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "55"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "55"
+                    }
+                ]
+            ],
+            "rawRequirements": "AS 350 (Maths) / 365 (Maths Lit/Tech Maths). Any NSC HL/FAL 60%; Maths 35% or Maths Lit 55% or Tech Maths 55%."
+        },
+        {
+            "course_name": "Bachelor of Visual Art (BVA)",
+            "duration": "3 years full-time",
+            "aps": "350",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "rawRequirements": "AS 350 (Maths) / 365 (Maths Lit/Tech Maths). Portfolio may be required."
+        },
+        {
+            "course_name": "Diploma in Public Relations Management",
+            "duration": "3 years full-time",
+            "aps": "330",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "2",
+                        "percentage": "30"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Technical Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "AS 330 (Maths) / 345 (Maths Lit/Tech Maths). Maths 30% or Maths Lit 50% or Tech Maths 50%."
+        },
+        {
+            "course_name": "Dip (Chemical Process Technology)",
+            "duration": "3 years full-time",
+            "aps": "350",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "55"
+                }
+            ],
+            "rawRequirements": "Applicant Score (AS) 350. -           -    Mathematics - 55%"
+        },
+        {
+            "course_name": "Bachelor of Arts (BA)",
+            "duration": "3 years full-time",
+            "aps": "350",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 350. 365          365    Any one NSC (Home or 1st Add Lang) – 60%,                       Cost & Management Accoun"
+        },
+        {
+            "course_name": "BA (Development Studies)",
+            "duration": "3 years full-time",
+            "aps": "350",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "6",
+                        "percentage": "70"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 350. 365          350   Mathematics - 40%, or Maths Literacy – 70%, or"
+        },
+        {
+            "course_name": "BAdmin (Public Administration)",
+            "duration": "3 years full-time",
+            "aps": "350",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "2",
+                        "percentage": "35"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "55"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 350. 365          365     Mathematics - 35%, or Maths Literacy - 55%, or"
+        },
+        {
+            "course_name": "BA (Media, Communication and Culture)",
+            "duration": "3 years full-time",
+            "aps": "350",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 350. 365          365     See Media, Communication & Culture"
+        },
+        {
+            "course_name": "Bachelor of Medicine and Bachelor of Surgery",
+            "duration": "6 years full-time",
+            "aps": "430",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 430. -            -    English (Home or 1st Add Lang) – 60%,"
+        },
+        {
+            "course_name": "Diploma in Music (Curriculum 2)",
+            "duration": "3 years full-time",
+            "aps": "290",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 290. 305          305    Admission is subject to an audition in the candidate’s"
+        },
+        {
+            "course_name": "Bachelor of Human Movement Science (BHMS)",
+            "duration": "3 years full-time",
+            "aps": "350",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 350. 365          365 Mathematics"
+        },
+        {
+            "course_name": "Bachelor of Human Settlement Development (BHSD)",
+            "duration": "4 years full-time",
+            "aps": "370",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 370. 385          370 Mathematics"
+        }
+    ],
+    "Faculty of Health Sciences": [
+        {
+            "course_name": "BSc (Dietetics)",
+            "duration": "4 years full-time",
+            "aps": "390",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "5",
+                    "percentage": "60"
+                }
+            ],
+            "rawRequirements": "Applicant Score (AS) 390. -           -    Mathematics - 60% and Physical Sciences – 60%"
+        },
+        {
+            "course_name": "Bachelor of Health Science (Biokinetics)",
+            "duration": "4 years full-time",
+            "aps": "370",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "5",
+                        "percentage": "65"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 370. 385          385    Mathematics - 50%, or Maths Literacy – 65%, or Technical"
+        },
+        {
+            "course_name": "BA (Psychology)",
+            "duration": "3 years full-time",
+            "aps": "350",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "45"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "5",
+                        "percentage": "65"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 350. 365          365     Mathematics - 45%, or Maths Literacy - 65%,"
+        },
+        {
+            "course_name": "Bachelor of Environmental Health",
+            "duration": "4 years full-time",
+            "aps": "390",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 390. -           -          Mathematics"
+        },
+        {
+            "course_name": "BHSc: Medical Laboratory Science",
+            "duration": "4 years full-time",
+            "aps": "390",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                }
+            ],
+            "rawRequirements": "Applicant Score (AS) 390. -            -    Mathematics – 60%"
+        },
+        {
+            "course_name": "Bachelor of Radiography in Diagnostic (BRad)",
+            "duration": "4 years full-time",
+            "aps": "390",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "rawRequirements": "Applicant Score (AS) 390. -           -      Mathematics – 50%, AND Physical Sciences – 50%"
+        },
+        {
+            "course_name": "Bachelor of Social Work (BSW)",
+            "duration": "4 years full-time",
+            "aps": "350",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "5",
+                        "percentage": "65"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 350. 365          365     Mathematics - 40%, or Maths Literacy - 65%, or"
+        },
+        {
+            "course_name": "Bachelor of Nursing",
+            "duration": "4 years full-time",
+            "aps": "370",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "5",
+                        "percentage": "65"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 370. 385          385    Mathematics - 50% or Maths Lit – 65%, or Technical"
+        },
+        {
+            "course_name": "Bachelor of Nursing – Extended Curriculum",
+            "duration": "5 years full-time",
+            "aps": "330",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "2",
+                        "percentage": "35"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "55"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 330. 345          345    Mathematics - 35% or Maths Lit – 55%, or Technical"
+        },
+        {
+            "course_name": "Bachelor of Health Sciences (Biokinetics)",
+            "duration": "4 years full-time",
+            "aps": "370",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 370. 385                     Biokinetics"
+        },
+        {
+            "course_name": "Bachelor of Pharmacy (BPharm) *(Online",
+            "duration": "4 years full-time",
+            "aps": "410",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 410. -            -    NSC achievement rating of a least 50% for Home           Wood Technology"
+        },
+        {
+            "course_name": "Bachelor of Emergency Medical Care (BEMC)",
+            "duration": "4 years full-time",
+            "aps": "370",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "5",
+                        "percentage": "65"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 370. 385          385    Mathematics – 50% or Maths Lit – 65%, or Technical"
+        }
+    ],
+    "Faculty of Education": [
+        {
+            "course_name": "Bachelor of Education: Foundation Phase",
+            "duration": "4 years full-time",
+            "aps": "350",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 350. 365          365   English (Home Lang or 1st Add Lang) – 50% and"
+        },
+        {
+            "course_name": "Bachelor of Education: Intermediate Phase",
+            "duration": "4 years full-time",
+            "aps": "370",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 370. 385          385"
+        }
+    ],
+    "Faculty of Law": [
+        {
+            "course_name": "LLB – Extended Curriculum",
+            "duration": "5 years full-time",
+            "aps": "370",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 370. 385          385    English (Home Lang) – 60% or English (1st Add Lang)"
+        },
+        {
+            "course_name": "BA (Law) + two-year post LLB degree",
+            "duration": "3 years full-time",
+            "aps": "390",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "65"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "65"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 390. 405          405    English (Home Lang) – 65% or English (1st Add Lang)        *(only offered on"
+        },
+        {
+            "course_name": "Dip (Law Enforcement)",
+            "duration": "3 years full-time",
+            "aps": "330",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "55"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "55"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 330. 345          345    English (Home Lang) - 55% or English (First Add"
+        },
+        {
+            "course_name": "HCert (Law Enforcement)",
+            "duration": "1 years full-time",
+            "aps": "310",
+            "score_type": "AS",
+            "source_url": "https://assets.apply.org.za/u-files/Prospectuses/NMU2027.pdf",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "rawRequirements": "Applicant Score (AS) 310. 325          325    English (Home Lang) – 50% or English (1st Add"
+        }
+    ]
 }
