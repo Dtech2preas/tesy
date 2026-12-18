@@ -11,8 +11,8 @@ android {
         applicationId "com.dtechx24.uni"
         minSdk 21
         targetSdk 36
-        versionCode 18
-        versionName "1.0.17"
+        versionCode 19
+        versionName "1.0.18"
     }
 
     buildTypes {
