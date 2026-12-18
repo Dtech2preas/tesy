@@ -5,90 +5,288 @@
             "course_code": "",
             "duration": "",
             "aps": "33",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "6",
+                    "percentage": "70"
+                },
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "NSC-Deg with Maths 6 & Engl & LO 4 APS range 48-33."
+            "rawRequirements": "NSC-Deg with Maths 6 & Engl & LO 4 APS range 48-33.",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         },
         {
             "course_name": "Bachelor of Laws",
             "course_code": "",
             "duration": "",
             "aps": "32",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "6",
+                        "percentage": "70"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "NSC-Deg with Engl HL 5/FAL 6 & Maths 3/Maths Lit 5 & LO 4 APS range 48-32."
+            "rawRequirements": "NSC-Deg with Engl HL 5/FAL 6 & Maths 3/Maths Lit 5 & LO 4 APS range 48-32.",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         },
         {
             "course_name": "B Com 4 General (Extended Curriculum)",
             "course_code": "",
             "duration": "",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "3",
+                    "percentage": "40"
+                }
+            ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "NSC-Deg with Maths 3, LO & Engl 4 APS range 48-26. Extended Curriculum."
+            "rawRequirements": "NSC-Deg with Maths 3, LO & Engl 4 APS range 48-26. Extended Curriculum.",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         },
         {
             "course_name": "Bachelor of Laws (p/t)",
             "course_code": "",
             "duration": "",
             "aps": "32",
-            "required_subjects": [],
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "6",
+                        "percentage": "70"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "NSC-Deg with Engl HL 5/FAL 6 & Maths 3/Maths Lit 5 & LO 4 APS range 48-32. Part-time study."
+            "rawRequirements": "NSC-Deg with Engl HL 5/FAL 6 & Maths 3/Maths Lit 5 & LO 4 APS range 48-32. Part-time study.",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         },
         {
             "course_name": "Bachelor of Business Administration (Evening classes)",
             "course_code": "",
             "duration": "",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "3",
+                    "percentage": "40"
+                }
+            ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "NSC-Deg with Engl & LO 4 & Maths 3 APS range 48-26. Evening classes."
+            "rawRequirements": "NSC-Deg with Engl & LO 4 & Maths 3 APS range 48-26. Evening classes.",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         },
         {
             "course_name": "B Com (General)",
             "course_code": "",
             "duration": "",
             "aps": "30",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "NSC-Deg with Engl, LO 4, Maths 4 APS range 48-30."
+            "rawRequirements": "NSC-Deg with Engl, LO 4, Maths 4 APS range 48-30.",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         },
         {
             "course_name": "Bachelor of Business Science in Investment Science",
             "course_code": "",
             "duration": "",
             "aps": "33",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "6",
+                    "percentage": "70"
+                },
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "NSC-Deg with Maths 6 & Engl & LO 4 APS range 48-33."
+            "rawRequirements": "NSC-Deg with Maths 6 & Engl & LO 4 APS range 48-33.",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         },
         {
             "course_name": "B Com 4 Accounting (Extended Curriculum)",
             "course_code": "",
             "duration": "",
             "aps": "28",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "NSC-Deg Maths 4, LO & Engl 4 APS range 48-28. Extended Curriculum."
+            "rawRequirements": "NSC-Deg Maths 4, LO & Engl 4 APS range 48-28. Extended Curriculum.",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         },
         {
             "course_name": "B Com (Accounting)",
             "course_code": "",
             "duration": "",
             "aps": "32",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                }
+            ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "NSC-Deg with Maths 5 & Engl & LO 4 APS range 48-32."
+            "rawRequirements": "NSC-Deg with Maths 5 & Engl & LO 4 APS range 48-32.",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         },
         {
             "course_name": "Bachelor of Administration",
             "course_code": "",
             "duration": "",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "3",
+                    "percentage": "40"
+                }
+            ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "NSC-Deg with Engl & LO 4 & Maths 3 APS range 48-26."
+            "rawRequirements": "NSC-Deg with Engl & LO 4 & Maths 3 APS range 48-26.",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         }
     ],
     "College of Humanities": [
@@ -97,130 +295,924 @@
             "course_code": "",
             "duration": "",
             "aps": "28",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Business Studies",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Consumer Studies",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Dramatic Arts",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Economics",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Geography",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "History",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Information Technology",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Life Sciences",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Music",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Religion Studies",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Visual Arts",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "isiZulu Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "isiZulu First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "NSC-Deg with Engl & LO 4 and one of: Bus Stud, Cons Stud, Dram Arts, Econ, Geog, Hist, Info Tech, Life Sci, Maths/Maths Lit, Music, Religion Stud, Vis Arts, any lang HL/FAL 5. APS range: 48-28"
+            "rawRequirements": "NSC-Deg with Engl & LO 4 and one of: Bus Stud, Cons Stud, Dram Arts, Econ, Geog, Hist, Info Tech, Life Sci, Maths/Maths Lit, Music, Religion Stud, Vis Arts, any lang HL/FAL 5. APS range: 48-28",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         },
         {
             "course_name": "B Soc Sc Government, Business & Ethics",
             "course_code": "",
             "duration": "",
             "aps": "28",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Business Studies",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Consumer Studies",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Dramatic Arts",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Economics",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Geography",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "History",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Information Technology",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Life Sciences",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Music",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Religion Studies",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Visual Arts",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "isiZulu Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "isiZulu First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "NSC-Deg with Engl & LO 4 and one of: Bus Stud, Cons Stud, Dram Arts, Econ, Geog, Hist, Info Tech, Life Sci, Maths/Maths Lit, Music, Religion Stud, Vis Arts, any lang HL/FAL 5 APS range: 48-28"
+            "rawRequirements": "NSC-Deg with Engl & LO 4 and one of: Bus Stud, Cons Stud, Dram Arts, Econ, Geog, Hist, Info Tech, Life Sci, Maths/Maths Lit, Music, Religion Stud, Vis Arts, any lang HL/FAL 5 APS range: 48-28",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         },
         {
             "course_name": "Humanities Extended Curriculum",
             "course_code": "",
             "duration": "",
             "aps": "20",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "NSC-Deg with Engl & LO 4 APS options: 20 or 27"
+            "rawRequirements": "NSC-Deg with Engl & LO 4 APS options: 20 or 27",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         },
         {
             "course_name": "B A in Music Foundation*",
             "course_code": "",
             "duration": "",
             "aps": "22",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [
                 "NSC-Deg with English and LO 4 Auditions required for music programmes Entry Requirement for the music programmes: Auditions required for music programmes"
             ],
-            "rawRequirements": "NSC-Deg with English and LO 4 Auditions required for music programmes Entry Requirement for the music programmes: Auditions required for music programmes."
+            "rawRequirements": "NSC-Deg with English and LO 4 Auditions required for music programmes Entry Requirement for the music programmes: Auditions required for music programmes.",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         },
         {
             "course_name": "B Soc Sc (Housing)",
             "course_code": "",
             "duration": "",
             "aps": "28",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "NSC-Deg with Eng and, Maths L4 APS range: 48-28"
+            "rawRequirements": "NSC-Deg with Eng and, Maths L4 APS range: 48-28",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         },
         {
             "course_name": "BA (General Studies)",
             "course_code": "",
             "duration": "",
             "aps": "28",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Business Studies",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Consumer Studies",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Dramatic Arts",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Economics",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Geography",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "History",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Information Technology",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Life Sciences",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Music",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Religion Studies",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Visual Arts",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "isiZulu Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "isiZulu First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "NSC-Deg with Engl & LO 4 and one of: Bus Stud, Cons Stud, Dram Arts, Econ, Geog, Hist, Info Tech, Life Sci, Maths/Maths Lit, Music, Religion Stud, Vis Arts, any lang HL/FAL 5. APS not specified in table."
+            "rawRequirements": "NSC-Deg with Engl & LO 4 and one of: Bus Stud, Cons Stud, Dram Arts, Econ, Geog, Hist, Info Tech, Life Sci, Maths/Maths Lit, Music, Religion Stud, Vis Arts, any lang HL/FAL 5. APS not specified in table.",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         },
         {
             "course_name": "B A in Music*",
             "course_code": "",
             "duration": "",
             "aps": "28",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [
                 "NSC-Deg with English and LO 4 Entry Requirement for the music programmes: Auditions required for music programmes"
             ],
-            "rawRequirements": "NSC-Deg with English and LO 4 Entry Requirement for the music programmes: Auditions required for music programmes."
+            "rawRequirements": "NSC-Deg with English and LO 4 Entry Requirement for the music programmes: Auditions required for music programmes.",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         },
         {
             "course_name": "BA Philosophy, Politics & Law",
             "course_code": "",
             "duration": "",
             "aps": "30",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Business Studies",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Consumer Studies",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Dramatic Arts",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Economics",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Geography",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "History",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Information Technology",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Life Sciences",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Music",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Religion Studies",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Visual Arts",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "isiZulu Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "isiZulu First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "NSC-Deg with Engl & LO 4 and one of: Bus Stud, Cons Stud, Dram Arts, Econ, Geog, Hist, Info Tech, Life Sci, Maths/Maths Lit, Music, Religion Stud, Vis Arts, any lang HL/FAL 5 APS range: 48-30"
+            "rawRequirements": "NSC-Deg with Engl & LO 4 and one of: Bus Stud, Cons Stud, Dram Arts, Econ, Geog, Hist, Info Tech, Life Sci, Maths/Maths Lit, Music, Religion Stud, Vis Arts, any lang HL/FAL 5 APS range: 48-30",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         },
         {
             "course_name": "B Ed (Foundation Phase)",
             "course_code": "",
             "duration": "",
             "aps": "28",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "isiZulu",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "NSC-Deg with Engl & LO L4, isiZulu L4, L4 (50-59%) in Mathematical Literacy or a rating of 3 (40-49%) in Mathematics"
+            "rawRequirements": "NSC-Deg with Engl & LO L4, isiZulu L4, L4 (50-59%) in Mathematical Literacy or a rating of 3 (40-49%) in Mathematics",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         },
         {
             "course_name": "BA Visual Art",
             "course_code": "",
             "duration": "",
             "aps": "28",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Business Studies",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Consumer Studies",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Dramatic Arts",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Economics",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Geography",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "History",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Information Technology",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Life Sciences",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Music",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Religion Studies",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Visual Arts",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "isiZulu Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "isiZulu First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "NSC-Deg with Engl & LO 4 and one of: Bus Stud, Cons Stud, Dram Arts, Econ, Geog, Hist, Info Tech, Life Sci, Maths/Maths Lit, Music, Religion Stud, Vis Arts, any lang HL/FAL 5 APS range: 48-28"
+            "rawRequirements": "NSC-Deg with Engl & LO 4 and one of: Bus Stud, Cons Stud, Dram Arts, Econ, Geog, Hist, Info Tech, Life Sci, Maths/Maths Lit, Music, Religion Stud, Vis Arts, any lang HL/FAL 5 APS range: 48-28",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         },
         {
             "course_name": "B Social Work",
             "course_code": "",
             "duration": "",
             "aps": "28",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Business Studies",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Consumer Studies",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Dramatic Arts",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Economics",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Geography",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "History",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Information Technology",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Life Sciences",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Music",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Religion Studies",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Visual Arts",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "isiZulu Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "isiZulu First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "NSC-Deg with Eng and LO 4 and one of: Bus Stud, Cons Stud, Drama Arts, Econ, Geo, Hist, Info Tech, Life Sci, Maths/Maths Lit, Music, Religion Stud, Vis Arts, any lang HL/FAL 5 APS range: 48-28"
+            "rawRequirements": "NSC-Deg with Eng and LO 4 and one of: Bus Stud, Cons Stud, Drama Arts, Econ, Geo, Hist, Info Tech, Life Sci, Maths/Maths Lit, Music, Religion Stud, Vis Arts, any lang HL/FAL 5 APS range: 48-28",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         },
         {
             "course_name": "B Soc Sc Geography & Environmental Management",
             "course_code": "",
             "duration": "",
             "aps": "28",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Business Studies",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Consumer Studies",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Dramatic Arts",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Economics",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Geography",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "History",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Information Technology",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Life Sciences",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Mathematics",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Music",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Religion Studies",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Visual Arts",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "isiZulu Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "isiZulu First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "NSC-Deg with Engl & LO 4 and one of: Bus Stud, Cons Stud, Dram Arts, Econ, Geog, Hist, Info Tech, Life Sci, Maths/Maths Lit, Music, Religion Stud, Vis Arts, any lang HL/FAL 5. APS range: 48-28"
+            "rawRequirements": "NSC-Deg with Engl & LO 4 and one of: Bus Stud, Cons Stud, Dram Arts, Econ, Geog, Hist, Info Tech, Life Sci, Maths/Maths Lit, Music, Religion Stud, Vis Arts, any lang HL/FAL 5. APS range: 48-28",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         },
         {
             "course_name": "B Ed (Intermediate Phase)",
             "course_code": "",
             "duration": "",
             "aps": "28",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "NSC-Deg with Engl & LO L4, Level 5 in any two of Math, Math Lit, Technology, Life Science, Physical Science APS not specified in table."
+            "rawRequirements": "NSC-Deg with Engl & LO L4, Level 5 in any two of Math, Math Lit, Technology, Life Science, Physical Science APS not specified in table.",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         },
         {
             "course_name": "B Ed (Senior Phase/ Further Education & Training)",
             "course_code": "",
             "duration": "",
             "aps": "28",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "NSC-Deg with Engl & LO L4, L5 in in any two NSC subjects pertaining to the package selected APS range: 48-28"
+            "rawRequirements": "NSC-Deg with Engl & LO L4, L5 in in any two NSC subjects pertaining to the package selected APS range: 48-28",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         }
     ],
     "College of Agriculture, Engineering and Science": [
@@ -229,263 +1221,1211 @@
             "course_code": "",
             "duration": "",
             "aps": "30",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Business Studies",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Consumer Studies",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Dramatic Arts",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Economics",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Geography",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "History",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Information Technology",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Life Sciences",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Music",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Religion Studies",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Visual Arts",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "isiZulu Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "isiZulu First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [
                 "Deserving applicants will be requested to submit a portfolio of creative work, write an essay and complete a questionnaire CAO Code: KN-H-BAR"
             ],
-            "rawRequirements": "NSC-Deg with Maths 5, Eng and LO 4 and one of: Bus Stud, Cons Stud, Drama Arts, Econ, Geo, His, Info Tech, Life Sci, Music, Religion Stud, Vis Arts, any lang HL/FAL 5. Deserving applicants will be requested to submit a portfolio of creative work, write an essay and complete a questionnaire CAO Code: KN-H-BAR. APS range: 48-30."
+            "rawRequirements": "NSC-Deg with Maths 5, Eng and LO 4 and one of: Bus Stud, Cons Stud, Drama Arts, Econ, Geo, His, Info Tech, Life Sci, Music, Religion Stud, Vis Arts, any lang HL/FAL 5. Deserving applicants will be requested to submit a portfolio of creative work, write an essay and complete a questionnaire CAO Code: KN-H-BAR. APS range: 48-30.",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         },
         {
             "course_name": "B Sc Eng: Chemical",
             "course_code": "",
             "duration": "",
             "aps": "33",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "65"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "5",
+                    "percentage": "65"
+                },
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "NSC-Deg with Maths and Phys Sci 5 (pass at least 65%) & Engl & LO 4 CAO Code: KN-H-BEC. APS range: 48-33."
+            "rawRequirements": "NSC-Deg with Maths and Phys Sci 5 (pass at least 65%) & Engl & LO 4 CAO Code: KN-H-BEC. APS range: 48-33.",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         },
         {
             "course_name": "B Sc Eng: Mechanical",
             "course_code": "",
             "duration": "",
             "aps": "33",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "65"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "5",
+                    "percentage": "65"
+                },
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "NSC-Deg with Maths and Phys Sci 5 (pass at least 65%) & Engl & LO 4 CAO Code: KN-H-BEM, KN-P-BEM. APS range: 48-33."
+            "rawRequirements": "NSC-Deg with Maths and Phys Sci 5 (pass at least 65%) & Engl & LO 4 CAO Code: KN-H-BEM, KN-P-BEM. APS range: 48-33.",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         },
         {
             "course_name": "B Sc Crop and Horticultural Science",
             "course_code": "",
             "duration": "",
             "aps": "28",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Agricultural Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Life Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "NSC-Deg with Engl, LO 4, Maths 4 & Agric Sci or Life Sci or Phys Sci 4 CAO Code: KN-P-SIH."
+            "rawRequirements": "NSC-Deg with Engl, LO 4, Maths 4 & Agric Sci or Life Sci or Phys Sci 4 CAO Code: KN-P-SIH.",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         },
         {
             "course_name": "B Sc Eng: Agricultural",
             "course_code": "",
             "duration": "",
             "aps": "33",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "65"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "5",
+                    "percentage": "65"
+                },
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "NSC-Deg with Maths and Phys Sci 5 (pass at least 65%) & Engl & LO 4 CAO Code: KN-P-BEA. APS range: 48-33."
+            "rawRequirements": "NSC-Deg with Maths and Phys Sci 5 (pass at least 65%) & Engl & LO 4 CAO Code: KN-P-BEA. APS range: 48-33.",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         },
         {
             "course_name": "B Sc Augmented Programme",
             "course_code": "",
             "duration": "",
             "aps": "26",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "3",
+                    "percentage": "40"
+                },
+                [
+                    {
+                        "subject": "Agricultural Sciences",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Life Sciences",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "NSC-Deg with Engl & LO 4 & Maths & Agric Sci or Life Sci or Phys Sci 3 CAO Code: KN-P-BS4, KN-W-BS4. APS range: 48-26."
+            "rawRequirements": "NSC-Deg with Engl & LO 4 & Maths & Agric Sci or Life Sci or Phys Sci 3 CAO Code: KN-P-BS4, KN-W-BS4. APS range: 48-26.",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         },
         {
             "course_name": "B Sc Computer Science and Information Technology",
             "course_code": "",
             "duration": "",
             "aps": "30",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Agricultural Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Life Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "NSC-Deg with Maths 5 & Engl, LO & Agric Sci or Life Sci or Phys Sci 4 CAO Code: KN-P-BSU, KN-W-BSU. APS range: 48-30."
+            "rawRequirements": "NSC-Deg with Maths 5 & Engl, LO & Agric Sci or Life Sci or Phys Sci 4 CAO Code: KN-P-BSU, KN-W-BSU. APS range: 48-30.",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         },
         {
             "course_name": "B Sc Applied Chemistry",
             "course_code": "",
             "duration": "",
             "aps": "28",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Agricultural Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Life Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "NSC-Deg with Maths, Engl, LO & Agric Sci or Life Sci or Phys Sci 4 CAO Code: KN-W-BSR. APS range: 48-28."
+            "rawRequirements": "NSC-Deg with Maths, Engl, LO & Agric Sci or Life Sci or Phys Sci 4 CAO Code: KN-W-BSR. APS range: 48-28.",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         },
         {
             "course_name": "B Sc Environmental and Earth Science",
             "course_code": "",
             "duration": "",
             "aps": "28",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Agricultural Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Life Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "NSC-Deg with Engl, LO 4, Maths 4 & Agric Sci or Life Sci or Phys Sci 4 CAO Code: KN-P-EES. APS range: 48-28."
+            "rawRequirements": "NSC-Deg with Engl, LO 4, Maths 4 & Agric Sci or Life Sci or Phys Sci 4 CAO Code: KN-P-EES. APS range: 48-28.",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         },
         {
             "course_name": "B Sc Environmental Science",
             "course_code": "",
             "duration": "",
             "aps": "28",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Agricultural Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Life Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "NSC-Deg with Engl, LO 4, Maths 4 & Agric Sci or Life Sci or Phys Sci 4 CAO Code: KN-P-BSS, KN-W-BSS. APS range: 48-28."
+            "rawRequirements": "NSC-Deg with Engl, LO 4, Maths 4 & Agric Sci or Life Sci or Phys Sci 4 CAO Code: KN-P-BSS, KN-W-BSS. APS range: 48-28.",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         },
         {
             "course_name": "B Sc Eng: Computer",
             "course_code": "",
             "duration": "",
             "aps": "33",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "65"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "5",
+                    "percentage": "65"
+                },
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "NSC-Deg with Maths and Phys Sci 5 (pass at least 65%) & Engl & LO 4 CAO Code: KN-H-BEK, KN-P-BEK. APS range: 48-33."
+            "rawRequirements": "NSC-Deg with Maths and Phys Sci 5 (pass at least 65%) & Engl & LO 4 CAO Code: KN-H-BEK, KN-P-BEK. APS range: 48-33.",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         },
         {
             "course_name": "B Sc Stream (LES) Life and Earth Sciences",
             "course_code": "",
             "duration": "",
             "aps": "28",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Agricultural Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Life Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "NSC-Deg with Maths & Engl, LO & Agric Sci or Life Sci or Phys Sci 4 CAO Code: KN-P-BS2, KN-W-BS2."
+            "rawRequirements": "NSC-Deg with Maths & Engl, LO & Agric Sci or Life Sci or Phys Sci 4 CAO Code: KN-P-BS2, KN-W-BS2.",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         },
         {
             "course_name": "B Sc Chemistry and Chemical Technology",
             "course_code": "",
             "duration": "",
             "aps": "28",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Agricultural Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Life Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "NSC-Deg with Engl, LO, Maths & Agric Sci or Life Sci or Phys Sci 4 CAO Code: KN-P-SIK. APS range: 48-28."
+            "rawRequirements": "NSC-Deg with Engl, LO, Maths & Agric Sci or Life Sci or Phys Sci 4 CAO Code: KN-P-SIK. APS range: 48-28.",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         },
         {
             "course_name": "B Sc Agric. Agricultural Plant Sciences",
             "course_code": "",
             "duration": "",
             "aps": "28",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Agricultural Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Life Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "NSC-Deg with Maths & Engl, LO & Agric Sci or Life Sci or Phys Sci 4 CAO Code: KN-P-SAP."
+            "rawRequirements": "NSC-Deg with Maths & Engl, LO & Agric Sci or Life Sci or Phys Sci 4 CAO Code: KN-P-SAP.",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         },
         {
             "course_name": "B Agricultural Management",
             "course_code": "",
             "duration": "",
             "aps": "28",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Agricultural Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Economics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Life Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "NSC-Deg with Engl, LO, Maths & Agric Sci or Econ or Life Sci or Phys Sci 4 CAO Code: KN-P-BAQ."
+            "rawRequirements": "NSC-Deg with Engl, LO, Maths & Agric Sci or Econ or Life Sci or Phys Sci 4 CAO Code: KN-P-BAQ.",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         },
         {
             "course_name": "B Sc Eng: Electronic",
             "course_code": "",
             "duration": "",
             "aps": "33",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "65"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "5",
+                    "percentage": "65"
+                },
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "NSC-Deg with Maths and Phys Sci 5 (pass at least 65%) & Engl & LO 4 CAO Code: KN-H-BEF, KN-P-BEF. APS range: 48-33."
+            "rawRequirements": "NSC-Deg with Maths and Phys Sci 5 (pass at least 65%) & Engl & LO 4 CAO Code: KN-H-BEF, KN-P-BEF. APS range: 48-33.",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         },
         {
             "course_name": "B Sc Marine Biology",
             "course_code": "",
             "duration": "",
             "aps": "28",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Agricultural Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Life Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "NSC-Deg with Engl, LO 4, Maths 4 & Agric Sci or Life Sci or Phys Sci 4 CAO Code: KN-W-BSM."
+            "rawRequirements": "NSC-Deg with Engl, LO 4, Maths 4 & Agric Sci or Life Sci or Phys Sci 4 CAO Code: KN-W-BSM.",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         },
         {
             "course_name": "B Sc Eng: Electrical",
             "course_code": "",
             "duration": "",
             "aps": "33",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "65"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "5",
+                    "percentage": "65"
+                },
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "NSC-Deg with Maths and Phys Sci 5 (pass at least 65%) & Engl & LO 4 CAO Code: KN-H-BEE, KN-P-BEE. APS range: 48-33."
+            "rawRequirements": "NSC-Deg with Maths and Phys Sci 5 (pass at least 65%) & Engl & LO 4 CAO Code: KN-H-BEE, KN-P-BEE. APS range: 48-33.",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         },
         {
             "course_name": "B Sc Agric. Soil Science",
             "course_code": "",
             "duration": "",
             "aps": "28",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Agricultural Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Life Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "NSC-Deg with Maths & Engl, LO & Agric Sci or Life Sci or Phys Sci 4 CAO Code: KN-P-BS1"
+            "rawRequirements": "NSC-Deg with Maths & Engl, LO & Agric Sci or Life Sci or Phys Sci 4 CAO Code: KN-P-BS1",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         },
         {
             "course_name": "B Sc Agric. Plant Pathology",
             "course_code": "",
             "duration": "",
             "aps": "28",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Agricultural Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Life Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "NSC-Deg with Maths & Engl, LO & Agric Sci or Life Sci or Phys Sci 4 CAO Code: KN-P-BSP. APS range: 48-28."
+            "rawRequirements": "NSC-Deg with Maths & Engl, LO & Agric Sci or Life Sci or Phys Sci 4 CAO Code: KN-P-BSP. APS range: 48-28.",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         },
         {
             "course_name": "B Sc Agric. Agribusiness",
             "course_code": "",
             "duration": "",
             "aps": "28",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Agricultural Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Life Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "NSC-Deg with Maths & Engl, LO & Agric Sci or Life Sci or Phys Sci 4 CAO Code: KN-P-BSB. APS range: 48-28."
+            "rawRequirements": "NSC-Deg with Maths & Engl, LO & Agric Sci or Life Sci or Phys Sci 4 CAO Code: KN-P-BSB. APS range: 48-28.",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         },
         {
             "course_name": "B Sc Geographic Information Systems and Earth Observation",
             "course_code": "",
             "duration": "",
             "aps": "30",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Agricultural Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Life Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "NSC Deg with Maths 5 and Engl and LO 4 and Agric Sci or Life Sci or Phys Sci 4 CAO Code: KN-P-GEO. APS range: 48-30."
+            "rawRequirements": "NSC Deg with Maths 5 and Engl and LO 4 and Agric Sci or Life Sci or Phys Sci 4 CAO Code: KN-P-GEO. APS range: 48-30.",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         },
         {
             "course_name": "B Sc Agric. Animal & Poultry Science",
             "course_code": "",
             "duration": "",
             "aps": "28",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Agricultural Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Life Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "NSC-Deg with Maths & Engl, LO & Agric Sci or Life Sci or Phys Sci 4 CAO Code: KN-P-SAA. APS value unclear due to table layout, not explicitly stated for this row."
+            "rawRequirements": "NSC-Deg with Maths & Engl, LO & Agric Sci or Life Sci or Phys Sci 4 CAO Code: KN-P-SAA. APS value unclear due to table layout, not explicitly stated for this row.",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         },
         {
             "course_name": "B Sc Engineering Access",
             "course_code": "",
             "duration": "",
             "aps": "28",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "NSC-Deg with Engl and LO 4, and Maths, Phys Sci 4 CAO Code: KN-H-UNT."
+            "rawRequirements": "NSC-Deg with Engl and LO 4, and Maths, Phys Sci 4 CAO Code: KN-H-UNT.",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         },
         {
             "course_name": "B Sc Geological Science",
             "course_code": "",
             "duration": "",
             "aps": "28",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Agricultural Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Life Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "NSC-Deg with Engl, LO 4, Maths 4 & Agric Sci or Life Sci or Phys Sci 4 CAO Code: KN-W-BSG."
+            "rawRequirements": "NSC-Deg with Engl, LO 4, Maths 4 & Agric Sci or Life Sci or Phys Sci 4 CAO Code: KN-W-BSG.",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         },
         {
             "course_name": "B Sc Stream M (Mathematics)",
             "course_code": "",
             "duration": "",
             "aps": "30",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Agricultural Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Life Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "NSC-Deg with Maths 5 & Eng & LO 4 & Agric Sci or Life Sci or Phys Sci 4 CAO Code: KN-P-BS3, KN-W-BS3. APS range: 48-30."
+            "rawRequirements": "NSC-Deg with Maths 5 & Eng & LO 4 & Agric Sci or Life Sci or Phys Sci 4 CAO Code: KN-P-BS3, KN-W-BS3. APS range: 48-30.",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         },
         {
             "course_name": "B Sc Eng: Civil",
             "course_code": "",
             "duration": "",
             "aps": "33",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "65"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "5",
+                    "percentage": "65"
+                },
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "NSC-Deg with Maths and Phys Sci 5 (pass at least 65%) & Engl & LO 4 CAO Code: KN-H-BEV, KN-P-BEV. APS range: 48-33."
+            "rawRequirements": "NSC-Deg with Maths and Phys Sci 5 (pass at least 65%) & Engl & LO 4 CAO Code: KN-H-BEV, KN-P-BEV. APS range: 48-33.",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         },
         {
             "course_name": "B Sc Land Surveying",
             "course_code": "",
             "duration": "",
             "aps": "33",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "65"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "5",
+                    "percentage": "65"
+                },
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "NSC-Deg with Maths and Phys Sci 5 (pass at least 65%) & Engl & LO 4 CAO Code: KN-H-BSL. APS range: 48-33."
+            "rawRequirements": "NSC-Deg with Maths and Phys Sci 5 (pass at least 65%) & Engl & LO 4 CAO Code: KN-H-BSL. APS range: 48-33.",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         },
         {
             "course_name": "B Sc. Agric. Agricultural Economics",
             "course_code": "",
             "duration": "",
             "aps": "28",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Agricultural Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Economics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Life Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "NSC-Deg with Engl, LO, Maths & Agric Sci or Econ or Life Sci or Phys Sci 4 CAO Code: KN-P-SAE. APS value unclear due to table layout, not explicitly stated for this row."
+            "rawRequirements": "NSC-Deg with Engl, LO, Maths & Agric Sci or Econ or Life Sci or Phys Sci 4 CAO Code: KN-P-SAE. APS value unclear due to table layout, not explicitly stated for this row.",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         }
     ],
     "College of Health Sciences": [
@@ -494,117 +2434,473 @@
             "course_code": "",
             "duration": "",
             "aps": "30",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Sciences",
+                    "level": "3",
+                    "percentage": "40"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "3",
+                    "percentage": "40"
+                }
+            ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "NSC Deg with Engl and LO 4 and Life Sci and Maths 3 (Choices 1-3 only) APS Range: 48-30. CAO Code: KN-W-BON."
+            "rawRequirements": "NSC Deg with Engl and LO 4 and Life Sci and Maths 3 (Choices 1-3 only) APS Range: 48-30. CAO Code: KN-W-BON.",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         },
         {
             "course_name": "B Nursing",
             "course_code": "",
             "duration": "",
             "aps": "30",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ],
+                {
+                    "subject": "Life Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "NSC-Deg with Engl and LO 4 and Maths/Maths Lit 3 and Life Sci 4 (Choice 1 only) APS Range: 48-30. CAO Code: KN-H-BN1."
+            "rawRequirements": "NSC-Deg with Engl and LO 4 and Maths/Maths Lit 3 and Life Sci 4 (Choice 1 only) APS Range: 48-30. CAO Code: KN-H-BN1.",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         },
         {
             "course_name": "Bachelor of Medical Science, Innovation and Entrepreneurship",
             "course_code": "",
             "duration": "",
             "aps": "30",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "NSC Degree with English 4, Mathematics 4 Physical Science 4 and Life Sciences 4 (Choices 1 to 3 only) APS value is not provided in the source document. CAO Code: KN-W-BMS."
+            "rawRequirements": "NSC Degree with English 4, Mathematics 4 Physical Science 4 and Life Sciences 4 (Choices 1 to 3 only) APS value is not provided in the source document. CAO Code: KN-W-BMS.",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         },
         {
             "course_name": "B Physiotherapy",
             "course_code": "",
             "duration": "",
             "aps": "30",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Agricultural Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Life Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "NSC-Deg with Engl and LO and Maths 4 and Agric Sci or Life Sci or Phys Sci 4 APS Range: 48-30. CAO Code: KN-W-BPH."
+            "rawRequirements": "NSC-Deg with Engl and LO and Maths 4 and Agric Sci or Life Sci or Phys Sci 4 APS Range: 48-30. CAO Code: KN-W-BPH.",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         },
         {
             "course_name": "Bachelor of Speech-Language Therapy",
             "course_code": "",
             "duration": "",
             "aps": "30",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "3",
+                    "percentage": "40"
+                },
+                [
+                    {
+                        "subject": "Life Sciences",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "NSC-Deg with Engl and LO 4 and Maths and Life Sci or Phy Sci 3 (Choices 1 to 3 only) APS Range: 48-30. CAO Code: KN-W-BPB."
+            "rawRequirements": "NSC-Deg with Engl and LO 4 and Maths and Life Sci or Phy Sci 3 (Choices 1 to 3 only) APS Range: 48-30. CAO Code: KN-W-BPB.",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         },
         {
             "course_name": "B Medicine & B Surgery",
             "course_code": "",
             "duration": "",
             "aps": "",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Life Sciences",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "NSC-Deg with Engl, Life Sci, Maths and Phys Sci 5 and LO4 (with at least 65% aggregate) APS not applicable for this programme. CAO Code: KN-M-MBC."
+            "rawRequirements": "NSC-Deg with Engl, Life Sci, Maths and Phys Sci 5 and LO4 (with at least 65% aggregate) APS not applicable for this programme. CAO Code: KN-M-MBC.",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf",
+            "nsc_average": 65
         },
         {
             "course_name": "B Sport Science",
             "course_code": "",
             "duration": "",
             "aps": "30",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "NSC-Deg with Engl and LO 4 and Maths/Maths Lit 3 APS Range: 48-30. CAO Code: KN-W-BRT."
+            "rawRequirements": "NSC-Deg with Engl and LO 4 and Maths/Maths Lit 3 APS Range: 48-30. CAO Code: KN-W-BRT.",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         },
         {
             "course_name": "B Science Dietetics and Human Nutrition",
             "course_code": "",
             "duration": "",
             "aps": "28",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Agricultural Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Life Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "NSC-Deg with Engl and LO 4 and Maths 4 and Agric Sci or Life Sci or Phys Sci 4 APS Range: 48-28. CAO Code: KN-P-BSD."
+            "rawRequirements": "NSC-Deg with Engl and LO 4 and Maths 4 and Agric Sci or Life Sci or Phys Sci 4 APS Range: 48-28. CAO Code: KN-P-BSD.",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         },
         {
             "course_name": "B Pharmacy",
             "course_code": "",
             "duration": "",
             "aps": "33",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "NSC-Deg with Engl, Life Sci, LO, Maths and Phys Sci 4 (Choices 1 to 3 only) APS Range: 48-33. CAO Code: KN-W-BPR."
+            "rawRequirements": "NSC-Deg with Engl, Life Sci, LO, Maths and Phys Sci 4 (Choices 1 to 3 only) APS Range: 48-33. CAO Code: KN-W-BPR.",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         },
         {
             "course_name": "B Optometry",
             "course_code": "",
             "duration": "",
             "aps": "33",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "NSC-Deg with Engl, LO, Maths and Life Sci and Phys Sci 4 (Choices 1 to 3 only) APS Range: 48-33. CAO Code: KN-W-BOP."
+            "rawRequirements": "NSC-Deg with Engl, LO, Maths and Life Sci and Phys Sci 4 (Choices 1 to 3 only) APS Range: 48-33. CAO Code: KN-W-BOP.",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         },
         {
             "course_name": "B Occupational Therapy",
             "course_code": "",
             "duration": "",
             "aps": "30",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "3",
+                    "percentage": "40"
+                },
+                [
+                    {
+                        "subject": "Life Sciences",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "NSC-Deg with Engl and LO 4 and Maths 3 and Life Sci or Phys Sci 3 (Choices 1 to 3 only) APS Range: 48-30. CAO Code: KN-W-BOT."
+            "rawRequirements": "NSC-Deg with Engl and LO 4 and Maths 3 and Life Sci or Phys Sci 3 (Choices 1 to 3 only) APS Range: 48-30. CAO Code: KN-W-BOT.",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         },
         {
             "course_name": "B Dental Therapy",
             "course_code": "",
             "duration": "",
             "aps": "30",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Sciences",
+                    "level": "3",
+                    "percentage": "40"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "3",
+                    "percentage": "40"
+                }
+            ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "NSC Deg with Engl and LO 4 and Life Sci and Maths 3 (Choices 1 to 3 only) APS Range: 48-30. CAO Code: KN-W-BDT."
+            "rawRequirements": "NSC Deg with Engl and LO 4 and Life Sci and Maths 3 (Choices 1 to 3 only) APS Range: 48-30. CAO Code: KN-W-BDT.",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         },
         {
             "course_name": "Bachelor of Audiology",
             "course_code": "",
             "duration": "",
             "aps": "30",
-            "required_subjects": [],
+            "required_subjects": [
+                {
+                    "subject": "English",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Orientation",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "3",
+                    "percentage": "40"
+                },
+                [
+                    {
+                        "subject": "Life Sciences",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ]
+            ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "NSC-Deg with Engl and LO 4 and Maths and Life Sci or Phy Sci 3 (Choices 1 to 3 only) APS Range: 48-30. CAO Code: KN-W-BPA."
+            "rawRequirements": "NSC-Deg with Engl and LO 4 and Maths and Life Sci or Phy Sci 3 (Choices 1 to 3 only) APS Range: 48-30. CAO Code: KN-W-BPA.",
+            "source_url": "https://applications.ukzn.ac.za/wp-content/uploads/2026/11/Undergrad-2027-Final-V1.pdf"
         }
     ]
 }
