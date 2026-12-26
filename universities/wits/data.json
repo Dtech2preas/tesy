@@ -541,7 +541,10 @@
                 }
             ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "English Home Language OR First Additional Language 5(60%+), Mathematics 5(60%+), Life Sciences AND/OR Physical Sciences 5(60%+) When applying to the Faculty of Health Sciences, your selection will not be based solely on your school leaving results. A Composite Index (CI) is calculated with 60% from your academic results (five subjects) and 40% from your National Benchmark Test (NBT) scores. The academic score includes English, Mathematics, Physical Sciences or Life Sciences, and the best two other subjects. For Dental Science, both Physical Sciences and Life Sciences are required All Faculty of Health Sciences applicants, except those applying to the Graduate Entry Medical Programme (GEMP) or the Graduate Entry Physiotherapy Programme (GEPP), those who are in their final year of a degree and those who have already completed a degree, must write the NBT by 18 August before being considered for admission."
+            "rawRequirements": "English Home Language OR First Additional Language 5(60%+), Mathematics 5(60%+), Life Sciences AND/OR Physical Sciences 5(60%+) When applying to the Faculty of Health Sciences, your selection will not be based solely on your school leaving results. A Composite Index (CI) is calculated with 60% from your academic results (five subjects) and 40% from your National Benchmark Test (NBT) scores. The academic score includes English, Mathematics, Physical Sciences or Life Sciences, and the best two other subjects. For Dental Science, both Physical Sciences and Life Sciences are required All Faculty of Health Sciences applicants, except those applying to the Graduate Entry Medical Programme (GEMP) or the Graduate Entry Physiotherapy Programme (GEPP), those who are in their final year of a degree and those who have already completed a degree, must write the NBT by 18 August before being considered for admission.",
+            "admission_notes": [
+                "Wits Health Sciences selects using a Composite Index (Matric subjects + NBT) rather than a published APS cutoff."
+            ]
         },
         {
             "course_name": "Bachelor of Clinical Medical Practice (BCMP)",
@@ -578,7 +581,10 @@
                 }
             ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "English Home Language or First Additional Language: Level 4, Mathematics: Level 4, Life Sciences: Level 7, Physical Sciences: Level 4. All Faculty of Health Sciences applicants must write the NBT by 17 August 2026 for early feedback on their application. Results from online NBT's will not be considered. Refer to Page 75 for more information on the NBT or refer to: www.nbt.ac.za. Only subject levels are provided, not an overall APS score."
+            "rawRequirements": "English Home Language or First Additional Language: Level 4, Mathematics: Level 4, Life Sciences: Level 7, Physical Sciences: Level 4. All Faculty of Health Sciences applicants must write the NBT by 17 August 2026 for early feedback on their application. Results from online NBT's will not be considered. Refer to Page 75 for more information on the NBT or refer to: www.nbt.ac.za. Only subject levels are provided, not an overall APS score.",
+            "admission_notes": [
+                "Wits Health Sciences selects using a Composite Index (Matric subjects + NBT) rather than a published APS cutoff."
+            ]
         },
         {
             "course_name": "Bachelor of Medicine and Bachelor of Surgery (MBBCh)",
@@ -615,7 +621,10 @@
                 }
             ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "English Home Language or First Additional Language: Level 5, Mathematics: Level 5, Life Sciences: Level 5, Physical Sciences: Level 5. There are two entry points into the MBBCh: first year, for applicants currently in Grade 12, and third year, for applicants who have completed a relevant degree (GEMP). All Faculty of Health Sciences applicants must write the NBT by 17 August 2026 for early feedback on their application. Results from online NBT's will not be considered. Refer to Page 75 for more information on the NBT or refer to: www.nbt.ac.za. Only subject levels are provided, not an overall APS score."
+            "rawRequirements": "English Home Language or First Additional Language: Level 5, Mathematics: Level 5, Life Sciences: Level 5, Physical Sciences: Level 5. There are two entry points into the MBBCh: first year, for applicants currently in Grade 12, and third year, for applicants who have completed a relevant degree (GEMP). All Faculty of Health Sciences applicants must write the NBT by 17 August 2026 for early feedback on their application. Results from online NBT's will not be considered. Refer to Page 75 for more information on the NBT or refer to: www.nbt.ac.za. Only subject levels are provided, not an overall APS score.",
+            "admission_notes": [
+                "Wits Health Sciences selects using a Composite Index (Matric subjects + NBT) rather than a published APS cutoff."
+            ]
         },
         {
             "course_name": "Bachelor of Dental Science (BDS)",
@@ -652,7 +661,10 @@
                 }
             ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "English Home Language or First Additional Language: Level 5, Mathematics: Level 5, Life Sciences: Level 5, Physical Sciences: Level 5. All applicants must spend time observing specific procedures as performed by a Dentist/Dental Therapist/Oral Hygienist to gain insight into the profession. Applicants must complete a job shadowing certificate of attendance (minimum 16 hours). Only observation hours completed between 1 July 2025 and 31 July 2026 will be accepted. Please download the form from: www.wits.ac.za/undergraduate/apply-to-wits/additional-requirements/ under Additional Requirements. Applicants who fail to submit a certificate of attendance will not be considered for admission. All Faculty of Health Sciences applicants must write the NBT by 17 August 2026 for early feedback on their application. Results from online NBT's will not be considered. Refer to Page 75 for more information on the NBT or refer to: www.nbt.ac.za. Only subject levels are provided, not an overall APS score."
+            "rawRequirements": "English Home Language or First Additional Language: Level 5, Mathematics: Level 5, Life Sciences: Level 5, Physical Sciences: Level 5. All applicants must spend time observing specific procedures as performed by a Dentist/Dental Therapist/Oral Hygienist to gain insight into the profession. Applicants must complete a job shadowing certificate of attendance (minimum 16 hours). Only observation hours completed between 1 July 2025 and 31 July 2026 will be accepted. Please download the form from: www.wits.ac.za/undergraduate/apply-to-wits/additional-requirements/ under Additional Requirements. Applicants who fail to submit a certificate of attendance will not be considered for admission. All Faculty of Health Sciences applicants must write the NBT by 17 August 2026 for early feedback on their application. Results from online NBT's will not be considered. Refer to Page 75 for more information on the NBT or refer to: www.nbt.ac.za. Only subject levels are provided, not an overall APS score.",
+            "admission_notes": [
+                "Wits Health Sciences selects using a Composite Index (Matric subjects + NBT) rather than a published APS cutoff."
+            ]
         },
         {
             "course_name": "Bachelor of Oral Health Sciences (BOHS)",
@@ -689,7 +701,10 @@
                 }
             ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "English Home Language or First Additional Language: Level 4, Mathematics: Level 4, Life Sciences: Level 7, Physical Sciences: Level 4. All applicants to Bachelor of Dental Science and Bachelor of Oral Health Sciences must spend time observing specific procedures as performed by a Dentist/Dental Therapist/Oral Hygienist to gain insight into the profession. Applicants must complete a job shadowing certificate of attendance (minimum 16 hours). Only observation hours completed between 1 July 2025 and 31 July 2026 will be accepted. Please download the form from: www.wits.ac.za/undergraduate/apply-to-wits/additional-requirements/ under Additional Requirements. Applicants who fail to submit a certificate of attendance will not be considered for admission. All Faculty of Health Sciences applicants must write the NBT by 17 August 2026 for early feedback on their application. Results from online NBT's will not be considered. Refer to Page 75 for more information on the NBT or refer to: www.nbt.ac.za. Only subject levels are provided, not an overall APS score."
+            "rawRequirements": "English Home Language or First Additional Language: Level 4, Mathematics: Level 4, Life Sciences: Level 7, Physical Sciences: Level 4. All applicants to Bachelor of Dental Science and Bachelor of Oral Health Sciences must spend time observing specific procedures as performed by a Dentist/Dental Therapist/Oral Hygienist to gain insight into the profession. Applicants must complete a job shadowing certificate of attendance (minimum 16 hours). Only observation hours completed between 1 July 2025 and 31 July 2026 will be accepted. Please download the form from: www.wits.ac.za/undergraduate/apply-to-wits/additional-requirements/ under Additional Requirements. Applicants who fail to submit a certificate of attendance will not be considered for admission. All Faculty of Health Sciences applicants must write the NBT by 17 August 2026 for early feedback on their application. Results from online NBT's will not be considered. Refer to Page 75 for more information on the NBT or refer to: www.nbt.ac.za. Only subject levels are provided, not an overall APS score.",
+            "admission_notes": [
+                "Wits Health Sciences selects using a Composite Index (Matric subjects + NBT) rather than a published APS cutoff."
+            ]
         },
         {
             "course_name": "Bachelor of Nursing (BNurs)",
@@ -726,7 +741,10 @@
                 }
             ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "English Home Language or First Additional Language: Level 4, Mathematics: Level 4, Life Sciences: Level 4, Physical Sciences: Level 4. All Faculty of Health Sciences applicants must write the NBT by 17 August 2026 for early feedback on their application. Results from online NBT's will not be considered. Refer to Page 75 for more information on the NBT or refer to: www.nbt.ac.za. Only subject levels are provided, not an overall APS score."
+            "rawRequirements": "English Home Language or First Additional Language: Level 4, Mathematics: Level 4, Life Sciences: Level 4, Physical Sciences: Level 4. All Faculty of Health Sciences applicants must write the NBT by 17 August 2026 for early feedback on their application. Results from online NBT's will not be considered. Refer to Page 75 for more information on the NBT or refer to: www.nbt.ac.za. Only subject levels are provided, not an overall APS score.",
+            "admission_notes": [
+                "Wits Health Sciences selects using a Composite Index (Matric subjects + NBT) rather than a published APS cutoff."
+            ]
         },
         {
             "course_name": "Bachelor of Pharmacy (BPharm)",
@@ -763,7 +781,10 @@
                 }
             ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "English Home Language or First Additional Language: Level 5, Mathematics: Level 5, Life Sciences: Level 5, Physical Sciences: Level 5. All Faculty of Health Sciences applicants must write the NBT by 17 August 2026 for early feedback on their application. Results from online NBT's will not be considered. Refer to Page 75 for more information on the NBT or refer to: www.nbt.ac.za. Only subject levels are provided, not an overall APS score."
+            "rawRequirements": "English Home Language or First Additional Language: Level 5, Mathematics: Level 5, Life Sciences: Level 5, Physical Sciences: Level 5. All Faculty of Health Sciences applicants must write the NBT by 17 August 2026 for early feedback on their application. Results from online NBT's will not be considered. Refer to Page 75 for more information on the NBT or refer to: www.nbt.ac.za. Only subject levels are provided, not an overall APS score.",
+            "admission_notes": [
+                "Wits Health Sciences selects using a Composite Index (Matric subjects + NBT) rather than a published APS cutoff."
+            ]
         },
         {
             "course_name": "Bachelor of Science in Occupational Therapy (BSc (OT))",
@@ -800,7 +821,10 @@
                 }
             ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "English Home Language or First Additional Language: Level 4, Mathematics: Level 4, Life Sciences: Level 4, Physical Sciences: Level 4. All applicants to BSc Occupational Therapy must spend time observing an Occupational Therapist to gain insight into the profession. Applicants must complete a job shadowing certificate of attendance (minimum 16 hours). Only observation hours completed between 1 July 2025 and 31 July 2026 will be accepted. Please download the form from: www.wits.ac.za/undergraduate/apply-to-wits/additional-requirements/ under Additional Requirements. Applicants who fail to submit a certificate of attendance will not be considered for admission. All Faculty of Health Sciences applicants must write the NBT by 17 August 2026 for early feedback on their application. Results from online NBT's will not be considered. Refer to Page 75 for more information on the NBT or refer to: www.nbt.ac.za. Only subject levels are provided, not an overall APS score."
+            "rawRequirements": "English Home Language or First Additional Language: Level 4, Mathematics: Level 4, Life Sciences: Level 4, Physical Sciences: Level 4. All applicants to BSc Occupational Therapy must spend time observing an Occupational Therapist to gain insight into the profession. Applicants must complete a job shadowing certificate of attendance (minimum 16 hours). Only observation hours completed between 1 July 2025 and 31 July 2026 will be accepted. Please download the form from: www.wits.ac.za/undergraduate/apply-to-wits/additional-requirements/ under Additional Requirements. Applicants who fail to submit a certificate of attendance will not be considered for admission. All Faculty of Health Sciences applicants must write the NBT by 17 August 2026 for early feedback on their application. Results from online NBT's will not be considered. Refer to Page 75 for more information on the NBT or refer to: www.nbt.ac.za. Only subject levels are provided, not an overall APS score.",
+            "admission_notes": [
+                "Wits Health Sciences selects using a Composite Index (Matric subjects + NBT) rather than a published APS cutoff."
+            ]
         },
         {
             "course_name": "Bachelor of Science in Physiotherapy (BSc Physiotherapy)",
@@ -837,7 +861,10 @@
                 }
             ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "English Home Language or First Additional Language: Level 5, Mathematics: Level 5, Life Sciences: Level 5, Physical Sciences: Level 5. All applicants to BSc Physiotherapy must spend time observing a Physiotherapist to gain insight into the profession. Applicants must complete a job shadowing certificate of attendance (minimum 16 hours). Only observation hours completed between 1 July 2025 and 31 July 2026 will be accepted. Please download the form from: www.wits.ac.za/undergraduate/apply-to-wits/additional-requirements/ under Additional Requirements. Applicants who fail to submit a certificate of attendance will not be considered for admission. All Faculty of Health Sciences applicants must write the NBT by 17 August 2026 for early feedback on their application. Results from online NBT's will not be considered. Refer to Page 75 for more information on the NBT or refer to: www.nbt.ac.za. Only subject levels are provided, not an overall APS score."
+            "rawRequirements": "English Home Language or First Additional Language: Level 5, Mathematics: Level 5, Life Sciences: Level 5, Physical Sciences: Level 5. All applicants to BSc Physiotherapy must spend time observing a Physiotherapist to gain insight into the profession. Applicants must complete a job shadowing certificate of attendance (minimum 16 hours). Only observation hours completed between 1 July 2025 and 31 July 2026 will be accepted. Please download the form from: www.wits.ac.za/undergraduate/apply-to-wits/additional-requirements/ under Additional Requirements. Applicants who fail to submit a certificate of attendance will not be considered for admission. All Faculty of Health Sciences applicants must write the NBT by 17 August 2026 for early feedback on their application. Results from online NBT's will not be considered. Refer to Page 75 for more information on the NBT or refer to: www.nbt.ac.za. Only subject levels are provided, not an overall APS score.",
+            "admission_notes": [
+                "Wits Health Sciences selects using a Composite Index (Matric subjects + NBT) rather than a published APS cutoff."
+            ]
         },
         {
             "course_name": "Bachelor of Health Sciences: (BHSci) Biomedical Sciences, Biokinetics, Health Systems Sciences",
@@ -876,7 +903,10 @@
                 ]
             ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "English Home Language or First Additional Language: Level 5, Mathematics: Level 5, Life Sciences AND/OR Physical Sciences: Level 5. All Faculty of Health Sciences applicants must write the NBT by 17 August 2026 for early feedback on their application. Results from online NBT's will not be considered. Refer to Page 75 for more information on the NBT or refer to: www.nbt.ac.za. Only subject levels are provided, not an overall APS score."
+            "rawRequirements": "English Home Language or First Additional Language: Level 5, Mathematics: Level 5, Life Sciences AND/OR Physical Sciences: Level 5. All Faculty of Health Sciences applicants must write the NBT by 17 August 2026 for early feedback on their application. Results from online NBT's will not be considered. Refer to Page 75 for more information on the NBT or refer to: www.nbt.ac.za. Only subject levels are provided, not an overall APS score.",
+            "admission_notes": [
+                "Wits Health Sciences selects using a Composite Index (Matric subjects + NBT) rather than a published APS cutoff."
+            ]
         }
     ],
     "Faculty of Humanities": [
@@ -2452,7 +2482,10 @@
                 ]
             ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "English Home Language or First Additional Language: 4 Subject to assessment criteria as determined by the School of Law and place availability. Wits students who have completed a BA Law or BCom Law are eligible to apply for the two-year LLB."
+            "rawRequirements": "English Home Language or First Additional Language: 4 Subject to assessment criteria as determined by the School of Law and place availability. Wits students who have completed a BA Law or BCom Law are eligible to apply for the two-year LLB.",
+            "admission_notes": [
+                "Graduate-entry programme: selection is based on a completed prior degree, not an NSC APS cutoff."
+            ]
         },
         {
             "course_name": "Bachelor of Commerce (BCom) in the field of Accounting",
@@ -2523,7 +2556,10 @@
                 ]
             ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "English Home Language or First Additional Language: 4 Subject to assessment criteria as determined by the School of Law and place availability. Applicants who have completed an undergraduate degree at an institution other than Wits may be required to apply for the three-year LLB programme. Wits students who have completed an undergraduate degree without Law majors are also required to apply for the three-year LLB. Applicants must have obtained an average of at least 65% for the final year of their undergraduate degree."
+            "rawRequirements": "English Home Language or First Additional Language: 4 Subject to assessment criteria as determined by the School of Law and place availability. Applicants who have completed an undergraduate degree at an institution other than Wits may be required to apply for the three-year LLB programme. Wits students who have completed an undergraduate degree without Law majors are also required to apply for the three-year LLB. Applicants must have obtained an average of at least 65% for the final year of their undergraduate degree.",
+            "admission_notes": [
+                "Graduate-entry programme: selection is based on a completed prior degree, not an NSC APS cutoff."
+            ]
         },
         {
             "course_name": "Bachelor of Commerce (BCom) in the fields of: General, Politics, Philosophy and Economics, Information Systems",

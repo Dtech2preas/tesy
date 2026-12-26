@@ -1,6 +1,9 @@
 import { checkSubjectMatch, isGarbage, isAdditionalSubject, getAdditionalSubjectCount, levelToMinPercent, getMinForRequirement } from './engine_utils.js';
 
 export function calculateStandardLikelihood(course, userMarks, userAps, userFps, helperData) {
+    if (course.manual_review) {
+        return { likelihood: 0, status: "manual-review", reason: course.manual_review, breakdown: [] };
+    }
     let hardFailReason = null;
     let usedSubjects = new Set();
     let additionalRequirements = [];

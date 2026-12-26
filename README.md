@@ -1,6 +1,6 @@
 # D-TECH University Eligibility Checker
 
-A client-side web application (also packaged as an offline Android WebView app) for calculating South African NSC APS/FPS scores and checking course eligibility across 16+ South African universities.
+A client-side web application (also packaged as an offline Android WebView app) for calculating South African NSC APS/FPS scores and checking course eligibility across all 26 South African public universities.
 
 ## Project Structure
 
@@ -43,9 +43,10 @@ A client-side web application (also packaged as an offline Android WebView app) 
   ```bash
   npm run generate:pages
   ```
-- **Run eligibility tests & schema validation:**
+- **Run eligibility tests, unit tests & schema validation:**
   ```bash
   npm test
+  npm run test:units
   npm run validate
   ```
 - **Manual fallback for missing/incomplete university data:**

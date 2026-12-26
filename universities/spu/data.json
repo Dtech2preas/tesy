@@ -1,0 +1,294 @@
+{
+    "School of Natural and Applied Sciences": [
+        {
+            "course_name": "Bachelor of Science (BSc)",
+            "duration": "3",
+            "aps": "30",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Life Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "admission_notes": [
+                "SPU uses a modified 8-point APS scale with bonus points for Maths/Home Languages and capped LO. Confirm your exact SPU APS on the official portal."
+            ],
+            "source_url": "https://www.spu.ac.za/index.php/how-to-apply/"
+        },
+        {
+            "course_name": "Bachelor of Science in Data Science",
+            "duration": "3",
+            "aps": "30",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                }
+            ],
+            "admission_notes": [
+                "Confirm exact stream prerequisites in the official SPU undergraduate prospectus."
+            ],
+            "source_url": "https://www.spu.ac.za/index.php/how-to-apply/"
+        },
+        {
+            "course_name": "Diploma in ICT in Applications Development",
+            "duration": "3",
+            "aps": "25",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "source_url": "https://www.spu.ac.za/index.php/how-to-apply/"
+        }
+    ],
+    "School of Education": [
+        {
+            "course_name": "Bachelor of Education (Foundation Phase)",
+            "duration": "4",
+            "aps": "30",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "source_url": "https://www.spu.ac.za/index.php/how-to-apply/"
+        },
+        {
+            "course_name": "Bachelor of Education (Intermediate Phase)",
+            "duration": "4",
+            "aps": "30",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "source_url": "https://www.spu.ac.za/index.php/how-to-apply/"
+        },
+        {
+            "course_name": "Bachelor of Education (Senior and FET Phase)",
+            "duration": "4",
+            "aps": "30",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "admission_notes": [
+                "Teaching-subject prerequisites apply based on chosen specialisation."
+            ],
+            "source_url": "https://www.spu.ac.za/index.php/how-to-apply/"
+        }
+    ],
+    "School of Economic and Management Sciences": [
+        {
+            "course_name": "Bachelor of Commerce in Accounting",
+            "duration": "3",
+            "aps": "30",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "source_url": "https://www.spu.ac.za/index.php/how-to-apply/"
+        },
+        {
+            "course_name": "Bachelor of Commerce in Economics",
+            "duration": "3",
+            "aps": "30",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "source_url": "https://www.spu.ac.za/index.php/how-to-apply/"
+        }
+    ],
+    "School of Humanities": [
+        {
+            "course_name": "Bachelor of Arts (BA)",
+            "duration": "3",
+            "aps": "30",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "2",
+                        "percentage": "30"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ]
+            ],
+            "admission_notes": [
+                "Specific majors (e.g. Economics, Geography) require Level 4 in that subject."
+            ],
+            "source_url": "https://www.spu.ac.za/index.php/how-to-apply/"
+        }
+    ]
+}

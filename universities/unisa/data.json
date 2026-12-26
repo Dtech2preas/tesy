@@ -1,0 +1,183 @@
+{
+    "College of Economic and Management Sciences": [
+        {
+            "course_name": "Bachelor of Commerce (BCom)",
+            "duration": "3",
+            "aps": "21",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "admission_notes": [
+                "UNISA counts best 6 non-LO 20-credit subjects (max 42). Verify major-specific maths requirements on unisa.ac.za."
+            ],
+            "source_url": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission"
+        },
+        {
+            "course_name": "Bachelor of Accounting Sciences (BCompt)",
+            "duration": "3",
+            "aps": "21",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "source_url": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission"
+        }
+    ],
+    "College of Human Sciences": [
+        {
+            "course_name": "Bachelor of Arts (BA)",
+            "duration": "3",
+            "aps": "20",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "source_url": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission"
+        }
+    ],
+    "College of Science, Engineering and Technology": [
+        {
+            "course_name": "Bachelor of Science (BSc)",
+            "duration": "3",
+            "aps": "20",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "admission_notes": [
+                "Some BSc majors require Mathematics Level 5 and Physical/Life Sciences."
+            ],
+            "source_url": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission"
+        }
+    ],
+    "College of Law": [
+        {
+            "course_name": "Bachelor of Laws (LLB)",
+            "duration": "4",
+            "aps": "28",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "admission_notes": [
+                "Minimum APS 28 excluding LO, plus NSC degree endorsement."
+            ],
+            "source_url": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission"
+        },
+        {
+            "course_name": "Higher Certificate in Law",
+            "duration": "1",
+            "aps": "15",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ]
+            ],
+            "source_url": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission"
+        }
+    ],
+    "College of Education": [
+        {
+            "course_name": "Bachelor of Education (BEd)",
+            "duration": "4",
+            "aps": "23",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "source_url": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission"
+        }
+    ]
+}

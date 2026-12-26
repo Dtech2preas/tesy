@@ -1202,17 +1202,37 @@
         {
             "course_name": "Bachelor of Science in Food Management",
             "course_code": "",
-            "duration": "",
-            "aps": "",
+            "duration": "4",
+            "aps": "32",
             "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
                 {
-                    "subject": "Options",
-                    "level": "1",
-                    "percentage": "0"
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "5",
+                    "percentage": "60"
                 }
             ],
             "nonAcademicRequirements": [],
-            "rawRequirements": "For the admission requirements, please refer to the table in the Natural and Agricultural Sciences undergraduate faculty brochure. This is an interfaculty degree programme, jointly presented by Food Science (Faculty of Natural and Agricultural Sciences) and Human Nutrition (Faculty of Health Sciences). Options: 1. Nutritional Science 2. Culinary Science."
+            "rawRequirements": "For the admission requirements, please refer to the table in the Natural and Agricultural Sciences undergraduate faculty brochure. This is an interfaculty degree programme, jointly presented by Food Science (Faculty of Natural and Agricultural Sciences) and Human Nutrition (Faculty of Health Sciences). Options: 1. Nutritional Science 2. Culinary Science.",
+            "admission_notes": [
+                "Interfaculty programme (Culinary Science or Nutritional Science). Both options require APS 32 and Level 5 in English, Mathematics, and Physical Sciences."
+            ]
         }
     ],
     "Faculty of Humanities": [

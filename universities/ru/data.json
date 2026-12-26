@@ -1,0 +1,255 @@
+{
+    "Faculty of Humanities": [
+        {
+            "course_name": "Bachelor of Arts (BA)",
+            "duration": "3",
+            "aps": "34",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "65"
+                    }
+                ]
+            ],
+            "admission_notes": [
+                "Rhodes APS = sum of best 6 non-LO subject percentages divided by 10 (max 60). Dean's discretion / Extended Studies range: 34–44; provisional offer: 45+.",
+                "Minimum 50% (Level 4) in Life Orientation required."
+            ],
+            "source_url": "https://www.ru.ac.za/admissiongateway/"
+        },
+        {
+            "course_name": "Bachelor of Social Science (BSocSci)",
+            "duration": "3",
+            "aps": "34",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "65"
+                    }
+                ]
+            ],
+            "admission_notes": [
+                "Dean's discretion range: 34–44; provisional offer: 45+. Minimum 50% in Life Orientation."
+            ],
+            "source_url": "https://www.ru.ac.za/admissiongateway/"
+        },
+        {
+            "course_name": "Bachelor of Journalism and Media Studies (BJourn)",
+            "duration": "4",
+            "aps": "34",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "65"
+                    }
+                ]
+            ],
+            "admission_notes": [
+                "Dean's discretion range: 34–44; provisional offer: 45+."
+            ],
+            "source_url": "https://www.ru.ac.za/admissiongateway/"
+        }
+    ],
+    "Faculty of Commerce": [
+        {
+            "course_name": "Bachelor of Commerce (BCom)",
+            "duration": "3",
+            "aps": "34",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "admission_notes": [
+                "Dean's discretion range: 34–39; provisional offer: 40+."
+            ],
+            "source_url": "https://www.ru.ac.za/admissiongateway/"
+        }
+    ],
+    "Faculty of Science": [
+        {
+            "course_name": "Bachelor of Science (BSc)",
+            "duration": "3",
+            "aps": "39",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "65"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "Life Sciences",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "admission_notes": [
+                "Dean's discretion range: 39–44; provisional offer: 45+."
+            ],
+            "source_url": "https://www.ru.ac.za/admissiongateway/"
+        }
+    ],
+    "Faculty of Law": [
+        {
+            "course_name": "Bachelor of Laws (LLB)",
+            "duration": "4",
+            "aps": "40",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "6",
+                        "percentage": "70"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "admission_notes": [
+                "Dean's discretion range: 40–44; provisional offer: 45+."
+            ],
+            "source_url": "https://www.ru.ac.za/admissiongateway/"
+        }
+    ],
+    "Faculty of Pharmacy": [
+        {
+            "course_name": "Bachelor of Pharmacy (BPharm)",
+            "duration": "4",
+            "aps": "45",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "5",
+                    "percentage": "60"
+                }
+            ],
+            "admission_notes": [
+                "Highly competitive selection. NBTs / institutional Maths assessment may be required."
+            ],
+            "source_url": "https://www.ru.ac.za/admissiongateway/"
+        }
+    ],
+    "Faculty of Education": [
+        {
+            "course_name": "Bachelor of Education (BEd)",
+            "duration": "4",
+            "aps": "39",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "admission_notes": [
+                "Verify phase-specific teaching subject requirements with Rhodes University."
+            ],
+            "source_url": "https://www.ru.ac.za/admissiongateway/"
+        }
+    ]
+}

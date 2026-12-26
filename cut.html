@@ -5,16 +5,28 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Central University of Technology (CUT) - Eligibility</title>
     <link rel="stylesheet" href="./core/styles.css">
+    <script src="./core/theme.js"></script>
     <script src="./core/html2pdf.bundle.min.js"></script>
 </head>
 <body>
 
     <div class="hero-header fade-in">
+        <button type="button" class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle dark mode">&#127769; Dark</button>
         <h1 style="font-size: 1.3rem; margin-bottom: 8px;">Central University of Technology (CUT)</h1>
-        <a href="index.html" class="btn btn-outline" style="font-size: 0.82rem; padding: 6px 12px;">
-            <svg class="icon" viewBox="0 0 24 24"><path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/></svg>
-            Back to Dashboard
-        </a>
+        <div class="header-actions">
+            <a href="index.html" class="btn btn-outline" style="font-size: 0.82rem; padding: 6px 12px;">
+                <svg class="icon" viewBox="0 0 24 24"><path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/></svg>
+                Back to Dashboard
+            </a>
+        </div>
+    </div>
+
+    <div class="card apply-banner slide-up">
+        <div class="apply-banner-info">
+            <strong>Official Applications</strong>
+            <div class="closing-date">Closing date: 30 September 2026 (2027 intake)</div>
+        </div>
+        <a href="https://www.cut.ac.za/application-process" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="font-size: 0.82rem; padding: 7px 14px;">Apply Now &#8599;</a>
     </div>
 
     <div id="user-info" class="card hidden slide-up" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 15px;">

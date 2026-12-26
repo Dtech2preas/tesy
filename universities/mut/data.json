@@ -1,0 +1,313 @@
+{
+    "Faculty of Engineering": [
+        {
+            "course_name": "Diploma in Chemical Engineering",
+            "duration": "3",
+            "aps": "25",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "admission_notes": [
+                "MUT uses an 8-point scale (90–100% = 8, down to 40–49% = 3) excluding Life Orientation. Apply via CAO."
+            ],
+            "source_url": "https://www.mut.ac.za"
+        },
+        {
+            "course_name": "Diploma in Civil Engineering",
+            "duration": "3",
+            "aps": "25",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "source_url": "https://www.mut.ac.za"
+        },
+        {
+            "course_name": "Diploma in Electrical Engineering",
+            "duration": "3",
+            "aps": "25",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "source_url": "https://www.mut.ac.za"
+        },
+        {
+            "course_name": "Diploma in Mechanical Engineering",
+            "duration": "3",
+            "aps": "25",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "source_url": "https://www.mut.ac.za"
+        },
+        {
+            "course_name": "Diploma in Building",
+            "duration": "3",
+            "aps": "25",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "source_url": "https://www.mut.ac.za"
+        },
+        {
+            "course_name": "Diploma in Surveying",
+            "duration": "3",
+            "aps": "25",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "source_url": "https://www.mut.ac.za"
+        }
+    ],
+    "Faculty of Natural Sciences": [
+        {
+            "course_name": "Diploma in Information Technology",
+            "duration": "3",
+            "aps": "25",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "source_url": "https://www.mut.ac.za"
+        }
+    ],
+    "Faculty of Management Sciences": [
+        {
+            "course_name": "Diploma in Accounting",
+            "duration": "3",
+            "aps": "25",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Accounting",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "6",
+                        "percentage": "70"
+                    }
+                ]
+            ],
+            "source_url": "https://www.mut.ac.za"
+        },
+        {
+            "course_name": "Diploma in Human Resource Management",
+            "duration": "3",
+            "aps": "25",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "source_url": "https://www.mut.ac.za"
+        },
+        {
+            "course_name": "Diploma in Public Management",
+            "duration": "3",
+            "aps": "25",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "source_url": "https://www.mut.ac.za"
+        },
+        {
+            "course_name": "Diploma in Marketing",
+            "duration": "3",
+            "aps": "25",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "source_url": "https://www.mut.ac.za"
+        }
+    ]
+}

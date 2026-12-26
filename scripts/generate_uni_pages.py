@@ -1,4 +1,9 @@
+import json
 import os
+
+ROOT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+with open(os.path.join(ROOT_DIR, "core", "university_meta.json"), "r", encoding="utf-8") as _f:
+    UNIVERSITY_META = json.load(_f)
 
 universities = [
     {"id": "stellenbosch", "name": "Stellenbosch University", "html": "stellenbosch.html"},
@@ -20,6 +25,13 @@ universities = [
     {"id": "nmu", "name": "Nelson Mandela University (NMU)", "html": "nmu.html"},
     {"id": "dut", "name": "Durban University of Technology (DUT)", "html": "dut.html"},
     {"id": "cut", "name": "Central University of Technology (CUT)", "html": "cut.html"},
+    {"id": "ru", "name": "Rhodes University (RU)", "html": "ru.html"},
+    {"id": "spu", "name": "Sol Plaatje University (SPU)", "html": "spu.html"},
+    {"id": "unizulu", "name": "University of Zululand (UNIZULU)", "html": "unizulu.html"},
+    {"id": "smu", "name": "Sefako Makgatho Health Sciences University (SMU)", "html": "smu.html"},
+    {"id": "mut", "name": "Mangosuthu University of Technology (MUT)", "html": "mut.html"},
+    {"id": "wsu", "name": "Walter Sisulu University (WSU)", "html": "wsu.html"},
+    {"id": "unisa", "name": "University of South Africa (UNISA)", "html": "unisa.html"},
 ]
 
 template = r"""<!DOCTYPE html>
@@ -29,16 +41,28 @@ template = r"""<!DOCTYPE html>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{uni_name} - Eligibility</title>
     <link rel="stylesheet" href="./core/styles.css">
+    <script src="./core/theme.js"></script>
     <script src="./core/html2pdf.bundle.min.js"></script>
 </head>
 <body>
 
     <div class="hero-header fade-in">
+        <button type="button" class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle dark mode">&#127769; Dark</button>
         <h1 style="font-size: 1.3rem; margin-bottom: 8px;">{uni_name}</h1>
-        <a href="index.html" class="btn btn-outline" style="font-size: 0.82rem; padding: 6px 12px;">
-            <svg class="icon" viewBox="0 0 24 24"><path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/></svg>
-            Back to Dashboard
-        </a>
+        <div class="header-actions">
+            <a href="index.html" class="btn btn-outline" style="font-size: 0.82rem; padding: 6px 12px;">
+                <svg class="icon" viewBox="0 0 24 24"><path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/></svg>
+                Back to Dashboard
+            </a>
+        </div>
+    </div>
+
+    <div class="card apply-banner slide-up">
+        <div class="apply-banner-info">
+            <strong>Official Applications</strong>
+            <div class="closing-date">Closing date: {closing_date}</div>
+        </div>
+        <a href="{apply_url}" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="font-size: 0.82rem; padding: 7px 14px;">Apply Now &#8599;</a>
     </div>
 
     <div id="user-info" class="card hidden slide-up" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 15px;">
@@ -425,10 +449,14 @@ template = r"""<!DOCTYPE html>
 </html>
 """
 
-ROOT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-
 for uni in universities:
+    meta = UNIVERSITY_META.get(uni['id'], {})
     out_path = os.path.join(ROOT_DIR, uni['html'])
-    with open(out_path, 'w') as f:
-        f.write(template.format(uni_name=uni['name'], uni_id=uni['id']))
+    with open(out_path, 'w', encoding='utf-8') as f:
+        f.write(template.format(
+            uni_name=uni['name'],
+            uni_id=uni['id'],
+            apply_url=meta.get('apply_url', '#'),
+            closing_date=meta.get('closing_date', 'Check official university portal'),
+        ))
     print(f"Generated {uni['html']}")

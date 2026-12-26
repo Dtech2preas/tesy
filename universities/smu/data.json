@@ -1,0 +1,238 @@
+{
+    "School of Medicine": [
+        {
+            "course_name": "Bachelor of Medicine and Bachelor of Surgery (MBChB)",
+            "duration": "6",
+            "aps": "38",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "6",
+                        "percentage": "70"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "6",
+                        "percentage": "70"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "6",
+                    "percentage": "70"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "6",
+                    "percentage": "70"
+                },
+                {
+                    "subject": "Life Sciences",
+                    "level": "6",
+                    "percentage": "70"
+                }
+            ],
+            "admission_notes": [
+                "Life Orientation Level 5 (60%+) required. Highly competitive selection."
+            ],
+            "source_url": "https://www.smu.ac.za/students/apply/"
+        }
+    ],
+    "School of Oral Health Sciences": [
+        {
+            "course_name": "Bachelor of Dental Surgery (BDS)",
+            "duration": "5",
+            "aps": "37",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "6",
+                    "percentage": "70"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "6",
+                    "percentage": "70"
+                },
+                {
+                    "subject": "Life Sciences",
+                    "level": "6",
+                    "percentage": "70"
+                }
+            ],
+            "admission_notes": [
+                "Life Orientation Level 5 required."
+            ],
+            "source_url": "https://www.smu.ac.za/students/apply/"
+        }
+    ],
+    "School of Pharmacy": [
+        {
+            "course_name": "Bachelor of Pharmacy (BPharm)",
+            "duration": "4",
+            "aps": "32",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Life Sciences",
+                    "level": "5",
+                    "percentage": "60"
+                }
+            ],
+            "admission_notes": [
+                "Life Orientation Level 4 (50%+) required."
+            ],
+            "source_url": "https://www.smu.ac.za/students/apply/"
+        }
+    ],
+    "School of Health Care Sciences": [
+        {
+            "course_name": "Bachelor of Nursing and Midwifery (BNurs)",
+            "duration": "4",
+            "aps": "26",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Sciences",
+                    "level": "5",
+                    "percentage": "60"
+                }
+            ],
+            "source_url": "https://www.smu.ac.za/students/apply/"
+        }
+    ],
+    "School of Science and Technology": [
+        {
+            "course_name": "Bachelor of Science (BSc)",
+            "duration": "3",
+            "aps": "25",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "source_url": "https://www.smu.ac.za/students/apply/"
+        },
+        {
+            "course_name": "Bachelor of Science (Extended Curriculum Programme)",
+            "duration": "4",
+            "aps": "24",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "source_url": "https://www.smu.ac.za/students/apply/"
+        }
+    ]
+}

@@ -1,8 +1,10 @@
-const CACHE_NAME = 'dtech-uni-v1';
+const CACHE_NAME = 'dtech-uni-v2';
 const APP_SHELL = [
     './',
     './index.html',
     './core/styles.css',
+    './core/theme.js',
+    './core/university_meta.json',
     './core/engine.js',
     './core/shared_calculator.js',
     './core/engine_utils.js',

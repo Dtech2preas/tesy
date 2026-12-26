@@ -1,0 +1,276 @@
+{
+    "Faculty of Medicine and Health Sciences": [
+        {
+            "course_name": "Bachelor of Medicine and Bachelor of Surgery (MBChB)",
+            "duration": "6",
+            "aps": "30",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "African Language",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Life Sciences",
+                    "level": "5",
+                    "percentage": "60"
+                }
+            ],
+            "admission_notes": [
+                "WSU calculates APS on best 6 non-LO subjects. Additional selection criteria (e.g. NBT/composite score) apply."
+            ],
+            "source_url": "https://www.wsu.ac.za/index.php/study-with-us/apply"
+        }
+    ],
+    "Faculty of Commerce and Administration": [
+        {
+            "course_name": "Bachelor of Commerce (BCom)",
+            "duration": "3",
+            "aps": "25",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "source_url": "https://www.wsu.ac.za/index.php/study-with-us/apply"
+        }
+    ],
+    "Faculty of Education": [
+        {
+            "course_name": "Bachelor of Education (BEd)",
+            "duration": "4",
+            "aps": "24",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "2",
+                        "percentage": "30"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "admission_notes": [
+                "LO is included for selected Foundation Phase tracks. Stream-specific language requirements apply."
+            ],
+            "source_url": "https://www.wsu.ac.za/index.php/study-with-us/apply"
+        }
+    ],
+    "Faculty of Natural Sciences": [
+        {
+            "course_name": "Bachelor of Science (BSc)",
+            "duration": "3",
+            "aps": "25",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "source_url": "https://www.wsu.ac.za/index.php/study-with-us/apply"
+        }
+    ],
+    "Faculty of Engineering, Built Environment and IT": [
+        {
+            "course_name": "Diploma in Civil Engineering",
+            "duration": "3",
+            "aps": "24",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "source_url": "https://www.wsu.ac.za/index.php/study-with-us/apply"
+        },
+        {
+            "course_name": "Diploma in Electrical Engineering",
+            "duration": "3",
+            "aps": "24",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "source_url": "https://www.wsu.ac.za/index.php/study-with-us/apply"
+        },
+        {
+            "course_name": "Diploma in Mechanical Engineering",
+            "duration": "3",
+            "aps": "24",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "source_url": "https://www.wsu.ac.za/index.php/study-with-us/apply"
+        }
+    ],
+    "Faculty of Law, Humanities and Social Sciences": [
+        {
+            "course_name": "Bachelor of Laws (LLB)",
+            "duration": "4",
+            "aps": "26",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "source_url": "https://www.wsu.ac.za/index.php/study-with-us/apply"
+        }
+    ]
+}

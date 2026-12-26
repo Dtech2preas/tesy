@@ -8,22 +8,27 @@
 
     <title>D-TECH Eligibility Checker</title>
     <link rel="stylesheet" href="./core/styles.css">
+    <script src="./core/theme.js"></script>
     <script src="./core/html2pdf.bundle.min.js"></script>
  
 </head>
 <body>
 
     <div class="hero-header fade-in">
+        <button type="button" class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle dark mode">&#127769; Dark</button>
         <h1>D-TECH Eligibility</h1>
         <p>Enter your subjects to calculate your APS and check university eligibility.</p>
     </div>
 
     <!-- Subjects Input Section -->
     <div id="subjects-section" class="card slide-up">
-        <h2 class="card-title">
-            <svg class="icon" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
-            Subject Entry
-        </h2>
+        <div class="card-title-row">
+            <h2 class="card-title">
+                <svg class="icon" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+                Subject Entry
+            </h2>
+            <span id="live-aps-pill" class="live-aps-pill" aria-live="polite">Live APS: 0 &bull; FPS: 0</span>
+        </div>
         <p style="margin: -4px 0 10px; font-size: 0.8rem; color: var(--muted-text);">
             <em>Note: Life Orientation is automatically excluded from your total APS/FPS score.</em>
         </p>
@@ -176,6 +181,13 @@
             <a href="nmu.html" class="uni-card">Nelson Mandela University (NMU)</a>
             <a href="dut.html" class="uni-card">Durban University of Technology (DUT)</a>
             <a href="cut.html" class="uni-card">Central University of Technology (CUT)</a>
+            <a href="ru.html" class="uni-card">Rhodes University (RU)</a>
+            <a href="spu.html" class="uni-card">Sol Plaatje University (SPU)</a>
+            <a href="unizulu.html" class="uni-card">University of Zululand (UNIZULU)</a>
+            <a href="smu.html" class="uni-card">Sefako Makgatho Health Sciences University (SMU)</a>
+            <a href="mut.html" class="uni-card">Mangosuthu University of Technology (MUT)</a>
+            <a href="wsu.html" class="uni-card">Walter Sisulu University (WSU)</a>
+            <a href="unisa.html" class="uni-card">University of South Africa (UNISA)</a>
         </div>
     </div>
 
@@ -292,9 +304,36 @@
             if (savedName || savedPercentage) updateRowLevel(row);
         }
 
+        function updateLiveApsPreview() {
+            const pill = document.getElementById('live-aps-pill');
+            if (!pill) return;
+            const rows = document.querySelectorAll('#subjects-container .subject-card');
+            let totalAps = 0;
+            let totalFps = 0;
+            let counted = 0;
+
+            rows.forEach(row => {
+                const subInput = row.querySelector('.subject-select-input');
+                const percInput = row.querySelector('input[type="number"]');
+                const name = (subInput?.value || '').trim().toLowerCase();
+                if (name === 'life orientation' || name === 'lo') return;
+                const perc = parseInt(percInput?.value || '', 10);
+                if (!isNaN(perc) && perc >= 0 && perc <= 100) {
+                    totalAps += getLevelFromPercentage(perc);
+                    totalFps += perc;
+                    counted++;
+                }
+            });
+
+            pill.textContent = counted > 0
+                ? `Live APS: ${totalAps} • FPS: ${totalFps} (${counted} subj)`
+                : 'Live APS: 0 • FPS: 0';
+        }
+
         function removeSubjectRow(btn) {
             btn.closest('.subject-card').remove();
             subjectCount--;
+            updateLiveApsPreview();
         }
 
         function getLevelFromPercentage(percentage) {
@@ -337,6 +376,7 @@
             } else {
                 levelInput.value = '';
             }
+            updateLiveApsPreview();
         }
 
         function animateGauge(elementId, value, max) {
@@ -500,7 +540,14 @@
             { id: "vut", name: "Vaal University of Technology (VUT)" },
             { id: "nmu", name: "Nelson Mandela University (NMU)" },
             { id: "dut", name: "Durban University of Technology (DUT)" },
-            { id: "cut", name: "Central University of Technology (CUT)" }
+            { id: "cut", name: "Central University of Technology (CUT)" },
+            { id: "ru", name: "Rhodes University (RU)" },
+            { id: "spu", name: "Sol Plaatje University (SPU)" },
+            { id: "unizulu", name: "University of Zululand (UNIZULU)" },
+            { id: "smu", name: "Sefako Makgatho Health Sciences University (SMU)" },
+            { id: "mut", name: "Mangosuthu University of Technology (MUT)" },
+            { id: "wsu", name: "Walter Sisulu University (WSU)" },
+            { id: "unisa", name: "University of South Africa (UNISA)" }
         ];
 
         window.toggleTier = function(headerElem) {
@@ -833,7 +880,17 @@
             });
         };
 
-        window.onload = loadInitialSubjects;
+        window.onload = function() {
+            loadInitialSubjects();
+            updateLiveApsPreview();
+            if ('serviceWorker' in navigator &&
+                location.hostname !== 'appassets.androidplatform.net' &&
+                (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
+                navigator.serviceWorker.register('./sw.js').catch((err) => {
+                    console.warn('Service worker registration failed:', err);
+                });
+            }
+        };
     </script>
     <div id="compare-bar" class="compare-bar hidden">
         <span id="compare-count">0/3 courses pinned</span>

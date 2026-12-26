@@ -8,8 +8,32 @@ on:
   workflow_dispatch:
 
 jobs:
-  build:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v4
 
+    - name: Set up Node.js
+      uses: actions/setup-node@v4
+      with:
+        node-version: '20'
+
+    - name: Set up Python
+      uses: actions/setup-python@v5
+      with:
+        python-version: '3.x'
+
+    - name: Run eligibility smoke tests across all universities
+      run: npm test
+
+    - name: Run per-university unit tests
+      run: npm run test:units
+
+    - name: Validate university data schemas
+      run: npm run validate
+
+  build:
+    needs: validate
     runs-on: ubuntu-latest
 
     steps:

@@ -1,0 +1,132 @@
+{
+    "uct": {
+        "name": "University of Cape Town (UCT)",
+        "apply_url": "https://applyonline.uct.ac.za",
+        "closing_date": "31 July 2026 (2027 intake)"
+    },
+    "wits": {
+        "name": "University of the Witwatersrand (Wits)",
+        "apply_url": "https://www.wits.ac.za/applications/",
+        "closing_date": "30 June 2026 (Health/Arch) • 30 September 2026 (General)"
+    },
+    "up": {
+        "name": "University of Pretoria (UP)",
+        "apply_url": "https://www.up.ac.za/online-application",
+        "closing_date": "31 May 2026 (Vet Sci) • 30 June 2026 (General)"
+    },
+    "uj": {
+        "name": "University of Johannesburg (UJ)",
+        "apply_url": "https://www.uj.ac.za/study/apply/",
+        "closing_date": "31 October 2026 (12:00 midday)"
+    },
+    "stellenbosch": {
+        "name": "Stellenbosch University",
+        "apply_url": "https://www.sun.ac.za/english/study/apply",
+        "closing_date": "31 July 2026 (2027 intake)"
+    },
+    "ukzn": {
+        "name": "University of KwaZulu-Natal (UKZN)",
+        "apply_url": "https://www.cao.ac.za",
+        "closing_date": "30 June 2026 (Medicine) • 30 September 2026 (General via CAO)"
+    },
+    "ufs": {
+        "name": "University of the Free State (UFS)",
+        "apply_url": "https://apply.ufs.ac.za",
+        "closing_date": "31 May / 30 June 2026 (Selection) • 30 September 2026 (General)"
+    },
+    "nwu": {
+        "name": "North-West University (NWU)",
+        "apply_url": "https://studies.nwu.ac.za",
+        "closing_date": "30 June 2026 (Selection) • 31 August 2026 (General)"
+    },
+    "tut": {
+        "name": "Tshwane University of Technology (TUT)",
+        "apply_url": "https://applications-prod.tut.ac.za/",
+        "closing_date": "15 June / 31 July 2026 (Selection) • 30 September 2026 (General)"
+    },
+    "cput": {
+        "name": "Cape Peninsula University of Technology (CPUT)",
+        "apply_url": "https://www.cput.ac.za/study/apply",
+        "closing_date": "Closes per programme capacity (opened 11 May 2026)"
+    },
+    "dut": {
+        "name": "Durban University of Technology (DUT)",
+        "apply_url": "https://www.cao.ac.za",
+        "closing_date": "30 September 2026 (General via CAO)"
+    },
+    "cut": {
+        "name": "Central University of Technology (CUT)",
+        "apply_url": "https://www.cut.ac.za/application-process",
+        "closing_date": "30 September 2026 (2027 intake)"
+    },
+    "vut": {
+        "name": "Vaal University of Technology (VUT)",
+        "apply_url": "https://vut.ac.za/how-to-apply/",
+        "closing_date": "30 September 2026 (Academics) • 31 October 2026 (Residences)"
+    },
+    "uwc": {
+        "name": "University of the Western Cape (UWC)",
+        "apply_url": "https://student.uwc.ac.za",
+        "closing_date": "31 August 2026 (Dentistry) • 30 September 2026 (General)"
+    },
+    "nmu": {
+        "name": "Nelson Mandela University (NMU)",
+        "apply_url": "https://www.mandela.ac.za/Study-at-Mandela/Application/Academic-admission",
+        "closing_date": "30 June 2026 (Health) • 30 September 2026 (General)"
+    },
+    "ufh": {
+        "name": "University of Fort Hare (UFH)",
+        "apply_url": "https://www.ufh.ac.za/apply/",
+        "closing_date": "31 October 2026 (2027 intake)"
+    },
+    "ul": {
+        "name": "University of Limpopo (UL)",
+        "apply_url": "https://www.ul.ac.za",
+        "closing_date": "30 July 2026 (MBChB) • 30 September 2026 (General)"
+    },
+    "ump": {
+        "name": "University of Mpumalanga (UMP)",
+        "apply_url": "https://ienabler.ump.ac.za/pls/prodi41/w99pkg.mi_login",
+        "closing_date": "30 November 2026 (2027 intake)"
+    },
+    "univen": {
+        "name": "University of Venda (Univen)",
+        "apply_url": "https://www.univen.ac.za",
+        "closing_date": "30 September 2026 (2027 intake)"
+    },
+    "ru": {
+        "name": "Rhodes University (RU)",
+        "apply_url": "https://www.ru.ac.za/admissiongateway/",
+        "closing_date": "30 September 2026 (2027 intake)"
+    },
+    "spu": {
+        "name": "Sol Plaatje University (SPU)",
+        "apply_url": "https://www.spu.ac.za/index.php/how-to-apply/",
+        "closing_date": "31 October 2026 (2027 intake)"
+    },
+    "unizulu": {
+        "name": "University of Zululand (UNIZULU)",
+        "apply_url": "https://www.cao.ac.za",
+        "closing_date": "30 September 2026 (General via CAO)"
+    },
+    "smu": {
+        "name": "Sefako Makgatho Health Sciences University (SMU)",
+        "apply_url": "https://www.smu.ac.za/students/apply/",
+        "closing_date": "31 July 2026 (2027 intake)"
+    },
+    "mut": {
+        "name": "Mangosuthu University of Technology (MUT)",
+        "apply_url": "https://www.cao.ac.za",
+        "closing_date": "30 September 2026 (Late via CAO: 30 Nov 2026)"
+    },
+    "wsu": {
+        "name": "Walter Sisulu University (WSU)",
+        "apply_url": "https://www.wsu.ac.za/index.php/study-with-us/apply",
+        "closing_date": "31 October 2026 (30 Sep 2026 International)"
+    },
+    "unisa": {
+        "name": "University of South Africa (UNISA)",
+        "apply_url": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission",
+        "closing_date": "9 October 2026 (limited 2027 window opens 4 Jan 2027)"
+    }
+}
