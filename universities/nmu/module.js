@@ -35,10 +35,11 @@ export default class extends UniversityModule {
             const passedAs = asScore >= requiredAs;
             const breakdown = Array.isArray(result.breakdown) ? [...result.breakdown] : [];
             breakdown.push({
-                label: 'Applicant Score (AS, best 6 non-LO subjects)',
+                requirement: 'Applicant Score (AS, best 6 non-LO subjects)',
+                requiredMark: String(requiredAs),
+                userSubject: 'Total AS',
                 userMark: String(asScore),
-                required: String(requiredAs),
-                status: passedAs ? 'met' : 'not-met'
+                status: passedAs ? 'Pass' : 'Fail'
             });
             if (!passedAs) {
                 return {
