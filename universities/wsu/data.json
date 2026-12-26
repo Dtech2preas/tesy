@@ -76,6 +76,76 @@
                 ]
             ],
             "source_url": "https://www.wsu.ac.za/index.php/study-with-us/apply"
+        },
+        {
+            "course_name": "Bachelor of Accounting",
+            "duration": "3",
+            "aps": "25",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "source_url": "https://www.wsu.ac.za/index.php/study-with-us/apply"
+        },
+        {
+            "course_name": "Bachelor of Accounting Science (CA Stream)",
+            "duration": "4",
+            "aps": "27",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "5",
+                        "percentage": "60"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "source_url": "https://www.wsu.ac.za/index.php/study-with-us/apply"
+        },
+        {
+            "course_name": "Bachelor of Administration (BAdmin)",
+            "duration": "3",
+            "aps": "25",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "source_url": "https://www.wsu.ac.za/index.php/study-with-us/apply"
         }
     ],
     "Faculty of Education": [
@@ -110,7 +180,27 @@
                 ]
             ],
             "admission_notes": [
-                "LO is included for selected Foundation Phase tracks. Stream-specific language requirements apply."
+                "LO is included as a 7th subject for Foundation Phase Teaching (Level 5 required)."
+            ],
+            "source_url": "https://www.wsu.ac.za/index.php/study-with-us/apply"
+        },
+        {
+            "course_name": "Bachelor of Education (Extended Curriculum Programme)",
+            "duration": "5",
+            "aps": "22",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
             ],
             "source_url": "https://www.wsu.ac.za/index.php/study-with-us/apply"
         }
@@ -137,6 +227,36 @@
                     "subject": "Mathematics",
                     "level": "5",
                     "percentage": "60"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "source_url": "https://www.wsu.ac.za/index.php/study-with-us/apply"
+        },
+        {
+            "course_name": "Bachelor of Science (Extended Curriculum Programme)",
+            "duration": "4",
+            "aps": "23",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
                 },
                 {
                     "subject": "Physical Sciences",

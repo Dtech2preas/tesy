@@ -22,6 +22,52 @@
                 "UNIZULU uses an 8-point scale (90–100% = 8) on the best 6 non-LO subjects (max 48). Apply via CAO."
             ],
             "source_url": "https://www.unizulu.ac.za"
+        },
+        {
+            "course_name": "Bachelor of Social Work (BSW)",
+            "duration": "4",
+            "aps": "28",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "admission_notes": [
+                "Apply via CAO. Selection evaluates psychosocial competencies."
+            ],
+            "source_url": "https://www.unizulu.ac.za"
+        },
+        {
+            "course_name": "Bachelor of Psychology (BPsych)",
+            "duration": "4",
+            "aps": "30",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "admission_notes": [
+                "Competitive selection. Apply via CAO."
+            ],
+            "source_url": "https://www.unizulu.ac.za"
         }
     ],
     "Faculty of Commerce, Administration and Law": [
@@ -104,6 +150,26 @@
                     "level": "4",
                     "percentage": "50"
                 }
+            ],
+            "source_url": "https://www.unizulu.ac.za"
+        },
+        {
+            "course_name": "Bachelor of Administration (BAdmin)",
+            "duration": "3",
+            "aps": "26",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
             ],
             "source_url": "https://www.unizulu.ac.za"
         },

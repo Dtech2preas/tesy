@@ -1,4 +1,52 @@
 {
+    "College of Accounting Sciences": [
+        {
+            "course_name": "Higher Certificate in Accounting Sciences",
+            "course_code": "98201",
+            "duration": "1",
+            "aps": "14",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "2",
+                        "percentage": "30"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "2",
+                        "percentage": "30"
+                    }
+                ]
+            ],
+            "source_url": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission"
+        },
+        {
+            "course_name": "Bachelor of Accounting Sciences (BCompt)",
+            "duration": "3",
+            "aps": "21",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "source_url": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission"
+        }
+    ],
     "College of Economic and Management Sciences": [
         {
             "course_name": "Bachelor of Commerce (BCom)",
@@ -36,7 +84,7 @@
             "source_url": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission"
         },
         {
-            "course_name": "Bachelor of Accounting Sciences (BCompt)",
+            "course_name": "Bachelor of Administration (BAdmin)",
             "duration": "3",
             "aps": "21",
             "required_subjects": [
@@ -51,12 +99,61 @@
                         "level": "4",
                         "percentage": "50"
                     }
+                ]
+            ],
+            "source_url": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission"
+        },
+        {
+            "course_name": "Higher Certificate in Tourism Management",
+            "course_code": "98226",
+            "duration": "1",
+            "aps": "15",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "2",
+                        "percentage": "30"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "2",
+                        "percentage": "30"
+                    }
+                ]
+            ],
+            "source_url": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission"
+        },
+        {
+            "course_name": "Diploma in Tourism Management",
+            "course_code": "98223",
+            "duration": "3",
+            "aps": "18",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
                 ],
-                {
-                    "subject": "Mathematics",
-                    "level": "4",
-                    "percentage": "50"
-                }
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "6",
+                        "percentage": "70"
+                    }
+                ]
             ],
             "source_url": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission"
         }
@@ -81,9 +178,83 @@
                 ]
             ],
             "source_url": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission"
+        },
+        {
+            "course_name": "Higher Certificate in Social Auxiliary Work",
+            "course_code": "90011",
+            "duration": "1",
+            "aps": "15",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "3",
+                        "percentage": "40"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "3",
+                        "percentage": "40"
+                    }
+                ]
+            ],
+            "source_url": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission"
+        },
+        {
+            "course_name": "Bachelor of Social Work (BSW)",
+            "course_code": "90088",
+            "duration": "4",
+            "aps": "21",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "nonAcademicRequirements": [
+                "Police Clearance Certificate required for SACSSP registration."
+            ],
+            "source_url": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission"
         }
     ],
     "College of Science, Engineering and Technology": [
+        {
+            "course_name": "Diploma in Information Technology",
+            "course_code": "98806",
+            "duration": "3",
+            "aps": "18",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "admission_notes": [
+                "Requires NSC Diploma endorsement. Mathematical Literacy is not accepted for this diploma."
+            ],
+            "source_url": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission"
+        },
         {
             "course_name": "Bachelor of Science (BSc)",
             "duration": "3",
@@ -139,8 +310,9 @@
         },
         {
             "course_name": "Higher Certificate in Law",
+            "course_code": "98751",
             "duration": "1",
-            "aps": "15",
+            "aps": "17",
             "required_subjects": [
                 [
                     {
@@ -154,6 +326,9 @@
                         "percentage": "40"
                     }
                 ]
+            ],
+            "admission_notes": [
+                "Serves as an alternative access pathway into LLB/Diploma in Law."
             ],
             "source_url": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission"
         }

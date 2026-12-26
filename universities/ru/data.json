@@ -69,6 +69,58 @@
                 "Dean's discretion range: 34–44; provisional offer: 45+."
             ],
             "source_url": "https://www.ru.ac.za/admissiongateway/"
+        },
+        {
+            "course_name": "Bachelor of Music (BMus)",
+            "duration": "4",
+            "aps": "34",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "nonAcademicRequirements": [
+                "Practical music audition and theory competency evaluation required."
+            ],
+            "admission_notes": [
+                "Baseline APS 34; provisional offer target 40+."
+            ],
+            "source_url": "https://www.ru.ac.za/admissiongateway/"
+        },
+        {
+            "course_name": "Bachelor of Fine Art (BFA)",
+            "duration": "4",
+            "aps": "34",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "nonAcademicRequirements": [
+                "Art portfolio submission may be required."
+            ],
+            "admission_notes": [
+                "Baseline APS 34; provisional offer target 40+."
+            ],
+            "source_url": "https://www.ru.ac.za/admissiongateway/"
         }
     ],
     "Faculty of Commerce": [
@@ -97,6 +149,34 @@
             ],
             "admission_notes": [
                 "Dean's discretion range: 34–39; provisional offer: 40+."
+            ],
+            "source_url": "https://www.ru.ac.za/admissiongateway/"
+        },
+        {
+            "course_name": "Bachelor of Economics (BEcon)",
+            "duration": "3",
+            "aps": "34",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "admission_notes": [
+                "Provisional offer target: 40+. Confirm exact maths prerequisites in the Rhodes prospectus."
             ],
             "source_url": "https://www.ru.ac.za/admissiongateway/"
         }
@@ -247,7 +327,7 @@
                 ]
             ],
             "admission_notes": [
-                "Verify phase-specific teaching subject requirements with Rhodes University."
+                "Provisional target: 44+. Verify phase-specific teaching subject requirements with Rhodes University."
             ],
             "source_url": "https://www.ru.ac.za/admissiongateway/"
         }

@@ -1,7 +1,53 @@
 {
-    "School of Natural and Applied Sciences": [
+    "Faculty of Economic and Management Sciences": [
         {
-            "course_name": "Bachelor of Science (BSc)",
+            "course_name": "Higher Certificate in Entrepreneurship",
+            "duration": "1",
+            "aps": "25",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "admission_notes": [
+                "Requires NSC Higher Certificate endorsement. SPU uses a modified 8-point APS scale with bonus points."
+            ],
+            "source_url": "https://www.spu.ac.za/index.php/how-to-apply/"
+        },
+        {
+            "course_name": "Diploma in Retail Business Management",
+            "duration": "3",
+            "aps": "25",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "admission_notes": [
+                "Requires NSC Diploma endorsement."
+            ],
+            "source_url": "https://www.spu.ac.za/index.php/how-to-apply/"
+        },
+        {
+            "course_name": "Bachelor of Commerce in Accounting",
             "duration": "3",
             "aps": "30",
             "required_subjects": [
@@ -21,27 +67,12 @@
                     "subject": "Mathematics",
                     "level": "4",
                     "percentage": "50"
-                },
-                [
-                    {
-                        "subject": "Physical Sciences",
-                        "level": "4",
-                        "percentage": "50"
-                    },
-                    {
-                        "subject": "Life Sciences",
-                        "level": "4",
-                        "percentage": "50"
-                    }
-                ]
-            ],
-            "admission_notes": [
-                "SPU uses a modified 8-point APS scale with bonus points for Maths/Home Languages and capped LO. Confirm your exact SPU APS on the official portal."
+                }
             ],
             "source_url": "https://www.spu.ac.za/index.php/how-to-apply/"
         },
         {
-            "course_name": "Bachelor of Science in Data Science",
+            "course_name": "Bachelor of Commerce in Economics",
             "duration": "3",
             "aps": "30",
             "required_subjects": [
@@ -59,19 +90,109 @@
                 ],
                 {
                     "subject": "Mathematics",
-                    "level": "5",
-                    "percentage": "60"
+                    "level": "4",
+                    "percentage": "50"
                 }
-            ],
-            "admission_notes": [
-                "Confirm exact stream prerequisites in the official SPU undergraduate prospectus."
             ],
             "source_url": "https://www.spu.ac.za/index.php/how-to-apply/"
         },
         {
-            "course_name": "Diploma in ICT in Applications Development",
+            "course_name": "Bachelor of Commerce in Tourism Management",
             "duration": "3",
+            "aps": "30",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "source_url": "https://www.spu.ac.za/index.php/how-to-apply/"
+        },
+        {
+            "course_name": "Bachelor of Public Administration",
+            "duration": "3",
+            "aps": "30",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "source_url": "https://www.spu.ac.za/index.php/how-to-apply/"
+        }
+    ],
+    "Faculty of Humanities": [
+        {
+            "course_name": "Higher Certificate in Heritage Studies",
+            "duration": "1",
             "aps": "25",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "admission_notes": [
+                "Requires NSC Higher Certificate endorsement."
+            ],
+            "source_url": "https://www.spu.ac.za/index.php/how-to-apply/"
+        },
+        {
+            "course_name": "Higher Certificate in Court Interpreting",
+            "duration": "1",
+            "aps": "25",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "African Language",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "admission_notes": [
+                "Requires an additional African language at HL Level 4 or FAL Level 5."
+            ],
+            "source_url": "https://www.spu.ac.za/index.php/how-to-apply/"
+        },
+        {
+            "course_name": "Bachelor of Arts (BA)",
+            "duration": "3",
+            "aps": "30",
             "required_subjects": [
                 [
                     {
@@ -88,20 +209,23 @@
                 [
                     {
                         "subject": "Mathematics",
-                        "level": "3",
-                        "percentage": "40"
+                        "level": "2",
+                        "percentage": "30"
                     },
                     {
                         "subject": "Mathematical Literacy",
-                        "level": "5",
-                        "percentage": "60"
+                        "level": "3",
+                        "percentage": "40"
                     }
                 ]
+            ],
+            "admission_notes": [
+                "Specific majors (e.g. Economics, Geography) require Level 4 in that subject."
             ],
             "source_url": "https://www.spu.ac.za/index.php/how-to-apply/"
         }
     ],
-    "School of Education": [
+    "Faculty of Education": [
         {
             "course_name": "Bachelor of Education (Foundation Phase)",
             "duration": "4",
@@ -202,63 +326,11 @@
             "source_url": "https://www.spu.ac.za/index.php/how-to-apply/"
         }
     ],
-    "School of Economic and Management Sciences": [
+    "Faculty of Natural and Applied Sciences": [
         {
-            "course_name": "Bachelor of Commerce in Accounting",
+            "course_name": "Diploma in ICT in Applications Development",
             "duration": "3",
-            "aps": "30",
-            "required_subjects": [
-                [
-                    {
-                        "subject": "English Home Language",
-                        "level": "4",
-                        "percentage": "50"
-                    },
-                    {
-                        "subject": "English First Additional Language",
-                        "level": "5",
-                        "percentage": "60"
-                    }
-                ],
-                {
-                    "subject": "Mathematics",
-                    "level": "4",
-                    "percentage": "50"
-                }
-            ],
-            "source_url": "https://www.spu.ac.za/index.php/how-to-apply/"
-        },
-        {
-            "course_name": "Bachelor of Commerce in Economics",
-            "duration": "3",
-            "aps": "30",
-            "required_subjects": [
-                [
-                    {
-                        "subject": "English Home Language",
-                        "level": "4",
-                        "percentage": "50"
-                    },
-                    {
-                        "subject": "English First Additional Language",
-                        "level": "5",
-                        "percentage": "60"
-                    }
-                ],
-                {
-                    "subject": "Mathematics",
-                    "level": "4",
-                    "percentage": "50"
-                }
-            ],
-            "source_url": "https://www.spu.ac.za/index.php/how-to-apply/"
-        }
-    ],
-    "School of Humanities": [
-        {
-            "course_name": "Bachelor of Arts (BA)",
-            "duration": "3",
-            "aps": "30",
+            "aps": "25",
             "required_subjects": [
                 [
                     {
@@ -275,18 +347,123 @@
                 [
                     {
                         "subject": "Mathematics",
-                        "level": "2",
-                        "percentage": "30"
+                        "level": "3",
+                        "percentage": "40"
                     },
                     {
                         "subject": "Mathematical Literacy",
-                        "level": "3",
-                        "percentage": "40"
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "source_url": "https://www.spu.ac.za/index.php/how-to-apply/"
+        },
+        {
+            "course_name": "Diploma in Agriculture",
+            "duration": "3",
+            "aps": "25",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
                     }
                 ]
             ],
             "admission_notes": [
-                "Specific majors (e.g. Economics, Geography) require Level 4 in that subject."
+                "Requires NSC Diploma endorsement. Verify science subject recommendations with SPU."
+            ],
+            "source_url": "https://www.spu.ac.za/index.php/how-to-apply/"
+        },
+        {
+            "course_name": "Bachelor of Science (BSc)",
+            "duration": "3",
+            "aps": "30",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                [
+                    {
+                        "subject": "Physical Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Life Sciences",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ]
+            ],
+            "source_url": "https://www.spu.ac.za/index.php/how-to-apply/"
+        },
+        {
+            "course_name": "Bachelor of Science in Data Science",
+            "duration": "3",
+            "aps": "30",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "5",
+                    "percentage": "60"
+                }
+            ],
+            "source_url": "https://www.spu.ac.za/index.php/how-to-apply/"
+        },
+        {
+            "course_name": "Bachelor of Environmental Science",
+            "duration": "3",
+            "aps": "30",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "5",
+                        "percentage": "60"
+                    }
+                ]
+            ],
+            "admission_notes": [
+                "Confirm exact science stream prerequisites in the official SPU undergraduate prospectus."
             ],
             "source_url": "https://www.spu.ac.za/index.php/how-to-apply/"
         }

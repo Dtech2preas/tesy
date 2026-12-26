@@ -37,6 +37,44 @@
                 "Life Orientation Level 5 (60%+) required. Highly competitive selection."
             ],
             "source_url": "https://www.smu.ac.za/students/apply/"
+        },
+        {
+            "course_name": "Bachelor of Diagnostic Radiography (BRad)",
+            "duration": "4",
+            "aps": "30",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "admission_notes": [
+                "Competitive selection due to limited clinical placement spaces."
+            ],
+            "source_url": "https://www.smu.ac.za/students/apply/"
         }
     ],
     "School of Oral Health Sciences": [
@@ -159,6 +197,160 @@
                     "level": "5",
                     "percentage": "60"
                 }
+            ],
+            "source_url": "https://www.smu.ac.za/students/apply/"
+        },
+        {
+            "course_name": "Bachelor of Science in Dietetics",
+            "duration": "4",
+            "aps": "25",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "admission_notes": [
+                "Life Orientation Level 3 (40%+) required."
+            ],
+            "source_url": "https://www.smu.ac.za/students/apply/"
+        },
+        {
+            "course_name": "Bachelor of Science in Physiotherapy",
+            "duration": "4",
+            "aps": "32",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Physical Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "admission_notes": [
+                "Life Orientation Level 3 (40%+) required. Strictly limited clinical capacity."
+            ],
+            "source_url": "https://www.smu.ac.za/students/apply/"
+        },
+        {
+            "course_name": "Bachelor of Occupational Therapy (BOccTher)",
+            "duration": "4",
+            "aps": "32",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                [
+                    {
+                        "subject": "Mathematics",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "Mathematical Literacy",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Life Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "admission_notes": [
+                "Life Orientation Level 3 (40%+) required."
+            ],
+            "source_url": "https://www.smu.ac.za/students/apply/"
+        },
+        {
+            "course_name": "Bachelor of Speech-Language Pathology (BSLP)",
+            "duration": "4",
+            "aps": "32",
+            "required_subjects": [
+                [
+                    {
+                        "subject": "English Home Language",
+                        "level": "4",
+                        "percentage": "50"
+                    },
+                    {
+                        "subject": "English First Additional Language",
+                        "level": "4",
+                        "percentage": "50"
+                    }
+                ],
+                {
+                    "subject": "Additional Language",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Mathematics",
+                    "level": "4",
+                    "percentage": "50"
+                },
+                {
+                    "subject": "Life Sciences",
+                    "level": "4",
+                    "percentage": "50"
+                }
+            ],
+            "admission_notes": [
+                "Life Orientation Level 3 (40%+) required."
             ],
             "source_url": "https://www.smu.ac.za/students/apply/"
         }
